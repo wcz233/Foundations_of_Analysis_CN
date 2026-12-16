@@ -1,0 +1,335 @@
+\section{乘法}
+
+\begin{proposition}
+(I) 设 \(\xi\) 与 \(\eta\) 为分割。则全体可表为 \(XY\) 形式的有理数所组成的集合（其中 \(X\) 是 \(\xi\) 的下数，\(Y\) 是 \(\eta\) 的下数）是一个分割。
+
+(II) 该集合中没有任何数可以表为 \(\xi\) 的一个上数与 \(\eta\) 的一个上数之积。
+\end{proposition}
+\begin{proof}
+(1) 取 \(\xi\) 的任意下数 \(X\) 与 \(\eta\) 的任意下数 \(Y\)，则 \(XY\) 属于该集合。
+
+取 \(\xi\) 的任意上数 \(X_1\) 与 \(\eta\) 的任意上数 \(Y_1\)，则对 \(\xi\) 与 \(\eta\) 的一切下数 \(X, Y\) 均有
+\[
+X < X_1, \qquad Y < Y_1,
+\]
+从而
+\[
+XY < X_1 Y_1, \qquad X_1 Y_1 \neq XY;
+\]
+因此 \(X_1 Y_1\) 不属于该集合。由此 (II) 也已一并证得。
+
+(2) 设 \(X\) 是 \(\xi\) 的下数，\(Y\) 是 \(\eta\) 的下数，且
+\[
+Z < XY.
+\]
+则
+\[
+X \left(\frac{1}{X} \cdot Z\right) = \left(X \cdot \frac{1}{X}\right) Z = 1 \cdot Z = Z,
+\]
+\[
+\frac{1}{X} \cdot Z < \frac{1}{X} \cdot (XY) = \left(\frac{1}{X} \cdot X\right) Y = Y,
+\]
+故 \(\frac{Z}{X}\) 是 \(\eta\) 的下数。于是等式
+\[
+X \cdot \frac{Z}{X} = Z
+\]
+表明 \(Z\) 属于我们的集合。
+
+(3) 任给集合中的一个数，它形如 \(XY\)，其中 \(X\) 是 \(\xi\) 的下数，\(Y\) 是 \(\eta\) 的下数。在 \(\xi\) 中取下数 \(X_1 > X\)；则
+\[
+X_1 Y > XY,
+\]
+故集合中存在大于 \(XY\) 的数。
+\end{proof}
+
+\begin{definition}
+定理 141 所构造的分割记作 \(\xi \cdot \eta\)（\(\cdot\) 读作“乘”，但通常省略此点，写作 \(\xi\eta\)）。它也称为 \(\xi\) 与 \(\eta\) 的\textbf{积}，或称将 \(\xi\) 乘以 \(\eta\) 所得的分割。
+\end{definition}
+
+\begin{proposition}[乘法的交换律]
+\(\xi\eta = \eta\xi\)。
+\end{proposition}
+\begin{proof}
+每个 \(XY\) 也是 \(YX\)，反之亦然。
+\end{proof}
+
+\begin{proposition}[乘法的结合律]
+\((\xi\eta)\zeta = \xi(\eta\zeta)\)。
+\end{proposition}
+\begin{proof}
+每个 \((XY)Z\) 也是 \(X(YZ)\)，反之亦然。
+\end{proof}
+
+\begin{proposition}[分配律]
+\(\xi(\eta + \zeta) = \xi\eta + \xi\zeta\)。
+\end{proposition}
+\begin{proof}
+(I) \(\xi(\eta + \zeta)\) 的每个下数都形如
+\[
+X(Y + Z) = XY + XZ,
+\]
+其中 \(X, Y, Z\) 分别是 \(\xi, \eta, \zeta\) 的下数。数 \(XY + XZ\) 是 \(\xi\eta + \xi\zeta\) 的下数。
+
+(II) \(\xi\eta + \xi\zeta\) 的每个下数都形如
+\[
+XY + X_1 Z,
+\]
+其中 \(X, Y, X_1, Z\) 分别是 \(\xi, \eta, \xi, \zeta\) 的下数。当 \(X \ge X_1\) 时记 \(X\) 为 \(X_2\)，当 \(X < X_1\) 时记 \(X_1\) 为 \(X_2\)。则 \(X_2\) 是 \(\xi\) 的下数，从而 \(X_2(Y + Z)\) 是 \(\xi(\eta + \zeta)\) 的下数。由
+\[
+XY \le X_2 Y, \qquad X_1 Z \le X_2 Z
+\]
+得
+\[
+XY + X_1 Z \le X_2 Y + X_2 Z = X_2(Y + Z);
+\]
+因此 \(XY + X_1 Z\) 是 \(\xi(\eta + \zeta)\) 的下数。
+\end{proof}
+
+\begin{proposition}
+若 \(\xi > \eta\)、或 \(\xi = \eta\)、或 \(\xi < \eta\)，则分别有
+\[
+\xi\zeta > \eta\zeta, \qquad \xi\zeta = \eta\zeta, \qquad \xi\zeta < \eta\zeta.
+\]
+\end{proposition}
+\begin{proof}
+(1) 若 \(\xi > \eta\)，则由定理 140，对适当的 \(\upsilon\) 有 \(\xi = \eta + \upsilon\)，从而
+\[
+\xi\zeta = (\eta + \upsilon)\zeta = \eta\zeta + \upsilon\zeta > \eta\zeta.
+\]
+
+(2) 若 \(\xi = \eta\)，则自然有 \(\xi\zeta = \eta\zeta\)。
+
+(3) 若 \(\xi < \eta\)，则 \(\eta > \xi\)，故由 (1) 得 \(\eta\zeta > \xi\zeta\)，即 \(\xi\zeta < \eta\zeta\)。
+\end{proof}
+
+\begin{proposition}
+若 \(\xi\zeta > \eta\zeta\)、或 \(\xi\zeta = \eta\zeta\)、或 \(\xi\zeta < \eta\zeta\)，则分别有
+\[
+\xi > \eta, \qquad \xi = \eta, \qquad \xi < \eta.
+\]
+\end{proposition}
+\begin{proof}
+由定理 145 推出，因为上述三种情形在两处都彼此排斥且穷尽一切可能。
+\end{proof}
+
+\begin{supplement}[补充证明]
+由定理 145、142、126 与 123 可立得如下常用推论：对任意分割 \(\xi, \eta\)，有
+\[
+\xi < \eta \quad\Longleftrightarrow\quad \xi\xi < \eta\eta.
+\]
+证明如下：
+
+(1) 若 \(\xi < \eta\)，由定理 145 得 \(\xi\xi < \eta\xi\) 与 \(\xi\eta < \eta\eta\)；再由定理 142（乘法交换律）知 \(\eta\xi = \xi\eta\)，故由定理 126（序的传递性）得 \(\xi\xi < \eta\eta\)。
+
+(2) 若 \(\xi\xi < \eta\eta\)，由定理 123（序的三歧性）知 \(\xi = \eta\)、\(\xi < \eta\)、\(\xi > \eta\) 恰居其一。若 \(\xi = \eta\)，则 \(\xi\xi = \eta\eta\)，与 \(\xi\xi < \eta\eta\) 矛盾；若 \(\xi > \eta\)，则由定理 121 得 \(\eta < \xi\)，按 (1) 得 \(\eta\eta < \xi\xi\)，即 \(\xi\xi > \eta\eta\)（定理 122），亦与 \(\xi\xi < \eta\eta\) 矛盾。故必有 \(\xi < \eta\)。
+
+（同理，对整数与有理数，此等价性亦可分别由第 1 章与第 2 章中相应的乘法保序与三歧性定理推出；待第 5 节将有理数与有理分割等同后，亦可直接套用本推论。）
+\end{supplement}
+
+\begin{proposition}
+若 \(\xi > \eta\) 且 \(\zeta > \upsilon\)，则 \(\xi\zeta > \eta\upsilon\)。
+\end{proposition}
+\begin{proof}
+由定理 145 得
+\[
+\xi\zeta > \eta\zeta
+\]
+以及
+\[
+\eta\zeta = \zeta\eta > \upsilon\eta = \eta\upsilon,
+\]
+因此 \(\xi\zeta > \eta\upsilon\)。
+\end{proof}
+
+\begin{proposition}
+若 \(\xi \ge \eta,\ \zeta > \upsilon\) 或 \(\xi > \eta,\ \zeta \ge \upsilon\)，则 \(\xi\zeta > \eta\upsilon\)。
+\end{proposition}
+\begin{proof}
+前提中含等号时由定理 145 得证；否则由定理 147 得证。
+\end{proof}
+
+\begin{proposition}
+若 \(\xi \ge \eta\) 且 \(\zeta \ge \upsilon\)，则 \(\xi\zeta \ge \eta\upsilon\)。
+\end{proposition}
+\begin{proof}
+前提中两处均为等号时结论显然；否则由定理 148 得证。
+\end{proof}
+
+\begin{proposition}
+对每个有理数 \(R\)，全体小于 \(R\) 的有理数所组成的集合构成一个分割。
+\end{proposition}
+\begin{proof}
+(1) 由定理 90，存在 \(X < R\)。而 \(R\) 本身不小于 \(R\)。
+
+(2) 若 \(X < R\) 且 \(X_1 < X\)，则 \(X_1 < R\)。
+
+(3) 若 \(X < R\)，则由定理 91 存在 \(X_1\) 使得
+\[
+X < X_1 < R.
+\]
+\end{proof}
+
+\begin{definition}
+定理 150 所构造的分割记作 \(R^*\)。
+
+（因此，带星号的大写拉丁字母表示分割，而不是有理数。）
+\end{definition}
+
+\begin{proposition}
+\(\xi \cdot 1^* = \xi\)。
+\end{proposition}
+\begin{proof}
+\(\xi \cdot 1^*\) 是所有形如 \(XY\) 的数的集合，其中 \(X\) 是 \(\xi\) 的下数且 \(Y < 1\)。
+
+每个这样的 \(XY\) 都小于 \(X\)，因而是 \(\xi\) 的下数。
+
+反过来，设给定 \(\xi\) 的一个下数 \(X\)。在 \(\xi\) 中取下数 \(X_1 > X\)，并令
+\[
+Y = \frac{X}{X_1}.
+\]
+则
+\[
+Y < \frac{X_1}{X_1} = 1,
+\]
+从而
+\[
+X = X_1 Y
+\]
+是 \(\xi \cdot 1^*\) 的下数。
+\end{proof}
+
+\begin{proposition}
+给定 \(\xi\)，方程
+\[
+\xi\upsilon = 1^*
+\]
+有一个解 \(\upsilon\)。
+\end{proposition}
+\begin{proof}
+考虑全体形如 \(\frac{1}{X}\) 的数所组成的集合，其中 \(X\) 为 \(\xi\) 的任意上数，但若存在最小上数则将它除外。下面证明该集合是一个分割。
+
+(1) 集合中存在某个数；因为若 \(X\) 是 \(\xi\) 的上数，则 \(X + X\) 也是 \(\xi\) 的上数，而且不是最小上数，故
+\[
+\frac{1}{X + X}
+\]
+属于该集合。
+
+存在不属于该集合的有理数；因为设 \(X_1\) 是 \(\xi\) 的任意下数，则对 \(\xi\) 的一切上数 \(X\) 均有 \(X \neq X_1\)，从而由
+\[
+X \cdot \frac{1}{X} = 1 = X_1 \cdot \frac{1}{X_1}
+\]
+可得
+\[
+\frac{1}{X} \neq \frac{1}{X_1};
+\]
+因此 \(\frac{1}{X_1}\) 不属于我们的集合。
+
+(2) 设给定我们集合中的一个数 \(\frac{1}{X}\)（故 \(X\) 是 \(\xi\) 的上数），且
+\[
+U < \frac{1}{X},
+\]
+则
+\[
+UX < \left(\frac{1}{X}\right) X = 1 = U \cdot \frac{1}{U},
+\]
+因此
+\[
+X < \frac{1}{U},
+\]
+从而 \(\frac{1}{U}\) 是 \(\xi\) 的上数，且不是最小上数；又因为
+\[
+U = \frac{1}{1/U},
+\]
+故 \(U\) 属于我们的集合。
+
+(3) 设给定我们集合中的一个数 \(\frac{1}{X}\)（故 \(X\) 是 \(\xi\) 的上数，且不是最小上数），在 \(\xi\) 中取上数 \(X_1 < X\)，再由定理 91 取 \(X_2\) 使
+\[
+X_1 < X_2 < X.
+\]
+于是 \(X_2\) 也是 \(\xi\) 的上数，且不是最小上数；由
+\[
+\left(\frac{1}{X}\right) X_2 < \left(\frac{1}{X}\right) X = 1 = \left(\frac{1}{X_2}\right) X_2
+\]
+可得
+\[
+\frac{1}{X} < \frac{1}{X_2},
+\]
+这样便找到了集合中一个大于给定数的数。
+
+因此我们的集合是一个分割，记之为 \(\upsilon\)。下面证明它满足
+\[
+\xi\upsilon = 1^*.
+\]
+为此只需证明两点：
+
+(A) \(\xi\upsilon\) 的每个下数都小于 \(1\)。
+
+(B) 每个小于 \(1\) 的有理数都是 \(\xi\upsilon\) 的下数。
+
+证 (A)：\(\xi\upsilon\) 的每个下数都形如
+\[
+X \cdot \frac{1}{X_1},
+\]
+其中 \(X\) 是 \(\xi\) 的下数，\(X_1\) 是 \(\xi\) 的上数。由 \(X < X_1\) 得
+\[
+X \cdot \frac{1}{X_1} < X_1 \cdot \frac{1}{X_1} = 1.
+\]
+
+证 (B)：设 \(U < 1\)。任取 \(\xi\) 的一个下数 \(X\)，再由定理 132 取 \(\xi\) 的下数 \(X_1\) 与上数 \(X_2\) 使
+\[
+X_2 - X_1 = (1 - U)X.
+\]
+于是
+\[
+X_2 - X_1 < (1 - U)X_2,
+\]
+\[
+(X_2 - X_1) + UX_2 < (1 - U)X_2 + UX_2 = X_2 = (X_2 - X_1) + X_1,
+\]
+\[
+UX_2 < X_1,
+\]
+\[
+X_2 = \left(\frac{1}{U} \cdot U\right) X_2 = \frac{1}{U}(UX_2) < \frac{1}{U} \cdot X_1 = \frac{X_1}{U}.
+\]
+因此 \(\frac{X_1}{U}\) 是 \(\xi\) 的上数，且不是最小上数。由
+\[
+U \cdot \frac{X_1}{U} = X_1
+\]
+可得
+\[
+U = \frac{X_1}{X_1/U} = X_1 \cdot \frac{1}{X_1/U};
+\]
+这里 \(X_1\) 是 \(\xi\) 的下数，\(\frac{1}{X_1/U}\) 是 \(\upsilon\) 的下数，因此 \(U\) 是 \(\xi\upsilon\) 的下数。
+\end{proof}
+
+\begin{proposition}
+给定 \(\xi, \eta\)，方程
+\[
+\eta\upsilon = \xi
+\]
+恰有一个解 \(\upsilon\)。
+\end{proposition}
+\begin{proof}
+(I) 解至多有一个；因为当 \(\upsilon_1 \neq \upsilon_2\) 时，由定理 145 有
+\[
+\eta\upsilon_1 \neq \eta\upsilon_2.
+\]
+
+(II) 设 \(\tau\)\footnote{\(\tau\) 为小写希腊字母，对应大写为 \(\mathrm{T}\)；对应英文字母 t。古希腊语字母名 \grk{ταῦ}（古典阿提卡音 IPA：\ipa{[tâu̯]}）；英文字母名 tau，英文读音（IPA）：\ipa{/taʊ/} 或 \ipa{/tɔː/}。} 为由定理 152 保证存在的方程
+\[
+\eta\tau = 1^*
+\]
+的解，则
+\[
+\upsilon = \tau\xi
+\]
+满足上述方程；因为由定理 151 有
+\[
+\eta\upsilon = \eta(\tau\xi) = (\eta\tau)\xi = 1^*\xi = \xi.
+\]
+\end{proof}
+
+\begin{definition}
+定理 153 中的 \(\upsilon\) 记作 \(\frac{\xi}{\eta}\)（读作“\(\xi\) 除以 \(\eta\)”）。\(\frac{\xi}{\eta}\) 也称为 \(\xi\) 除以 \(\eta\) 的\textbf{商}，或称将 \(\xi\) 除以 \(\eta\) 所得的分割。
+\end{definition}

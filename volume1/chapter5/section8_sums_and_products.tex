@@ -1,0 +1,764 @@
+\section{和与积}
+
+% 中性运算符（原书符号：四角带点的加号）：全程可代表 +，或全程可代表 \cdot
+\newcommand{\neuop}{\mathbin{\vcenter{\hbox{%
+    \setlength{\unitlength}{1ex}%
+    \begin{picture}(1,1)%
+        \put(0.5,0.5){\makebox(0,0){$+$}}%
+        \put(0,0){\makebox(0,0){\scriptsize$\cdot$}}%
+        \put(0,1){\makebox(0,0){\scriptsize$\cdot$}}%
+        \put(1,0){\makebox(0,0){\scriptsize$\cdot$}}%
+        \put(1,1){\makebox(0,0){\scriptsize$\cdot$}}%
+    \end{picture}%
+}}}}
+
+% 中性求和/求积记号（原书符号：水平翻转的 \sum，上下限位置不变）
+\newcommand{\revsum}{\mathop{\mathchoice
+    {\vcenter{\hbox{\rotatebox[origin=c]{180}{\scalebox{1}[-1]{$\displaystyle\sum$}}}}}
+    {\vcenter{\hbox{\rotatebox[origin=c]{180}{\scalebox{1}[-1]{$\textstyle\sum$}}}}}
+    {\vcenter{\hbox{\rotatebox[origin=c]{180}{\scalebox{1}[-1]{$\scriptstyle\sum$}}}}}
+    {\vcenter{\hbox{\rotatebox[origin=c]{180}{\scalebox{1}[-1]{$\scriptscriptstyle\sum$}}}}}
+}\displaylimits}
+
+\begin{proposition}
+若 \(x < y\)，则不能将满足 \(m \le x\) 的各数 \(m\) 与满足 \(n \le y\) 的各数 \(n\) 建立一一对应。
+\end{proposition}
+
+\noindent
+在本节中，“对应”一词始终表示“一一对应”。
+
+\begin{proof}
+令 \(\mathfrak{M}\) 为所有满足如下性质的 \(x\) 所成的集合：对一切 \(y > x\)，上述断言都成立。
+
+(I) 若 \(1 < y\)，则不能将 \(m = 1\) 与满足 \(n \le y\) 的各数 \(n\) 建立对应；因为若令 \(m = 1\) 对应 \(n = 1\)，则不再剩下任何 \(m\) 可与 \(n = y\) 对应；若令 \(m = 1\) 对应某个 \(n > 1\)，则不再剩下任何 \(m\) 可与 \(n = 1\) 对应。
+
+因此 \(1\) 属于 \(\mathfrak{M}\)。
+
+(II) 设 \(x\) 属于 \(\mathfrak{M}\)，且 \(x + 1 < y\)。若在满足 \(m \le x + 1\) 的各数 \(m\) 与满足 \(n \le y\) 的各数 \(n\) 之间存在一个对应，我们分两种情形讨论：
+
+(\(\alpha\)) \(m = x + 1\) 对应于 \(n = y\)。于是满足 \(m \le x\) 的各数 \(m\) 与满足 \(n \le y - 1\) 的各数 \(n\) 建立了对应；但这不可能，因为 \(x < y - 1\)（而 \(x \in \mathfrak{M}\)）。
+
+(\(\beta\)) \(m = x + 1\) 对应于某个 \(n = n_0 < y\)。此时记与 \(n = y\) 对应的数为 \(m = m_0\)，从而 \(m_0 < x + 1\)。现在考虑满足 \(m \le x + 1\) 的各数 \(m\) 与满足 \(n \le y\) 的各数 \(n\) 之间的如下修改后的对应：
+\[
+\begin{cases}
+\text{若 } m \neq m_0,\ m \neq x + 1,\text{ 则维持原对应不变；}\\
+\text{令 } m = m_0 \text{ 对应 } n = n_0\text{；}\\
+\text{令 } m = x + 1 \text{ 对应 } n = y.
+\end{cases}
+\]
+这样就得到了方才在 (\(\alpha\)) 中已证明不可能存在的那种对应。
+
+因此 \(x + 1\) 属于 \(\mathfrak{M}\)，断言得证。
+\end{proof}
+
+由于以下定理 275 至定理 278 以及定理 280 至定理 286 连同相应定义在和与积的情形下其证明字句完全相同，为了避免冗长重复，我们只做一次处理，并选取一个中性记号 \(\neuop\)，令其通篇代表 \(+\) 或通篇代表 \(\cdot\)。暂时使用的中性记号 \(\revsum\) 稍后也将相应地分拆为两个记号（当 \(\neuop\) 为 \(+\) 时用 \(\sum\)，为 \(\cdot\) 时用 \(\prod\)）。
+
+在以下整个论述中，“有定义”（或“已定义”）一律理解为“被定义为一个复数”。
+
+\begin{proposition}
+设 \(x\) 固定，\(\mathfrak{f}(n)\)\footnote{\(\mathfrak{f}\) 为德文哥特体小写字母，对应英文字母 f（常用于表示复值函数，如 \(\mathfrak{f}(n)\)）。标准德语字母读音（IPA）：\ipa{[ɛf]}；对应英文读音：\ipa{/ɛf/}。} 对 \(n \le x\) 有定义。则存在唯一一个对 \(n \le x\) 有定义的
+\[
+\mathfrak{g}_x(n)\footnotemark
+\]
+\footnotetext{\(\mathfrak{g}\) 为德文哥特体小写字母，对应英文字母 g。标准德语字母读音（IPA）：\ipa{[ɡeː]}；对应英文读音：\ipa{/dʒiː/}。}%
+（较详细地写作 \(\mathfrak{g}_{x,\mathfrak{f}}(n)\)，简记作 \(\mathfrak{g}(n)\)），它具有如下性质：
+\begin{align*}
+\mathfrak{g}_x(1) &= \mathfrak{f}(1),\\
+\mathfrak{g}_x(n + 1) &= \mathfrak{g}_x(n) \neuop \mathfrak{f}(n + 1)\qquad (n < x).
+\end{align*}
+\end{proposition}
+
+\begin{proof}
+(1) 首先证明至多只有一个这样的 \(\mathfrak{g}_x(n)\)。
+
+设 \(\mathfrak{g}(n)\) 与 \(\mathfrak{h}(n)\)\footnote{\(\mathfrak{h}\) 为德文哥特体小写字母，对应英文字母 h。标准德语字母读音（IPA）：\ipa{[haː]}；对应英文读音：\ipa{/eɪtʃ/}。} 都具有所要求的性质。令 \(\mathfrak{M}\) 为由一切满足 \(n \le x\) 且 \(\mathfrak{g}(n) = \mathfrak{h}(n)\) 的 \(n\) 以及一切 \(n > x\) 所组成的集合。
+
+(I) \(\mathfrak{g}(1) = \mathfrak{f}(1) = \mathfrak{h}(1)\)，故 \(1\) 属于 \(\mathfrak{M}\)。
+
+(II) 设 \(n\) 属于 \(\mathfrak{M}\)。则要么
+\[
+n < x,\qquad \mathfrak{g}(n) = \mathfrak{h}(n),
+\]
+从而
+\[
+\mathfrak{g}(n + 1) = \mathfrak{g}(n) \neuop \mathfrak{f}(n + 1) = \mathfrak{h}(n) \neuop \mathfrak{f}(n + 1) = \mathfrak{h}(n + 1),
+\]
+故 \(n + 1\) 属于 \(\mathfrak{M}\)；要么
+\[
+n \ge x,
+\]
+从而 \(n + 1 > x\)，同样有 \(n + 1\) 属于 \(\mathfrak{M}\)。
+
+因此 \(\mathfrak{M}\) 是全体正整数的集合；从而对每个 \(n \le x\) 都有
+\[
+\mathfrak{g}(n) = \mathfrak{h}(n),
+\]
+唯一性得证。
+
+(2) 现在证明对每个 \(x\)，只要 \(\mathfrak{f}(n)\) 对 \(n \le x\) 有定义，就存在一个合乎要求的 \(\mathfrak{g}_x(n)\)。
+
+令 \(\mathfrak{M}\) 为使这一论断成立的全体 \(x\) 所成的集合——亦即对这些 \(x\)，只要 \(\mathfrak{f}(n)\) 对 \(n \le x\) 有定义，按 (1) 就恰好存在一个合乎要求的 \(\mathfrak{g}_x(n)\)。
+
+(I) 当 \(x = 1\) 时，若 \(\mathfrak{f}(1)\) 有定义，则令
+\[
+\mathfrak{g}_1(1) = \mathfrak{f}(1)
+\]
+即满足要求（因为 \(n < 1\) 不可能成立，第二条要求并未提出）。故 \(1\) 属于 \(\mathfrak{M}\)。
+
+(II) 设 \(x\) 属于 \(\mathfrak{M}\)。若 \(\mathfrak{f}(n)\) 对 \(n \le x + 1\) 有定义，则它对 \(n \le x\) 也有定义，从而对 \(x\) 存在唯一对应的 \(\mathfrak{g}_x(n)\)。此时令
+\[
+\mathfrak{g}_{x+1}(n) =
+\begin{cases}
+\mathfrak{g}_x(n), & \text{当 } n \le x \text{ 时},\\
+\mathfrak{g}_x(x) \neuop \mathfrak{f}(x + 1), & \text{当 } n = x + 1 \text{ 时},
+\end{cases}
+\]
+即满足对 \(x + 1\) 的要求。因为首先，
+\[
+\mathfrak{g}_{x+1}(1) = \mathfrak{g}_x(1) = \mathfrak{f}(1).
+\]
+其次，当 \(n < x\) 时（因 \(n + 1 \le x\)），有
+\[
+\mathfrak{g}_{x+1}(n + 1) = \mathfrak{g}_x(n + 1) = \mathfrak{g}_x(n) \neuop \mathfrak{f}(n + 1) = \mathfrak{g}_{x+1}(n) \neuop \mathfrak{f}(n + 1);
+\]
+而当 \(n = x\) 时，有
+\[
+\mathfrak{g}_{x+1}(n + 1) = \mathfrak{g}_x(x) \neuop \mathfrak{f}(x + 1) = \mathfrak{g}_{x+1}(n) \neuop \mathfrak{f}(n + 1).
+\]
+因此只要 \(n < x + 1\)，总有
+\[
+\mathfrak{g}_{x+1}(n + 1) = \mathfrak{g}_{x+1}(n) \neuop \mathfrak{f}(n + 1).
+\]
+于是 \(x + 1\) 属于 \(\mathfrak{M}\)，从而 \(\mathfrak{M}\) 包含全体正整数。
+\end{proof}
+
+\begin{supplement}[补充说明]
+在证明 (2)(II) 中当 \(n = x\) 的那一步里，等式
+\(\mathfrak{g}_x(x) \neuop \mathfrak{f}(x + 1) = \mathfrak{g}_{x+1}(n) \neuop \mathfrak{f}(n + 1)\)
+用到了分段定义的第一支 \(\mathfrak{g}_{x+1}(n) = \mathfrak{g}_x(n)\)（\(n \le x\)）：取 \(n = x \le x\) 得 \(\mathfrak{g}_{x+1}(x) = \mathfrak{g}_x(x)\)，故可将 \(\mathfrak{g}_x(x)\) 改写为 \(\mathfrak{g}_{x+1}(n)\)。
+\end{supplement}
+
+\begin{proposition}
+若 \(\mathfrak{f}(n)\) 对 \(n \le x + 1\) 有定义，则相应的 \(\mathfrak{g}_x(n)\) 与 \(\mathfrak{g}_{x+1}(n)\) 满足
+\[
+\mathfrak{g}_{x+1}(x + 1) = \mathfrak{g}_x(x) \neuop \mathfrak{f}(x + 1).
+\]
+\end{proposition}
+
+\begin{proof}
+这已在上一定理证明的 (2)(II) 的构造中出现。
+\end{proof}
+
+\begin{definition}
+若 \(\mathfrak{f}(n)\) 对 \(n \le x\) 有定义，则定义
+\[
+\revsum_{n=1}^{x} \mathfrak{f}(n) = \mathfrak{g}_x(x)\qquad (= \mathfrak{g}_{x,\mathfrak{f}}(x)).
+\]
+当 \(\neuop\) 表示 \(+\) 时，写作
+\[
+\sum_{n=1}^{x} \mathfrak{f}(n);
+\]
+当 \(\neuop\) 表示 \(\cdot\) 时，写作
+\[
+\prod_{n=1}^{x} \mathfrak{f}(n).
+\]
+（\(\sum\) 读作：和；\(\prod\) 读作：积。）
+
+在这些记号中，字母 \(n\) 也可以替换为任意其他表示正整数的字母。
+\end{definition}
+
+\begin{proposition}
+若 \(\mathfrak{f}(1)\) 有定义，则
+\[
+\revsum_{n=1}^{1} \mathfrak{f}(n) = \mathfrak{f}(1).
+\]
+\end{proposition}
+
+\begin{proof}
+\(\mathfrak{g}_1(1) = \mathfrak{f}(1)\)。
+\end{proof}
+
+\begin{proposition}
+若 \(\mathfrak{f}(n)\) 对 \(n \le x + 1\) 有定义，则
+\[
+\revsum_{n=1}^{x+1} \mathfrak{f}(n) = \Bigl(\revsum_{n=1}^{x} \mathfrak{f}(n)\Bigr) \neuop \mathfrak{f}(x + 1).
+\]
+\end{proposition}
+
+\begin{proof}
+由定理 276 即得。
+\end{proof}
+
+\begin{proposition}
+\[
+\sum_{n=1}^{x} \mathfrak{x} = \mathfrak{x}[x, 0].
+\]
+\end{proposition}
+
+\begin{proof}
+设 \(\mathfrak{x}\) 固定，令 \(\mathfrak{M}\) 为使上式成立的全体 \(x\) 所成的集合。
+
+(I) 由定理 277，
+\[
+\sum_{n=1}^{1} \mathfrak{x} = \mathfrak{x} = \mathfrak{x}\mathfrak{e} = \mathfrak{x}[1, 0],
+\]
+故 \(1\) 属于 \(\mathfrak{M}\)。
+
+(II) 若 \(x\) 属于 \(\mathfrak{M}\)，则由定理 278\footnote{此处将定理 278 中的 \(\mathfrak{f}\) 取为对一切 \(n \le x + 1\) 定义的常值函数 \(\mathfrak{f}(n) = \mathfrak{x}\)（从而 \(\mathfrak{f}(x + 1) = \mathfrak{x}\)），于是递推公式 \(\sum_{n=1}^{x+1} \mathfrak{f}(n) = \bigl(\sum_{n=1}^{x} \mathfrak{f}(n)\bigr) + \mathfrak{f}(x + 1)\) 即给出 \(\sum_{n=1}^{x+1} \mathfrak{x} = \sum_{n=1}^{x} \mathfrak{x} + \mathfrak{x}\)。}得
+\[
+\sum_{n=1}^{x+1} \mathfrak{x}
+= \sum_{n=1}^{x} \mathfrak{x} + \mathfrak{x}
+= \mathfrak{x}[x, 0] + \mathfrak{x}[1, 0]
+= \mathfrak{x}([x, 0] + [1, 0])
+= \mathfrak{x}[x + 1, 0].
+\]
+故 \(x + 1\) 属于 \(\mathfrak{M}\)。
+
+因此断言对一切 \(x\) 成立。
+\end{proof}
+
+\begin{proposition}
+若 \(\mathfrak{f}(1)\) 与 \(\mathfrak{f}(1 + 1)\) 有定义，则
+\[
+\revsum_{n=1}^{1+1} \mathfrak{f}(n) = \mathfrak{f}(1) \neuop \mathfrak{f}(1 + 1).
+\]
+\end{proposition}
+
+\begin{proof}
+由定理 278 与定理 277，
+\[
+\revsum_{n=1}^{1+1} \mathfrak{f}(n)
+= \Bigl(\revsum_{n=1}^{1} \mathfrak{f}(n)\Bigr) \neuop \mathfrak{f}(1 + 1)
+= \mathfrak{f}(1) \neuop \mathfrak{f}(1 + 1).\qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+若 \(\mathfrak{f}(n)\) 对 \(n \le x + y\) 有定义，则
+\[
+\revsum_{n=1}^{x+y} \mathfrak{f}(n)
+= \Bigl(\revsum_{n=1}^{x} \mathfrak{f}(n)\Bigr) \neuop \Bigl(\revsum_{n=1}^{y} \mathfrak{f}(x + n)\Bigr).
+\]
+\end{proposition}
+
+\begin{proof}
+固定 \(x\)，令 \(\mathfrak{M}\) 为使上式成立的全体 \(y\) 所成的集合。
+
+(I) 若 \(\mathfrak{f}(n)\) 对 \(n \le x + 1\) 有定义，则由定理 278 与定理 277 得
+\[
+\revsum_{n=1}^{x+1} \mathfrak{f}(n)
+= \Bigl(\revsum_{n=1}^{x} \mathfrak{f}(n)\Bigr) \neuop \mathfrak{f}(x + 1)
+= \Bigl(\revsum_{n=1}^{x} \mathfrak{f}(n)\Bigr) \neuop \Bigl(\revsum_{n=1}^{1} \mathfrak{f}(x + n)\Bigr).
+\]
+故 \(1\) 属于 \(\mathfrak{M}\)。
+
+(II) 设 \(y\) 属于 \(\mathfrak{M}\)。若 \(\mathfrak{f}(n)\) 对 \(n \le x + (y + 1)\) 有定义，则由定理 278（以 \(x + y\) 代 \(x\)）得
+\begin{align*}
+\revsum_{n=1}^{x+(y+1)} \mathfrak{f}(n)
+&= \revsum_{n=1}^{(x+y)+1} \mathfrak{f}(n)
+ = \Bigl(\revsum_{n=1}^{x+y} \mathfrak{f}(n)\Bigr) \neuop \mathfrak{f}((x + y) + 1)\\
+&= \Bigl(\Bigl(\revsum_{n=1}^{x} \mathfrak{f}(n)\Bigr) \neuop \Bigl(\revsum_{n=1}^{y} \mathfrak{f}(x + n)\Bigr)\Bigr) \neuop \mathfrak{f}(x + (y + 1))\\
+&= \Bigl(\revsum_{n=1}^{x} \mathfrak{f}(n)\Bigr) \neuop \Bigl(\Bigl(\revsum_{n=1}^{y} \mathfrak{f}(x + n)\Bigr) \neuop \mathfrak{f}(x + (y + 1))\Bigr),
+\end{align*}
+再由定理 278（以 \(y\) 代 \(x\)，以 \(\mathfrak{f}(x + n)\) 代 \(\mathfrak{f}(n)\)）得
+\[
+= \Bigl(\revsum_{n=1}^{x} \mathfrak{f}(n)\Bigr) \neuop \Bigl(\revsum_{n=1}^{y+1} \mathfrak{f}(x + n)\Bigr).
+\]
+故 \(y + 1\) 属于 \(\mathfrak{M}\)，定理证毕。
+\end{proof}
+
+\begin{supplement}[补充说明]
+在证明 (II) 的连等式中：第二个等号转入第三行时，因为 \(\mathfrak{f}(n)\) 对一切 \(n \le x + (y + 1) = (x + y) + 1\) 有定义，故对 \(n \le x + y\) 也有定义，从而可代入归纳假设 \(y \in \mathfrak{M}\)，即
+\(\revsum_{n=1}^{x+y}\mathfrak{f}(n) = \bigl(\revsum_{n=1}^{x}\mathfrak{f}(n)\bigr) \neuop \bigl(\revsum_{n=1}^{y}\mathfrak{f}(x + n)\bigr)\)，并利用整数加法结合律将 \((x + y) + 1\) 写为 \(x + (y + 1)\)；紧接着的一步用到了 \(\neuop\) 的结合律（分别对应复数加法结合律定理 211 与乘法结合律定理 226）。
+\end{supplement}
+
+\begin{proposition}
+若 \(\mathfrak{f}(n)\) 与 \(\mathfrak{g}(n)\) 对 \(n \le x\) 有定义，则
+\[
+\revsum_{n=1}^{x} (\mathfrak{f}(n) \neuop \mathfrak{g}(n))
+= \Bigl(\revsum_{n=1}^{x} \mathfrak{f}(n)\Bigr) \neuop \Bigl(\revsum_{n=1}^{x} \mathfrak{g}(n)\Bigr).
+\]
+\end{proposition}
+
+\begin{proof}
+令 \(\mathfrak{M}\) 为使上式成立的全体 \(x\) 所成的集合。
+
+(I) 若 \(\mathfrak{f}(1)\) 与 \(\mathfrak{g}(1)\) 有定义，则
+\[
+\revsum_{n=1}^{1} (\mathfrak{f}(n) \neuop \mathfrak{g}(n))
+= \mathfrak{f}(1) \neuop \mathfrak{g}(1)
+= \Bigl(\revsum_{n=1}^{1} \mathfrak{f}(n)\Bigr) \neuop \Bigl(\revsum_{n=1}^{1} \mathfrak{g}(n)\Bigr).
+\]
+故 \(1\) 属于 \(\mathfrak{M}\)。
+
+(II) 设 \(x\) 属于 \(\mathfrak{M}\)。若 \(\mathfrak{f}(n)\) 与 \(\mathfrak{g}(n)\) 对 \(n \le x + 1\) 有定义，则注意到
+\begin{align*}
+(\mathfrak{x} \neuop \mathfrak{y}) \neuop (\mathfrak{z} \neuop \mathfrak{u})
+&= ((\mathfrak{x} \neuop \mathfrak{y}) \neuop \mathfrak{z}) \neuop \mathfrak{u}
+ = (\mathfrak{z} \neuop (\mathfrak{x} \neuop \mathfrak{y})) \neuop \mathfrak{u}\\
+&= ((\mathfrak{z} \neuop \mathfrak{x}) \neuop \mathfrak{y}) \neuop \mathfrak{u}
+ = (\mathfrak{z} \neuop \mathfrak{x}) \neuop (\mathfrak{y} \neuop \mathfrak{u})
+ = (\mathfrak{x} \neuop \mathfrak{z}) \neuop (\mathfrak{y} \neuop \mathfrak{u}),
+\end{align*}
+从而有
+\begin{align*}
+\revsum_{n=1}^{x+1} (\mathfrak{f}(n) \neuop \mathfrak{g}(n))
+&= \Bigl(\revsum_{n=1}^{x} (\mathfrak{f}(n) \neuop \mathfrak{g}(n))\Bigr) \neuop (\mathfrak{f}(x + 1) \neuop \mathfrak{g}(x + 1))\\
+&= \Bigl(\Bigl(\revsum_{n=1}^{x} \mathfrak{f}(n)\Bigr) \neuop \Bigl(\revsum_{n=1}^{x} \mathfrak{g}(n)\Bigr)\Bigr)
+   \neuop (\mathfrak{f}(x + 1) \neuop \mathfrak{g}(x + 1))\\
+&= \Bigl(\Bigl(\revsum_{n=1}^{x} \mathfrak{f}(n)\Bigr) \neuop \mathfrak{f}(x + 1)\Bigr)
+   \neuop \Bigl(\Bigl(\revsum_{n=1}^{x} \mathfrak{g}(n)\Bigr) \neuop \mathfrak{g}(x + 1)\Bigr)\\
+&= \Bigl(\revsum_{n=1}^{x+1} \mathfrak{f}(n)\Bigr) \neuop \Bigl(\revsum_{n=1}^{x+1} \mathfrak{g}(n)\Bigr).
+\end{align*}
+于是 \(x + 1\) 属于 \(\mathfrak{M}\)，断言恒成立。
+\end{proof}
+
+\begin{proposition}
+设 \(s(n)\) 在满足 \(n \le x\) 的各数 \(n\) 与满足 \(m \le x\) 的各数 \(m\) 之间建立对应，\(\mathfrak{f}(n)\) 对 \(n \le x\) 有定义。则
+\[
+\revsum_{n=1}^{x} \mathfrak{f}(s(n)) = \revsum_{n=1}^{x} \mathfrak{f}(n).
+\]
+\end{proposition}
+
+\begin{proof}
+简记
+\[
+\mathfrak{f}(s(n)) = \mathfrak{g}(n).
+\]
+令 \(\mathfrak{M}\) 为使断言
+\[
+\revsum_{n=1}^{x} \mathfrak{g}(n) = \revsum_{n=1}^{x} \mathfrak{f}(n)
+\]
+（对一切允许的 \(s\) 与 \(\mathfrak{f}\)）成立的全体 \(x\) 所成的集合。
+
+(I) 当 \(x = 1\) 时，必有 \(s(1) = 1\)，故若 \(\mathfrak{f}(1)\) 有定义，则
+\[
+\revsum_{n=1}^{1} \mathfrak{g}(n) = \mathfrak{g}(1) = \mathfrak{f}(1) = \revsum_{n=1}^{1} \mathfrak{f}(n).
+\]
+故 \(1\) 属于 \(\mathfrak{M}\)。
+
+(II) 设 \(x\) 属于 \(\mathfrak{M}\)。设 \(s(n)\) 在满足 \(n \le x + 1\) 的各数 \(n\) 与满足 \(m \le x + 1\) 的各数 \(m\) 之间建立对应，且 \(\mathfrak{f}(n)\) 对 \(n \le x + 1\) 有定义。
+
+(1) 若 \(s(x + 1) = x + 1\)，则 \(s(n)\) 在满足 \(n \le x\) 的各数 \(n\) 与满足 \(m \le x\) 的各数 \(m\) 之间建立对应。此时
+\[
+\revsum_{n=1}^{x} \mathfrak{g}(n) = \revsum_{n=1}^{x} \mathfrak{f}(n),\qquad
+\mathfrak{g}(x + 1) = \mathfrak{f}(x + 1),
+\]
+从而
+\[
+\revsum_{n=1}^{x+1} \mathfrak{g}(n)
+= \Bigl(\revsum_{n=1}^{x} \mathfrak{g}(n)\Bigr) \neuop \mathfrak{g}(x + 1)
+= \Bigl(\revsum_{n=1}^{x} \mathfrak{f}(n)\Bigr) \neuop \mathfrak{f}(x + 1)
+= \revsum_{n=1}^{x+1} \mathfrak{f}(n).
+\]
+
+(2) 若 \(s(x + 1) < x + 1\) 且 \(s(1) = 1\)，则 \(s(n)\) 在满足 \(1 + 1 \le n \le x + 1\) 的各数 \(n\) 与满足 \(1 + 1 \le m \le x + 1\) 的各数 \(m\) 之间建立对应；因此 \(s(1 + n) - 1\) 在满足 \(n \le x\) 的各数 \(n\) 与满足 \(m \le x\) 的各数 \(m\) 之间建立对应。从而
+\[
+\revsum_{n=1}^{x} \mathfrak{g}(1 + n)
+= \revsum_{n=1}^{x} \mathfrak{f}(s(1 + n))
+= \revsum_{n=1}^{x} \mathfrak{f}(1 + (s(1 + n) - 1))
+= \revsum_{n=1}^{x} \mathfrak{f}(1 + n),
+\]
+于是按定理 281 得
+\[
+\revsum_{n=1}^{x+1} \mathfrak{g}(n)
+= \mathfrak{g}(1) \neuop \Bigl(\revsum_{n=1}^{x} \mathfrak{g}(1 + n)\Bigr)
+= \mathfrak{f}(1) \neuop \Bigl(\revsum_{n=1}^{x} \mathfrak{f}(1 + n)\Bigr)
+= \revsum_{n=1}^{x+1} \mathfrak{f}(n).
+\]
+
+(3) 若 \(s(x + 1) < x + 1\) 且 \(s(1) > 1\)，则记
+\[
+s(1) = a,
+\]
+并由
+\[
+1 \le b \le x + 1,\qquad s(b) = 1
+\]
+确定 \(b\)。于是
+\[
+a > 1,\qquad b > 1.
+\]
+
+(\(\alpha\)) 设 \(a < x + 1\)。则
+\[
+s_1(n) =
+\begin{cases}
+1, & \text{当 } n = 1 \text{ 时},\\
+a, & \text{当 } n = b \text{ 时},\\
+s(n), & \text{当 } 1 < n \le x + 1,\ n \neq b \text{ 时}
+\end{cases}
+\]
+与
+\[
+s_2(n) =
+\begin{cases}
+a, & \text{当 } n = 1 \text{ 时},\\
+1, & \text{当 } n = a \text{ 时},\\
+n, & \text{当 } 1 < n \le x + 1,\ n \neq a \text{ 时}
+\end{cases}
+\]
+都在满足 \(n \le x + 1\) 的各数 \(n\) 与满足 \(m \le x + 1\) 的各数 \(m\) 之间建立对应。
+
+此时对一切 \(n \le x + 1\) 都有
+\[
+s(n) = s_2(s_1(n)).
+\]
+这是因为在 \(s_2(s_1(n))\) 之下，
+\begin{align*}
+&1 \text{ 经由 } 1 \text{ 映到 } a = s(1),\\
+&b \text{ 经由 } a \text{ 映到 } 1 = s(b),\\
+&\text{其他每个 } n \le x + 1 \text{ 经由 } s(n) \text{ 映到 } s(n).
+\end{align*}
+\(s_1(n)\) 保持 \(1\) 不变，\(s_2(n)\) 保持 \(x + 1\) 不变。故由 (2) 与 (1) 得\footnote{1930 年德文初版此处中间项误印为 \(\revsum_{n=1}^{x+1}\mathfrak{f}(s_1(n))\)（且下文 (\(\beta\)) 中间项相应误印为 \(\revsum_{n=1}^{x+1}\mathfrak{f}(s_3(n))\)）。按本句“由 (2) 与 (1)”的顺序，先对函数 \(\mathfrak{h}(m)=\mathfrak{f}(s_2(m))\) 与置换 \(s_1\)（满足 \(s_1(1)=1,\ s_1(x+1)<x+1\)）应用 (2) 消去内层的 \(s_1\)，得 \(\revsum_{n=1}^{x+1}\mathfrak{f}(s_2(n))\)，再对 \(s_2\)（满足 \(s_2(x+1)=x+1\)）应用 (1) 得 \(\revsum_{n=1}^{x+1}\mathfrak{f}(n)\)。下文 (\(\beta\)) 同理，先对函数 \(\mathfrak{h}(m)=\mathfrak{f}(s_1(m))\) 与置换 \(s_3\) 应用 (1) 消去内层的 \(s_3\)，得 \(\revsum_{n=1}^{x+1}\mathfrak{f}(s_1(n))\)，再对 \(s_1\) 应用 (2) 得 \(\revsum_{n=1}^{x+1}\mathfrak{f}(n)\)。}
+\[
+\revsum_{n=1}^{x+1} \mathfrak{g}(n)
+= \revsum_{n=1}^{x+1} \mathfrak{f}(s(n))
+= \revsum_{n=1}^{x+1} \mathfrak{f}(s_2(s_1(n)))
+= \revsum_{n=1}^{x+1} \mathfrak{f}(s_2(n))
+= \revsum_{n=1}^{x+1} \mathfrak{f}(n).
+\]
+
+(\(\beta\)) 设 \(a = x + 1\) 且 \(b < x + 1\)。则（仍沿用 (\(\alpha\)) 中 \(s_1(n)\) 的定义）
+\[
+s_3(n) =
+\begin{cases}
+b, & \text{当 } n = 1 \text{ 时},\\
+1, & \text{当 } n = b \text{ 时},\\
+n, & \text{当 } 1 < n \le x + 1,\ n \neq b \text{ 时}
+\end{cases}
+\]
+在满足 \(n \le x + 1\) 的各数 \(n\) 与满足 \(m \le x + 1\) 的各数 \(m\) 之间建立对应。并且对一切 \(n \le x + 1\) 都有
+\[
+s(n) = s_1(s_3(n)).
+\]
+这是因为在 \(s_1(s_3(n))\) 之下，
+\begin{align*}
+&1 \text{ 经由 } b \text{ 映到 } a = s(1),\\
+&b \text{ 经由 } 1 \text{ 映到 } 1 = s(b),\\
+&\text{其他每个 } n \le x + 1 \text{ 经由 } n \text{ 映到 } s(n).
+\end{align*}
+\(s_3(n)\) 保持 \(x + 1\) 不变。故由 (1) 与 (2) 得
+\[
+\revsum_{n=1}^{x+1} \mathfrak{g}(n)
+= \revsum_{n=1}^{x+1} \mathfrak{f}(s(n))
+= \revsum_{n=1}^{x+1} \mathfrak{f}(s_1(s_3(n)))
+= \revsum_{n=1}^{x+1} \mathfrak{f}(s_1(n))
+= \revsum_{n=1}^{x+1} \mathfrak{f}(n).
+\]
+
+(\(\gamma\)) 设 \(a = b = x + 1\)。
+
+若 \(x = 1\)，则
+\[
+\revsum_{n=1}^{x+1} \mathfrak{g}(n) = \revsum_{n=1}^{x+1} \mathfrak{f}(n)
+\]
+是显然的。
+
+若 \(x > 1\)，则
+\[
+s_4(n) =
+\begin{cases}
+1, & \text{当 } n = 1 \text{ 时},\\
+x + 1, & \text{当 } n = x + 1 \text{ 时},\\
+s(n), & \text{当 } 1 < n < x + 1 \text{ 时}
+\end{cases}
+\]
+在满足 \(n \le x + 1\) 的各数 \(n\) 与满足 \(m \le x + 1\) 的各数 \(m\) 之间建立对应。从而按 (1) 有
+\begin{align*}
+\revsum_{n=1}^{x+1} \mathfrak{g}(n)
+&= \Bigl(\revsum_{n=1}^{x} \mathfrak{g}(n)\Bigr) \neuop \mathfrak{g}(x + 1)
+ = \Bigl(\mathfrak{g}(1) \neuop \revsum_{n=1}^{x-1} \mathfrak{g}(n + 1)\Bigr) \neuop \mathfrak{g}(x + 1)\\
+&= \mathfrak{g}(1) \neuop \Bigl(\Bigl(\revsum_{n=1}^{x-1} \mathfrak{g}(n + 1)\Bigr) \neuop \mathfrak{g}(x + 1)\Bigr)\\
+&= \Bigl(\mathfrak{g}(x + 1) \neuop \revsum_{n=1}^{x-1} \mathfrak{g}(n + 1)\Bigr) \neuop \mathfrak{g}(1)\\
+&= \Bigl(\mathfrak{f}(s(x + 1)) \neuop \revsum_{n=1}^{x-1} \mathfrak{f}(s(n + 1))\Bigr) \neuop \mathfrak{f}(s(1))\\
+&= \Bigl(\mathfrak{f}(1) \neuop \revsum_{n=1}^{x-1} \mathfrak{f}(s_4(n + 1))\Bigr) \neuop \mathfrak{f}(x + 1)\\
+&= \Bigl(\mathfrak{f}(s_4(1)) \neuop \revsum_{n=1}^{x-1} \mathfrak{f}(s_4(n + 1))\Bigr) \neuop \mathfrak{f}(s_4(x + 1))\\
+&= \Bigl(\revsum_{n=1}^{x} \mathfrak{f}(s_4(n))\Bigr) \neuop \mathfrak{f}(s_4(x + 1))
+ = \revsum_{n=1}^{x+1} \mathfrak{f}(s_4(n))
+ = \revsum_{n=1}^{x+1} \mathfrak{f}(n).
+\end{align*}
+
+因此 \(x + 1\) 属于 \(\mathfrak{M}\)，定理证毕。
+\end{proof}
+
+在定义 70 及定理 284 至定理 286 中，破例规定拉丁字母表示（不必为正的）整数。
+
+\begin{definition}
+设 \(y \le x\)，\(\mathfrak{f}(n)\) 对 \(y \le n \le x\) 有定义。则定义
+\[
+\revsum_{n=y}^{x} \mathfrak{f}(n) = \revsum_{n=1}^{(x+1)-y} \mathfrak{f}((n + y) - 1).
+\]
+其中 \(n\) 也可以替换为任意其他表示整数的字母。
+
+注意：\(x + 1 > y\)；对 \(1 \le n \le (x + 1) - y\) 有
+\[
+y \le (n + y) - 1 \le x;
+\]
+并且当 \(y = 1\) 时，定义 70（理所当然地）与定义 69 一致。
+\end{definition}
+
+\begin{proposition}
+设 \(y \le u < x\)，\(\mathfrak{f}(n)\) 对 \(y \le n \le x\) 有定义。则
+\[
+\revsum_{n=y}^{x} \mathfrak{f}(n)
+= \Bigl(\revsum_{n=y}^{u} \mathfrak{f}(n)\Bigr) \neuop \Bigl(\revsum_{n=u+1}^{x} \mathfrak{f}(n)\Bigr).
+\]
+\end{proposition}
+
+\begin{proof}
+由定义 70 与定理 281，
+\begin{align*}
+\revsum_{n=y}^{x} \mathfrak{f}(n)
+&= \revsum_{n=1}^{(x+1)-y} \mathfrak{f}((n + y) - 1)\\
+&= \Bigl(\revsum_{n=1}^{(u+1)-y} \mathfrak{f}((n + y) - 1)\Bigr)
+   \neuop \Bigl(\revsum_{n=1}^{x-u} \mathfrak{f}(((((u + 1) - y) + n) + y) - 1)\Bigr);
+\end{align*}
+因为
+\begin{align*}
+((u + 1) - y) + (x - u)
+&= (x + (-u)) + ((u + 1) + (-y))\\
+&= (x + ((-u) + (u + 1))) + (-y)
+ = (x + 1) - y.
+\end{align*}
+又因为
+\begin{align*}
+(((u + 1) - y) + n) + y
+&= ((u + 1) - y) + (y + n)\\
+&= (((u + 1) - y) + y) + n
+ = n + (u + 1),
+\end{align*}
+故由定义 70 得
+\begin{align*}
+\revsum_{n=y}^{x} \mathfrak{f}(n)
+&= \Bigl(\revsum_{n=y}^{u} \mathfrak{f}(n)\Bigr)
+   \neuop \Bigl(\revsum_{n=1}^{(x+1)-(u+1)} \mathfrak{f}((n + (u + 1)) - 1)\Bigr)\\
+&= \Bigl(\revsum_{n=y}^{u} \mathfrak{f}(n)\Bigr)
+   \neuop \Bigl(\revsum_{n=u+1}^{x} \mathfrak{f}(n)\Bigr).\qedhere
+\end{align*}
+\end{proof}
+
+\begin{proposition}
+设 \(y \le x\)，\(\mathfrak{f}(n)\) 对 \(y \le n \le x\) 有定义。则
+\[
+\revsum_{n=y}^{x} \mathfrak{f}(n) = \revsum_{n=y+v}^{x+v} \mathfrak{f}(n - v).
+\]
+\end{proposition}
+
+\begin{proof}
+由定义 70，所要证明的等式左端为
+\[
+\revsum_{n=1}^{(x+1)-y} \mathfrak{f}((n + y) - 1),
+\]
+右端（注意当 \(y + v \le n \le x + v\) 时有 \(y \le n - v \le x\)）为
+\[
+\revsum_{n=1}^{((x+v)+1)-(y+v)} \mathfrak{f}(((n + (y + v)) - 1) - v);
+\]
+其中
+\begin{align*}
+((x + v) + 1) - (y + v)
+&= (1 + (x + v)) + ((-v) + (-y))\\
+&= (1 + ((x + v) + (-v))) + (-y) = (1 + x) - y = (x + 1) - y,
+\end{align*}
+且
+\begin{align*}
+((n + (y + v)) - 1) - v
+&= (n + (y + v)) - (1 + v) = ((n + y) + v) + (-v + (-1))\\
+&= (((n + y) + v) + (-v)) + (-1)\\
+&= ((n + y) + (v + (-v))) - 1 = (n + y) - 1.\qedhere
+\end{align*}
+\end{proof}
+
+\begin{proposition}
+设 \(y \le x\)，\(\mathfrak{f}(n)\) 对 \(y \le n \le x\) 有定义。设 \(s(n)\) 在满足 \(y \le n \le x\) 的各数 \(n\) 与满足 \(y \le m \le x\) 的各数 \(m\) 之间建立对应。则
+\[
+\revsum_{n=y}^{x} \mathfrak{f}(s(n)) = \revsum_{n=y}^{x} \mathfrak{f}(n).
+\]
+\end{proposition}
+
+\begin{proof}
+映射
+\[
+s_1(n) = s((n + y) - 1) - (y - 1)
+\]
+在满足 \(n \le (x + 1) - y\) 的正整数 \(n\) 与满足 \(m \le (x + 1) - y\) 的正整数 \(m\) 之间建立对应。因此由定理 283 得
+\begin{align*}
+\revsum_{n=y}^{x} \mathfrak{f}(s(n))
+&= \revsum_{n=1}^{(x+1)-y} \mathfrak{f}(s((n + y) - 1))
+ = \revsum_{n=1}^{(x+1)-y} \mathfrak{f}(s_1(n) + (y - 1))\\
+&= \revsum_{n=1}^{(x+1)-y} \mathfrak{f}(n + (y - 1))
+ = \revsum_{n=1}^{(x+1)-y} \mathfrak{f}((n + y) - 1)
+ = \revsum_{n=y}^{x} \mathfrak{f}(n).\qedhere
+\end{align*}
+\end{proof}
+
+除了记号
+\[
+\sum_{n=y}^{x} \mathfrak{f}(n)
+\]
+之外，通常也采用较随意（松散）的写法
+\[
+\mathfrak{f}(y) + \mathfrak{f}(y + 1) + \cdots + \mathfrak{f}(x)
+\]
+（对于积也有类似写法）；但像
+\[
+\mathfrak{f}(1) + \mathfrak{f}(1 + 1) + \mathfrak{f}((1 + 1) + 1) + \mathfrak{f}(((1 + 1) + 1) + 1)
+\]
+这样的写法则是完全无可挑剔的，换言之即\footnote{下式首次出现四个德文哥特体小写字母：\(\mathfrak{a}\) 对应英文字母 a，德语读音（IPA）\ipa{[aː]}，英文读音 \ipa{/eɪ/}；\(\mathfrak{b}\) 对应 b，德语 \ipa{[beː]}，英文 \ipa{/biː/}；\(\mathfrak{c}\) 对应 c，德语 \ipa{[tseː]}，英文 \ipa{/siː/}；\(\mathfrak{d}\) 对应 d，德语 \ipa{[deː]}，英文 \ipa{/diː/}。}
+\[
+\mathfrak{a} + \mathfrak{b} + \mathfrak{c} + \mathfrak{d}
+\]
+（它按定义归结为先前的加法，意即 \(((\mathfrak{a} + \mathfrak{b}) + \mathfrak{c}) + \mathfrak{d}\)），或者例如\footnote{下式新出现十一个德文哥特体小写字母（原著刻意跳过专用字母 \(\mathfrak{e}, \mathfrak{n}\) 以及 \(\mathfrak{j}\)）：\(\mathfrak{i}\) 对应英文字母 i，德语读音（IPA）\ipa{[iː]}，英文读音 \ipa{/aɪ/}；\(\mathfrak{k}\) 对应 k，德语 \ipa{[kaː]}，英文 \ipa{/keɪ/}；\(\mathfrak{l}\) 对应 l，德语 \ipa{[ɛl]}，英文 \ipa{/ɛl/}；\(\mathfrak{m}\) 对应 m，德语 \ipa{[ɛm]}，英文 \ipa{/ɛm/}；\(\mathfrak{o}\) 对应 o，德语 \ipa{[oː]}，英文：英 \ipa{/əʊ/}，美 \ipa{/oʊ/}；\(\mathfrak{p}\) 对应 p，德语 \ipa{[peː]}，英文 \ipa{/piː/}；\(\mathfrak{q}\) 对应 q，德语 \ipa{[kuː]}，英文 \ipa{/kjuː/}；\(\mathfrak{r}\) 对应 r，德语 \ipa{[ɛʁ]}（或 \ipa{[ɛr]}），英文：英 \ipa{/ɑː/}，美 \ipa{/ɑːr/}；\(\mathfrak{s}\) 对应 s，德语 \ipa{[ɛs]}，英文 \ipa{/ɛs/}；\(\mathfrak{t}\) 对应 t，德语 \ipa{[teː]}，英文 \ipa{/tiː/}；\(\mathfrak{w}\) 对应 w，德语 \ipa{[veː]}，英文 \ipa{/ˈdʌbəljuː/}。}
+\[
+\mathfrak{a}\mathfrak{b}\mathfrak{c}\mathfrak{d}\mathfrak{f}\mathfrak{g}\mathfrak{h}\mathfrak{i}\mathfrak{k}\mathfrak{l}\mathfrak{m}\mathfrak{o}\mathfrak{p}\mathfrak{q}\mathfrak{r}\mathfrak{s}\mathfrak{t}\mathfrak{u}\mathfrak{v}\mathfrak{w}\mathfrak{x}\mathfrak{y}\mathfrak{z}.
+\]
+我们也可以放心地写作
+\[
+\mathfrak{a} - \mathfrak{b} + \mathfrak{c}
+\]
+来表示
+\[
+\mathfrak{a} + (-\mathfrak{b}) + \mathfrak{c},
+\]
+因为它无论如何指的都是
+\[
+\mathfrak{f}(1) + \mathfrak{f}(1 + 1) + \mathfrak{f}((1 + 1) + 1),
+\]
+其中
+\[
+\mathfrak{f}(1) = \mathfrak{a},\qquad \mathfrak{f}(1 + 1) = -\mathfrak{b},\qquad \mathfrak{f}((1 + 1) + 1) = \mathfrak{c}.
+\]
+
+从现在起，小写拉丁字母再次表示正整数。
+
+\begin{proposition}
+若 \(\mathfrak{f}(n)\) 对 \(n \le x\) 有定义，则存在一个 \(\Xi\)，使得
+\[
+\left|\sum_{n=1}^{x} \mathfrak{f}(n)\right| \le \Xi,\qquad
+\sum_{n=1}^{x} [|\mathfrak{f}(n)|, 0] = [\Xi, 0].
+\]
+\end{proposition}
+
+\begin{proof}
+令 \(\mathfrak{M}\) 为使上述 \(\Xi\) 存在（对任意 \(\mathfrak{f}(n)\)）的全体 \(x\) 所成的集合。
+
+(I) 若 \(\mathfrak{f}(1)\) 有定义，则
+\[
+\left|\sum_{n=1}^{1} \mathfrak{f}(n)\right| = |\mathfrak{f}(1)|,\qquad
+\sum_{n=1}^{1} [|\mathfrak{f}(n)|, 0] = [|\mathfrak{f}(1)|, 0];
+\]
+因此取
+\[
+\Xi = |\mathfrak{f}(1)|
+\]
+在 \(x = 1\) 时即满足要求。故 \(1\) 属于 \(\mathfrak{M}\)。
+
+(II) 设 \(x\) 属于 \(\mathfrak{M}\)。若 \(\mathfrak{f}(n)\) 对 \(n \le x + 1\) 有定义，则存在 \(\Xi_1\) 使得
+\[
+\left|\sum_{n=1}^{x} \mathfrak{f}(n)\right| \le \Xi_1,\qquad
+\sum_{n=1}^{x} [|\mathfrak{f}(n)|, 0] = [\Xi_1, 0].
+\]
+由定理 278 与定理 271 得
+\[
+\left|\sum_{n=1}^{x+1} \mathfrak{f}(n)\right|
+= \left|\sum_{n=1}^{x} \mathfrak{f}(n) + \mathfrak{f}(x + 1)\right|
+\le \left|\sum_{n=1}^{x} \mathfrak{f}(n)\right| + |\mathfrak{f}(x + 1)|
+\le \Xi_1 + |\mathfrak{f}(x + 1)|,
+\]
+故若令
+\[
+\Xi = \Xi_1 + |\mathfrak{f}(x + 1)|,
+\]
+则有
+\[
+\left|\sum_{n=1}^{x+1} \mathfrak{f}(n)\right| \le \Xi.
+\]
+另一方面，由定理 278 得
+\begin{align*}
+\sum_{n=1}^{x+1} [|\mathfrak{f}(n)|, 0]
+&= \sum_{n=1}^{x} [|\mathfrak{f}(n)|, 0] + [|\mathfrak{f}(x + 1)|, 0]\\
+&= [\Xi_1, 0] + [|\mathfrak{f}(x + 1)|, 0]
+ = [\Xi_1 + |\mathfrak{f}(x + 1)|,\ 0 + 0] = [\Xi, 0].
+\end{align*}
+因此 \(\Xi\) 在 \(x + 1\) 时满足要求；从而 \(x + 1\) 属于 \(\mathfrak{M}\)，定理证毕。
+\end{proof}
+
+\begin{proposition}
+若 \(\mathfrak{f}(n)\) 对 \(n \le x\) 有定义，则
+\[
+\left[\left|\prod_{n=1}^{x} \mathfrak{f}(n)\right|, 0\right]
+= \prod_{n=1}^{x} [|\mathfrak{f}(n)|, 0].
+\]
+\end{proposition}
+
+\begin{proof}
+令 \(\mathfrak{M}\) 为使上式成立的全体 \(x\) 所成的集合。
+
+(I) 若 \(\mathfrak{f}(1)\) 有定义，则
+\[
+\left[\left|\prod_{n=1}^{1} \mathfrak{f}(n)\right|, 0\right]
+= [|\mathfrak{f}(1)|, 0]
+= \prod_{n=1}^{1} [|\mathfrak{f}(n)|, 0].
+\]
+因此 \(1\) 属于 \(\mathfrak{M}\)。
+
+(II) 设 \(x\) 属于 \(\mathfrak{M}\)。若 \(\mathfrak{f}(n)\) 对 \(n \le x + 1\) 有定义，则由定理 278 与定理 268 得
+\begin{align*}
+\prod_{n=1}^{x+1} [|\mathfrak{f}(n)|, 0]
+&= \Bigl(\prod_{n=1}^{x} [|\mathfrak{f}(n)|, 0]\Bigr) \cdot [|\mathfrak{f}(x + 1)|, 0]\\
+&= \left[\left|\prod_{n=1}^{x} \mathfrak{f}(n)\right|, 0\right] \cdot [|\mathfrak{f}(x + 1)|, 0]\\
+&= \left[\left|\prod_{n=1}^{x} \mathfrak{f}(n)\right| \cdot |\mathfrak{f}(x + 1)| - 0\cdot 0,\
+         \left|\prod_{n=1}^{x} \mathfrak{f}(n)\right| \cdot 0 + 0\cdot |\mathfrak{f}(x + 1)|\right]\\
+&= \left[\left|\prod_{n=1}^{x} \mathfrak{f}(n)\right| \cdot |\mathfrak{f}(x + 1)|, 0\right]
+ = \left[\left|\Bigl(\prod_{n=1}^{x} \mathfrak{f}(n)\Bigr) \cdot \mathfrak{f}(x + 1)\right|, 0\right]\\
+&= \left[\left|\prod_{n=1}^{x+1} \mathfrak{f}(n)\right|, 0\right],
+\end{align*}
+因此 \(x + 1\) 属于 \(\mathfrak{M}\)，定理证毕。
+\end{proof}
+
+\begin{proposition}
+若 \(\mathfrak{f}(n)\) 对 \(n \le x\) 有定义，则
+\[
+\prod_{n=1}^{x} \mathfrak{f}(n) = \mathfrak{n}
+\]
+当且仅当存在某个 \(n \le x\) 使得
+\[
+\mathfrak{f}(n) = \mathfrak{n}.
+\]
+\end{proposition}
+
+\begin{proof}
+令 \(\mathfrak{M}\) 为使该论断成立的全体 \(x\) 所成的集合。
+
+(I)
+\[
+\prod_{n=1}^{1} \mathfrak{f}(n) = \mathfrak{n}
+\]
+与
+\[
+\mathfrak{f}(1) = \mathfrak{n}
+\]
+完全相同。因此 \(1\) 属于 \(\mathfrak{M}\)。
+
+(II) 设 \(x\) 属于 \(\mathfrak{M}\)。
+\[
+\prod_{n=1}^{x+1} \mathfrak{f}(n) = \mathfrak{n}
+\]
+意味着
+\[
+\Bigl(\prod_{n=1}^{x} \mathfrak{f}(n)\Bigr) \cdot \mathfrak{f}(x + 1) = \mathfrak{n};
+\]
+由定理 221，其必要且充分条件是
+\[
+\prod_{n=1}^{x} \mathfrak{f}(n) = \mathfrak{n}
+\qquad \text{或} \qquad
+\mathfrak{f}(x + 1) = \mathfrak{n},
+\]
+又因 \(x\) 属于 \(\mathfrak{M}\)，其必要且充分条件即：对某个 \(n \le x\) 或对 \(n = x + 1\) 有 \(\mathfrak{f}(n) = \mathfrak{n}\)。
+
+于是 \(x + 1\) 属于 \(\mathfrak{M}\)，定理证毕。
+\end{proof}
+
+% 仅在本节内局部使用，避免污染全局命令空间
+\let\neuop\relax
+\let\revsum\relax

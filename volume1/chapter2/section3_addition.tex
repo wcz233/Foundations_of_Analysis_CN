@@ -1,0 +1,315 @@
+\section{加法}
+
+\begin{definition}
+所谓 \(\frac{x_1}{x_2} + \frac{y_1}{y_2}\)（\(+\) 读作“加”），是指分数
+\[
+\frac{x_1 y_2 + y_1 x_2}{x_2 y_2}.
+\]
+它称为 \(\frac{x_1}{x_2}\) 与 \(\frac{y_1}{y_2}\) 的\textbf{和}，或称将 \(\frac{y_1}{y_2}\) 加到 \(\frac{x_1}{x_2}\) 上所得的分数。
+\end{definition}
+
+\begin{proposition}
+若
+\[
+\frac{x_1}{x_2} \sim \frac{y_1}{y_2}, \qquad \frac{z_1}{z_2} \sim \frac{u_1}{u_2},
+\]
+则
+\[
+\frac{x_1}{x_2} + \frac{z_1}{z_2} \sim \frac{y_1}{y_2} + \frac{u_1}{u_2}.
+\]
+\end{proposition}
+
+\noindent\textbf{预备说明：}因此，和所在的类只依赖于两个“加数”所属的类。
+
+\begin{proof}
+由假设有
+\[
+x_1 y_2 = y_1 x_2, \qquad z_1 u_2 = u_1 z_2,
+\]
+故
+\[
+(x_1 y_2)(z_2 u_2) = (y_1 x_2)(z_2 u_2), \qquad (z_1 u_2)(x_2 y_2) = (u_1 z_2)(x_2 y_2),
+\]
+于是
+\[
+(x_1 z_2)(y_2 u_2) = (y_1 u_2)(x_2 z_2), \qquad (z_1 x_2)(y_2 u_2) = (u_1 y_2)(x_2 z_2),
+\]
+\[
+(x_1 z_2)(y_2 u_2) + (z_1 x_2)(y_2 u_2) = (y_1 u_2)(x_2 z_2) + (u_1 y_2)(x_2 z_2),
+\]
+\[
+(x_1 z_2 + z_1 x_2)(y_2 u_2) = (y_1 u_2 + u_1 y_2)(x_2 z_2),
+\]
+\[
+\frac{x_1 z_2 + z_1 x_2}{x_2 z_2} \sim \frac{y_1 u_2 + u_1 y_2}{y_2 u_2}.
+\]
+\end{proof}
+
+\begin{proposition}
+\[
+\frac{x_1}{x} + \frac{x_2}{x} \sim \frac{x_1 + x_2}{x}.
+\]
+\end{proposition}
+\begin{proof}
+由定义 13 与定理 40 得
+\[
+\frac{x_1}{x} + \frac{x_2}{x} \sim \frac{x_1 x + x_2 x}{x x} \sim \frac{(x_1 + x_2) x}{x x} \sim \frac{x_1 + x_2}{x}.
+\]
+\end{proof}
+
+\begin{proposition}[加法交换律]
+\[
+\frac{x_1}{x_2} + \frac{y_1}{y_2} \sim \frac{y_1}{y_2} + \frac{x_1}{x_2}.
+\]
+\end{proposition}
+\begin{proof}
+\[
+\frac{x_1}{x_2} + \frac{y_1}{y_2} \sim \frac{x_1 y_2 + y_1 x_2}{x_2 y_2} \sim \frac{y_1 x_2 + x_1 y_2}{y_2 x_2} \sim \frac{y_1}{y_2} + \frac{x_1}{x_2}.
+\]
+\end{proof}
+
+\begin{proposition}[加法结合律]
+\[
+\left(\frac{x_1}{x_2} + \frac{y_1}{y_2}\right) + \frac{z_1}{z_2} \sim \frac{x_1}{x_2} + \left(\frac{y_1}{y_2} + \frac{z_1}{z_2}\right).
+\]
+\end{proposition}
+\begin{proof}
+\[
+\begin{aligned}
+\left(\frac{x_1}{x_2} + \frac{y_1}{y_2}\right) + \frac{z_1}{z_2}
+&\sim \frac{x_1 y_2 + y_1 x_2}{x_2 y_2} + \frac{z_1}{z_2}
+\sim \frac{(x_1 y_2 + y_1 x_2) z_2 + z_1(x_2 y_2)}{(x_2 y_2) z_2} \\
+&\sim \frac{\bigl((x_1 y_2) z_2 + (y_1 x_2) z_2\bigr) + z_1(y_2 x_2)}{x_2(y_2 z_2)} \\
+&\sim \frac{\bigl(x_1(y_2 z_2) + (x_2 y_1) z_2\bigr) + (z_1 y_2) x_2}{x_2(y_2 z_2)} \\
+&\sim \frac{\bigl(x_1(y_2 z_2) + x_2(y_1 z_2)\bigr) + (z_1 y_2) x_2}{x_2(y_2 z_2)} \\
+&\sim \frac{x_1(y_2 z_2) + \bigl((y_1 z_2) x_2 + (z_1 y_2) x_2\bigr)}{x_2(y_2 z_2)} \\
+&\sim \frac{x_1(y_2 z_2) + (y_1 z_2 + z_1 y_2) x_2}{x_2(y_2 z_2)} \\
+&\sim \frac{x_1}{x_2} + \frac{y_1 z_2 + z_1 y_2}{y_2 z_2}
+\sim \frac{x_1}{x_2} + \left(\frac{y_1}{y_2} + \frac{z_1}{z_2}\right).
+\end{aligned}
+\]
+\end{proof}
+
+\begin{proposition}
+\[
+\frac{x_1}{x_2} + \frac{y_1}{y_2} > \frac{x_1}{x_2}.
+\]
+\end{proposition}
+\begin{proof}
+\[
+x_1 y_2 + y_1 x_2 > x_1 y_2,
+\]
+\[
+(x_1 y_2 + y_1 x_2) x_2 > (x_1 y_2) x_2 = x_1(y_2 x_2) = x_1(x_2 y_2),
+\]
+\[
+\frac{x_1}{x_2} + \frac{y_1}{y_2} \sim \frac{x_1 y_2 + y_1 x_2}{x_2 y_2} > \frac{x_1}{x_2}.
+\]
+\end{proof}
+
+\begin{proposition}
+若
+\[
+\frac{x_1}{x_2} > \frac{y_1}{y_2},
+\]
+则
+\[
+\frac{x_1}{x_2} + \frac{z_1}{z_2} > \frac{y_1}{y_2} + \frac{z_1}{z_2}.
+\]
+\end{proposition}
+\begin{proof}
+由
+\[
+x_1 y_2 > y_1 x_2
+\]
+可得
+\[
+(x_1 y_2) z_2 > (y_1 x_2) z_2.
+\]
+由于
+\[
+(x y) z = x(y z) = x(z y) = (x z) y,
+\]
+因此有
+\[
+(x_1 z_2) y_2 > (y_1 z_2) x_2
+\]
+且
+\[
+(z_1 x_2) y_2 = (z_1 y_2) x_2,
+\]
+从而
+\[
+(x_1 z_2 + z_1 x_2) y_2 > (y_1 z_2 + z_1 y_2) x_2,
+\]
+\[
+(x_1 z_2 + z_1 x_2)(y_2 z_2) > (y_1 z_2 + z_1 y_2)(x_2 z_2),
+\]
+\[
+\frac{x_1}{x_2} + \frac{z_1}{z_2} \sim \frac{x_1 z_2 + z_1 x_2}{x_2 z_2} > \frac{y_1 z_2 + z_1 y_2}{y_2 z_2} \sim \frac{y_1}{y_2} + \frac{z_1}{z_2}.
+\]
+\end{proof}
+
+\begin{supplement}[补充说明]
+最后一行中，由定义 13 及定理 44（不等关系对等价代表元的不变性）即得 \(\frac{x_1}{x_2} + \frac{z_1}{z_2} > \frac{y_1}{y_2} + \frac{z_1}{z_2}\)。
+\end{supplement}
+
+\begin{proposition}
+若 \(\frac{x_1}{x_2} > \frac{y_1}{y_2}\)、\(\frac{x_1}{x_2} \sim \frac{y_1}{y_2}\) 或 \(\frac{x_1}{x_2} < \frac{y_1}{y_2}\)，则分别有
+\[
+\frac{x_1}{x_2} + \frac{z_1}{z_2} > \frac{y_1}{y_2} + \frac{z_1}{z_2}, \qquad
+\frac{x_1}{x_2} + \frac{z_1}{z_2} \sim \frac{y_1}{y_2} + \frac{z_1}{z_2}, \qquad
+\frac{x_1}{x_2} + \frac{z_1}{z_2} < \frac{y_1}{y_2} + \frac{z_1}{z_2}.
+\]
+\end{proposition}
+\begin{proof}
+第一部分即定理 61，第二部分包含于定理 56，第三部分由第一部分推出：由
+\[
+\frac{y_1}{y_2} > \frac{x_1}{x_2}
+\]
+得
+\[
+\frac{y_1}{y_2} + \frac{z_1}{z_2} > \frac{x_1}{x_2} + \frac{z_1}{z_2},
+\]
+从而
+\[
+\frac{x_1}{x_2} + \frac{z_1}{z_2} < \frac{y_1}{y_2} + \frac{z_1}{z_2}.
+\]
+\end{proof}
+
+\begin{proposition}
+若 \(\frac{x_1}{x_2} + \frac{z_1}{z_2} > \frac{y_1}{y_2} + \frac{z_1}{z_2}\)、\(\frac{x_1}{x_2} + \frac{z_1}{z_2} \sim \frac{y_1}{y_2} + \frac{z_1}{z_2}\) 或 \(\frac{x_1}{x_2} + \frac{z_1}{z_2} < \frac{y_1}{y_2} + \frac{z_1}{z_2}\)，则分别有
+\[
+\frac{x_1}{x_2} > \frac{y_1}{y_2}, \qquad
+\frac{x_1}{x_2} \sim \frac{y_1}{y_2}, \qquad
+\frac{x_1}{x_2} < \frac{y_1}{y_2}.
+\]
+\end{proposition}
+\begin{proof}
+由定理 62 推出，因为两处的三种情形均互相排斥且穷尽一切可能。
+\end{proof}
+
+\begin{proposition}
+若
+\[
+\frac{x_1}{x_2} > \frac{y_1}{y_2}, \qquad \frac{z_1}{z_2} > \frac{u_1}{u_2},
+\]
+则
+\[
+\frac{x_1}{x_2} + \frac{z_1}{z_2} > \frac{y_1}{y_2} + \frac{u_1}{u_2}.
+\]
+\end{proposition}
+\begin{proof}
+由定理 61 得
+\[
+\frac{x_1}{x_2} + \frac{z_1}{z_2} > \frac{y_1}{y_2} + \frac{z_1}{z_2}
+\]
+以及
+\[
+\frac{y_1}{y_2} + \frac{z_1}{z_2} \sim \frac{z_1}{z_2} + \frac{y_1}{y_2} > \frac{u_1}{u_2} + \frac{y_1}{y_2} \sim \frac{y_1}{y_2} + \frac{u_1}{u_2},
+\]
+故
+\[
+\frac{x_1}{x_2} + \frac{z_1}{z_2} > \frac{y_1}{y_2} + \frac{u_1}{u_2}.
+\]
+\end{proof}
+
+\begin{supplement}[补充说明]
+第二行由定理 58（加法交换律）与定理 61 得到，再由定理 38 与定理 44 推出 \(\frac{y_1}{y_2} + \frac{z_1}{z_2} > \frac{y_1}{y_2} + \frac{u_1}{u_2}\)；最后结合第一行与定理 42、定理 50、定理 43（即 \(>\) 的传递性）即得结论。
+\end{supplement}
+
+\begin{proposition}
+若
+\[
+\frac{x_1}{x_2} \gtrsim \frac{y_1}{y_2}, \quad \frac{z_1}{z_2} > \frac{u_1}{u_2}
+\qquad\text{或}\qquad
+\frac{x_1}{x_2} > \frac{y_1}{y_2}, \quad \frac{z_1}{z_2} \gtrsim \frac{u_1}{u_2},
+\]
+则
+\[
+\frac{x_1}{x_2} + \frac{z_1}{z_2} > \frac{y_1}{y_2} + \frac{u_1}{u_2}.
+\]
+\end{proposition}
+\begin{proof}
+若假设中出现等价号，由定理 56 与定理 61 证毕；否则由定理 64 证毕。
+\end{proof}
+
+\begin{proposition}
+若
+\[
+\frac{x_1}{x_2} \gtrsim \frac{y_1}{y_2}, \qquad \frac{z_1}{z_2} \gtrsim \frac{u_1}{u_2},
+\]
+则
+\[
+\frac{x_1}{x_2} + \frac{z_1}{z_2} \gtrsim \frac{y_1}{y_2} + \frac{u_1}{u_2}.
+\]
+\end{proposition}
+\begin{proof}
+若假设中出现两个等价号，由定理 56 证毕；否则由定理 65 证毕。
+\end{proof}
+
+\begin{proposition}
+若
+\[
+\frac{x_1}{x_2} > \frac{y_1}{y_2},
+\]
+则
+\[
+\frac{y_1}{y_2} + \frac{u_1}{u_2} \sim \frac{x_1}{x_2}
+\]
+有解 \(\frac{u_1}{u_2}\)。若 \(\frac{u_1}{u_2}\) 与 \(\frac{w_1}{w_2}\) 都是解，则
+\[
+\frac{u_1}{u_2} \sim \frac{w_1}{w_2}.
+\]
+\end{proposition}
+
+\noindent\textbf{预备说明：}当 \(\frac{x_1}{x_2} \lesssim \frac{y_1}{y_2}\) 时，由定理 60 可知无解。
+
+\begin{proof}
+第二个断言直接由定理 63 推出：因为当
+\[
+\frac{y_1}{y_2} + \frac{u_1}{u_2} \sim \frac{x_1}{x_2} \sim \frac{y_1}{y_2} + \frac{w_1}{w_2}
+\]
+时，由该定理即有
+\[
+\frac{u_1}{u_2} \sim \frac{w_1}{w_2}.
+\]
+
+\(\frac{u_1}{u_2}\) 的存在性（第一个断言）证明如下。由假设有
+\[
+x_1 y_2 > y_1 x_2.
+\]
+由
+\[
+x_1 y_2 = y_1 x_2 + u
+\]
+确定自然数 \(u\)，并令
+\[
+u_1 = u, \qquad u_2 = x_2 y_2.
+\]
+于是 \(\frac{u_1}{u_2}\) 即为所求之解，因为
+\[
+\frac{y_1}{y_2} + \frac{u_1}{u_2} \sim \frac{y_1}{y_2} + \frac{u}{x_2 y_2} \sim \frac{y_1 x_2 + u}{x_2 y_2} \sim \frac{x_1 y_2}{x_2 y_2} \sim \frac{x_1}{x_2}.
+\]
+\end{proof}
+
+\begin{supplement}[补充说明]
+存在性证明中：（1）自然数 \(u\) 的存在性来自第 1 章定义 2；（2）由定理 40 与定理 29 有 \(\frac{y_1}{y_2} \sim \frac{y_1 x_2}{y_2 x_2} = \frac{y_1 x_2}{x_2 y_2}\)，从而由定理 56 与定理 57 可将中间步骤细化为
+\[
+\frac{y_1}{y_2} + \frac{u}{x_2 y_2} \sim \frac{y_1 x_2}{x_2 y_2} + \frac{u}{x_2 y_2} \sim \frac{y_1 x_2 + u}{x_2 y_2};
+\]
+（3）最后一步 \(\frac{x_1 y_2}{x_2 y_2} \sim \frac{x_1}{x_2}\) 由定理 40 与定理 38 推出。
+\end{supplement}
+
+\begin{definition}
+在定理 67 的证明中所构造的那个特定分数 \(\frac{u_1}{u_2}\)，称为 \(\frac{x_1}{x_2} - \frac{y_1}{y_2}\)（\(-\) 读作“减”），亦称为 \(\frac{x_1}{x_2}\) 减 \(\frac{y_1}{y_2}\) 的\textbf{差}，或称从分数 \(\frac{x_1}{x_2}\) 中减去分数 \(\frac{y_1}{y_2}\) 所得的分数。
+
+因此，若
+\[
+\frac{x_1}{x_2} \sim \frac{y_1}{y_2} + \frac{u_1}{u_2},
+\]
+则
+\[
+\frac{u_1}{u_2} \sim \frac{x_1}{x_2} - \frac{y_1}{y_2}.
+\]
+\end{definition}

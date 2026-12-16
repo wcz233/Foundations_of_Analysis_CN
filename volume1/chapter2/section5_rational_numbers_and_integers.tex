@@ -1,0 +1,592 @@
+\section{有理数与整数}
+
+\begin{definition}
+所谓\textbf{有理数}，是指与某个固定分数等价的所有分数组成的集合（即第 1 节意义下的一个类）。
+
+除非另有说明，大写拉丁字母一律表示有理数。
+\end{definition}
+
+\begin{definition}
+若两个集合包含完全相同的分数，则记 \(X = Y\)（\(=\) 读作“等于”）；否则记 \(X \neq Y\)（\(\neq\) 读作“不等于”）。
+\end{definition}
+
+\noindent 以下三个定理是显然的：
+
+\begin{proposition}
+\[
+X = X.
+\]
+\end{proposition}
+
+\begin{proposition}
+若
+\[
+X = Y,
+\]
+则
+\[
+Y = X.
+\]
+\end{proposition}
+
+\begin{proposition}
+若
+\[
+X = Y, \qquad Y = Z,
+\]
+则
+\[
+X = Z.
+\]
+\end{proposition}
+
+\begin{definition}
+记 \(X > Y\)（\(>\) 读作“大于”），若对于集合 \(X\) 中的某个分数 \(\frac{x_1}{x_2}\) 与集合 \(Y\) 中的某个分数 \(\frac{y_1}{y_2}\)（从而由定理 44 对任意这样的一对分数）均有
+\[
+\frac{x_1}{x_2} > \frac{y_1}{y_2}.
+\]
+\end{definition}
+
+\begin{definition}
+记 \(X < Y\)（\(<\) 读作“小于”），若对于集合 \(X\) 中的某个分数 \(\frac{x_1}{x_2}\) 与集合 \(Y\) 中的某个分数 \(\frac{y_1}{y_2}\)（从而由定理 45 对任意这样的一对分数）均有
+\[
+\frac{x_1}{x_2} < \frac{y_1}{y_2}.
+\]
+\end{definition}
+
+\begin{proposition}
+对任意 \(X, Y\)，下列三种情形中恰有一种成立：
+\[
+X = Y, \qquad X > Y, \qquad X < Y.
+\]
+\end{proposition}
+\begin{proof}
+由定理 41。
+\end{proof}
+
+\begin{proposition}
+若
+\[
+X > Y,
+\]
+则
+\[
+Y < X.
+\]
+\end{proposition}
+\begin{proof}
+由定理 42。
+\end{proof}
+
+\begin{proposition}
+若
+\[
+X < Y,
+\]
+则
+\[
+Y > X.
+\]
+\end{proposition}
+\begin{proof}
+由定理 43。
+\end{proof}
+
+\begin{definition}
+记 \(X \ge Y\)（\(\ge\) 读作“大于或等于”），表示
+\[
+X > Y \quad\text{或}\quad X = Y.
+\]
+\end{definition}
+
+\begin{definition}
+记 \(X \le Y\)（\(\le\) 读作“小于或等于”），表示
+\[
+X < Y \quad\text{或}\quad X = Y.
+\]
+\end{definition}
+
+\begin{proposition}
+若
+\[
+X \ge Y,
+\]
+则
+\[
+Y \le X.
+\]
+\end{proposition}
+\begin{proof}
+由定理 48。
+\end{proof}
+
+\begin{proposition}
+若
+\[
+X \le Y,
+\]
+则
+\[
+Y \ge X.
+\]
+\end{proposition}
+\begin{proof}
+由定理 49。
+\end{proof}
+
+\begin{proposition}[序的传递性]
+若
+\[
+X < Y, \qquad Y < Z,
+\]
+则
+\[
+X < Z.
+\]
+\end{proposition}
+\begin{proof}
+由定理 50。
+\end{proof}
+
+\begin{proposition}
+若
+\[
+X \le Y, \quad Y < Z \qquad\text{或}\qquad X < Y, \quad Y \le Z,
+\]
+则
+\[
+X < Z.
+\]
+\end{proposition}
+\begin{proof}
+由定理 51。
+\end{proof}
+
+\begin{proposition}
+若
+\[
+X \le Y, \qquad Y \le Z,
+\]
+则
+\[
+X \le Z.
+\]
+\end{proposition}
+\begin{proof}
+由定理 52。
+\end{proof}
+
+\begin{proposition}
+对任意 \(X\)，存在 \(Z\) 使得
+\[
+Z > X.
+\]
+\end{proposition}
+\begin{proof}
+由定理 53。
+\end{proof}
+
+\begin{proposition}
+对任意 \(X\)，存在 \(Z\) 使得
+\[
+Z < X.
+\]
+\end{proposition}
+\begin{proof}
+由定理 54。
+\end{proof}
+
+\begin{proposition}
+若
+\[
+X < Y,
+\]
+则存在 \(Z\) 使得
+\[
+X < Z < Y.
+\]
+\end{proposition}
+\begin{proof}
+由定理 55。
+\end{proof}
+
+\begin{definition}
+所谓 \(X + Y\)（\(+\) 读作“加”），是指包含 \(X\) 中某分数与 \(Y\) 中某分数之和（从而由定理 56 包含任意这样的和）的那个类。
+
+这个有理数称为 \(X\) 与 \(Y\) 的\textbf{和}，或称将 \(Y\) 加到 \(X\) 上所得的有理数。
+\end{definition}
+
+\begin{proposition}[加法交换律]
+\[
+X + Y = Y + X.
+\]
+\end{proposition}
+\begin{proof}
+由定理 58。
+\end{proof}
+
+\begin{proposition}[加法结合律]
+\[
+(X + Y) + Z = X + (Y + Z).
+\]
+\end{proposition}
+\begin{proof}
+由定理 59。
+\end{proof}
+
+\begin{proposition}
+\[
+X + Y > X.
+\]
+\end{proposition}
+\begin{proof}
+由定理 60。
+\end{proof}
+
+\begin{proposition}
+若
+\[
+X > Y,
+\]
+则
+\[
+X + Z > Y + Z.
+\]
+\end{proposition}
+\begin{proof}
+由定理 61。
+\end{proof}
+
+\begin{proposition}
+若 \(X > Y\)、\(X = Y\) 或 \(X < Y\)，则分别有
+\[
+X + Z > Y + Z, \qquad X + Z = Y + Z, \qquad X + Z < Y + Z.
+\]
+\end{proposition}
+\begin{proof}
+由定理 62。
+\end{proof}
+
+\begin{proposition}
+若 \(X + Z > Y + Z\)、\(X + Z = Y + Z\) 或 \(X + Z < Y + Z\)，则分别有
+\[
+X > Y, \qquad X = Y, \qquad X < Y.
+\]
+\end{proposition}
+\begin{proof}
+由定理 63。
+\end{proof}
+
+\begin{proposition}
+若
+\[
+X > Y, \qquad Z > U,
+\]
+则
+\[
+X + Z > Y + U.
+\]
+\end{proposition}
+\begin{proof}
+由定理 64。
+\end{proof}
+
+\begin{proposition}
+若
+\[
+X \ge Y, \quad Z > U \qquad\text{或}\qquad X > Y, \quad Z \ge U,
+\]
+则
+\[
+X + Z > Y + U.
+\]
+\end{proposition}
+\begin{proof}
+由定理 65。
+\end{proof}
+
+\begin{proposition}
+若
+\[
+X \ge Y, \qquad Z \ge U,
+\]
+则
+\[
+X + Z \ge Y + U.
+\]
+\end{proposition}
+\begin{proof}
+由定理 66。
+\end{proof}
+
+\begin{proposition}
+若
+\[
+X > Y,
+\]
+则方程
+\[
+Y + U = X
+\]
+恰有一个解 \(U\)。
+\end{proposition}
+
+\noindent\textbf{预备说明：}当 \(X \le Y\) 时，由定理 94 可知无解。
+
+\begin{proof}
+由定理 67。
+\end{proof}
+
+\begin{definition}
+定理 101 中的这个 \(U\) 称为 \(X - Y\)（\(-\) 读作“减”），亦称为 \(X\) 减 \(Y\) 的\textbf{差}，或称从有理数 \(X\) 中减去有理数 \(Y\) 所得的有理数。
+\end{definition}
+
+\begin{definition}
+所谓 \(X \cdot Y\)（\(\cdot\) 读作“乘”，但乘号通常省略不写），是指包含 \(X\) 中某分数与 \(Y\) 中某分数之积（从而由定理 68 包含任意这样的积）的那个类。
+
+这个有理数称为 \(X\) 与 \(Y\) 的\textbf{积}，或称用 \(Y\) 乘 \(X\) 所得的有理数。
+\end{definition}
+
+\begin{proposition}[乘法交换律]
+\[
+X Y = Y X.
+\]
+\end{proposition}
+\begin{proof}
+由定理 69。
+\end{proof}
+
+\begin{proposition}[乘法结合律]
+\[
+(X Y) Z = X(Y Z).
+\]
+\end{proposition}
+\begin{proof}
+由定理 70。
+\end{proof}
+
+\begin{proposition}[分配律]
+\[
+X(Y + Z) = X Y + X Z.
+\]
+\end{proposition}
+\begin{proof}
+由定理 71。
+\end{proof}
+
+\begin{proposition}
+若 \(X > Y\)、\(X = Y\) 或 \(X < Y\)，则分别有
+\[
+X Z > Y Z, \qquad X Z = Y Z, \qquad X Z < Y Z.
+\]
+\end{proposition}
+\begin{proof}
+由定理 72。
+\end{proof}
+
+\begin{proposition}
+若 \(X Z > Y Z\)、\(X Z = Y Z\) 或 \(X Z < Y Z\)，则分别有
+\[
+X > Y, \qquad X = Y, \qquad X < Y.
+\]
+\end{proposition}
+\begin{proof}
+由定理 73。
+\end{proof}
+
+\begin{proposition}
+若
+\[
+X > Y, \qquad Z > U,
+\]
+则
+\[
+X Z > Y U.
+\]
+\end{proposition}
+\begin{proof}
+由定理 74。
+\end{proof}
+
+\begin{proposition}
+若
+\[
+X \ge Y, \quad Z > U \qquad\text{或}\qquad X > Y, \quad Z \ge U,
+\]
+则
+\[
+X Z > Y U.
+\]
+\end{proposition}
+\begin{proof}
+由定理 75。
+\end{proof}
+
+\begin{proposition}
+若
+\[
+X \ge Y, \qquad Z \ge U,
+\]
+则
+\[
+X Z \ge Y U.
+\]
+\end{proposition}
+\begin{proof}
+由定理 76。
+\end{proof}
+
+\begin{proposition}
+给定 \(X\) 与 \(Y\)，方程
+\[
+Y U = X
+\]
+恰有一个解 \(U\)。
+\end{proposition}
+\begin{proof}
+由定理 77。
+\end{proof}
+
+\begin{proposition}
+若 \(\frac{x}{1} > \frac{y}{1}\)、\(\frac{x}{1} \sim \frac{y}{1}\) 或 \(\frac{x}{1} < \frac{y}{1}\)，则分别有
+\[
+x > y, \qquad x = y, \qquad x < y,
+\]
+反之亦然。
+\end{proposition}
+\begin{proof}
+\[
+x \cdot 1 > y \cdot 1, \qquad x \cdot 1 = y \cdot 1, \qquad x \cdot 1 < y \cdot 1
+\]
+与
+\[
+x > y, \qquad x = y, \qquad x < y
+\]
+分别具有完全相同的含义。
+\end{proof}
+
+\begin{definition}
+一个有理数称为\textbf{整数}，如果构成它的所有分数中出现形如 \(\frac{x}{1}\) 的分数。
+
+由定理 111，这个 \(x\) 是唯一确定的；反之，对每个 \(x\) 恰对应一个整数。
+\end{definition}
+
+\begin{proposition}
+\[
+\frac{x}{1} + \frac{y}{1} \sim \frac{x + y}{1},
+\]
+\[
+\frac{x}{1} \cdot \frac{y}{1} \sim \frac{x y}{1}.
+\]
+\end{proposition}
+
+\noindent\textbf{预备说明：}因此，两个整数的和与积仍是整数。
+
+\begin{proof}
+1) 由定理 57 得
+\[
+\frac{x}{1} + \frac{y}{1} \sim \frac{x + y}{1}.
+\]
+
+2) 由定义 15 得
+\[
+\frac{x}{1} \cdot \frac{y}{1} \sim \frac{x y}{1 \cdot 1} \sim \frac{x y}{1}.
+\]
+\end{proof}
+
+\begin{proposition}
+若以 \(\frac{1}{1}\) 所在的类取代 \(1\)，并将 \(\frac{x'}{1}\) 所在的类视为 \(\frac{x}{1}\) 所在的类的\textbf{后继}，则全体整数满足自然数的五条公理。
+\end{proposition}
+\begin{proof}
+设 \(\overline{\mathfrak{Z}}\)\footnote{\(\mathfrak{Z}\) 为德文哥特体大写字母，对应英文字母 Z（取自德语 \textit{Zahlen}“数”的首字母，此处加顶横线 \(\overline{\mathfrak{Z}}\) 表示全体整数的集合）。标准德语字母读音（IPA）：\ipa{[tsɛt]}；对应英文读音：英 \ipa{/zɛd/}，美 \ipa{/ziː/}。} 为全体整数的集合。
+
+1) \(\frac{1}{1}\) 所在的类属于 \(\overline{\mathfrak{Z}}\)。
+
+2) 对每个整数，我们都唯一地定义了一个后继。
+
+3) 这个后继总不同于 \(\frac{1}{1}\) 所在的类，因为恒有
+\[
+x' \neq 1.
+\]
+
+4) 若 \(\frac{x'}{1}\) 所在的类与 \(\frac{y'}{1}\) 所在的类相同，则
+\[
+\begin{aligned}
+\frac{x'}{1} &\sim \frac{y'}{1},\\
+x' &= y',\\
+x &= y,\\
+\frac{x}{1} &\sim \frac{y}{1},
+\end{aligned}
+\]
+从而 \(\frac{x}{1}\) 所在的类与 \(\frac{y}{1}\) 所在的类相同。
+
+5) 设整数集合 \(\overline{\mathfrak{M}}\) 具有以下性质：
+
+I) \(\frac{1}{1}\) 所在的类属于 \(\overline{\mathfrak{M}}\)。
+
+II) 若 \(\frac{x}{1}\) 所在的类属于 \(\overline{\mathfrak{M}}\)，则 \(\frac{x'}{1}\) 所在的类也属于 \(\overline{\mathfrak{M}}\)。
+
+于是令 \(\mathfrak{M}\) 表示所有使“\(\frac{x}{1}\) 所在的类属于 \(\overline{\mathfrak{M}}\)”的 \(x\) 的集合。那么 \(1\) 属于 \(\mathfrak{M}\)，且对 \(\mathfrak{M}\) 中的每个 \(x\)，其后继 \(x'\) 也属于 \(\mathfrak{M}\)。因此每个自然数都属于 \(\mathfrak{M}\)，从而每个整数都属于 \(\overline{\mathfrak{M}}\)。
+\end{proof}
+
+\begin{supplement}[补充说明]
+证明第 3) 条中由公理 3 有 \(x' \neq 1\)，再由定理 111 得 \(\frac{x'}{1}\) 与 \(\frac{1}{1}\) 不等价；第 4) 条中由 \(\frac{x'}{1} \sim \frac{y'}{1}\) 推得 \(x' = y'\) 依据定理 111，推得 \(x = y\) 依据公理 4，再推得 \(\frac{x}{1} \sim \frac{y}{1}\) 再次依据定理 111。
+\end{supplement}
+
+由于 \(=\)、\(>\)、\(<\)、和与积（按定理 111 与定理 112）均与先前的概念相对应，因此整数具有我们在第 1 章中为自然数所证明的一切性质。
+
+因此，我们把自然数抛弃，代之以相应的整数，并且今后（由于分数也变得多余）在涉及以上内容时只谈\textbf{有理数}。（自然数仍作为分数概念中分数线上下的数对而保留，而分数仍作为构成名为有理数的集合的个体元素而保留。）
+
+\begin{definition}
+（释放出来的符号）\(x\) 表示由 \(\frac{x}{1}\) 所在的类所给出的整数。
+
+于是按我们的新术语，例如有
+\[
+X \cdot 1 = X,
+\]
+因为
+\[
+\frac{x_1}{x_2} \cdot \frac{1}{1} \sim \frac{x_1 \cdot 1}{x_2 \cdot 1} \sim \frac{x_1}{x_2}.
+\]
+\end{definition}
+
+\begin{proposition}
+若 \(Z\) 是属于分数 \(\frac{x}{y}\) 的有理数，则
+\[
+y Z = x.
+\]
+\end{proposition}
+\begin{proof}
+\[
+\frac{y}{1} \cdot \frac{x}{y} \sim \frac{y x}{1 \cdot y} \sim \frac{x y}{1 \cdot y} \sim \frac{x}{1}.
+\]
+\end{proof}
+
+\begin{definition}
+定理 110 中的 \(U\) 称为 \(X\) 除以 \(Y\) 的\textbf{商}，或称用 \(Y\) 除 \(X\) 所得的有理数，记作 \(\frac{X}{Y}\)（读作“\(X\) 除以 \(Y\)”）。
+
+若 \(X\) 与 \(Y\) 是整数，即 \(X = x, Y = y\)，则由定理 114，按定义 26 与定义 27 所确定的有理数 \(\frac{x}{y}\) 正是旧意义下的分数 \(\frac{x}{y}\) 所属的类。
+
+我们不必担心混淆这两个符号 \(\frac{x}{y}\)，因为今后不再单独出现分数；从今往后，\(\frac{x}{y}\) 一律表示有理数。反之，根据定理 114 与定义 27，每个有理数均可表示成 \(\frac{x}{y}\) 的形式。
+\end{definition}
+
+\begin{proposition}
+给定 \(X\) 与 \(Y\)，存在整数 \(z\) 使得
+\[
+z X > Y.
+\]
+\end{proposition}
+\begin{proof}
+\(\frac{Y}{X}\) 是一个有理数；由定理 89，存在（按我们的新术语而言的）整数 \(z, v\)，使得
+\[
+\frac{z}{v} > \frac{Y}{X}.
+\]
+由定理 111 可知
+\[
+v \ge 1,
+\]
+从而由定理 105 得
+\[
+z X = X z = X\left(\frac{z}{v} v\right) = \left(X \frac{z}{v}\right) v \ge \left(X \frac{z}{v}\right) \cdot 1 = X \frac{z}{v} > X \frac{Y}{X} = Y.
+\]
+\end{proof}

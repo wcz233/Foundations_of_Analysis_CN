@@ -1,0 +1,158 @@
+\section{共轭数}
+
+\begin{definition}
+对
+\[
+\mathfrak{x} = [\Xi_1, \Xi_2],
+\]
+称
+\[
+\overline{\mathfrak{x}} = [\Xi_1, -\Xi_2]
+\]
+为 \(\mathfrak{x}\) 的\textbf{共轭复数}（即\textbf{共轭数}）。
+\end{definition}
+
+\begin{proposition}
+\[
+\overline{\overline{\mathfrak{x}}} = \mathfrak{x}.
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+[\Xi_1, -(-\Xi_2)] = [\Xi_1, \Xi_2]. \qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+\[
+\overline{\mathfrak{x}} = \mathfrak{n}
+\]
+当且仅当
+\[
+\mathfrak{x} = \mathfrak{n}.
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+\Xi_1 = 0, \quad -\Xi_2 = 0
+\]
+与
+\[
+\Xi_1 = 0, \quad \Xi_2 = 0
+\]
+等价。
+\end{proof}
+
+\begin{proposition}
+\[
+\overline{\mathfrak{x}} = \mathfrak{x}
+\]
+当且仅当 \(\mathfrak{x}\) 具有形式
+\[
+\mathfrak{x} = [\Xi, 0].
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+\Xi_1 = \Xi_1, \quad -\Xi_2 = \Xi_2
+\]
+当且仅当
+\[
+\Xi_2 = 0. \qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+\[
+\overline{\mathfrak{x} + \mathfrak{y}} = \overline{\mathfrak{x}} + \overline{\mathfrak{y}}.
+\]
+\end{proposition}
+
+\begin{proof}
+对
+\[
+\mathfrak{x} = [\Xi_1, \Xi_2], \quad \mathfrak{y} = [\mathrm{H}_1, \mathrm{H}_2],
+\]
+有
+\begin{align*}
+\overline{\mathfrak{x} + \mathfrak{y}}
+&= [\Xi_1 + \mathrm{H}_1, -(\Xi_2 + \mathrm{H}_2)]
+ = [\Xi_1 + \mathrm{H}_1, -\Xi_2 + (-\mathrm{H}_2)] \\
+&= [\Xi_1, -\Xi_2] + [\mathrm{H}_1, -\mathrm{H}_2]
+ = \overline{\mathfrak{x}} + \overline{\mathfrak{y}}. \qedhere
+\end{align*}
+\end{proof}
+
+\begin{proposition}
+\[
+\overline{\mathfrak{x}\mathfrak{y}} = \overline{\mathfrak{x}}\,\overline{\mathfrak{y}}.
+\]
+\end{proposition}
+
+\begin{proof}
+对
+\[
+\mathfrak{x} = [\Xi_1, \Xi_2], \quad \mathfrak{y} = [\mathrm{H}_1, \mathrm{H}_2],
+\]
+有
+\begin{align*}
+\overline{\mathfrak{x}\mathfrak{y}}
+&= [\Xi_1 \mathrm{H}_1 - \Xi_2 \mathrm{H}_2, -(\Xi_1 \mathrm{H}_2 + \Xi_2 \mathrm{H}_1)] \\
+&= [\Xi_1 \mathrm{H}_1 - (-\Xi_2)(-\mathrm{H}_2), \Xi_1(-\mathrm{H}_2) + (-\Xi_2)\mathrm{H}_1] \\
+&= [\Xi_1, -\Xi_2][\mathrm{H}_1, -\mathrm{H}_2]
+ = \overline{\mathfrak{x}}\,\overline{\mathfrak{y}}. \qedhere
+\end{align*}
+\end{proof}
+
+\begin{proposition}
+\[
+\overline{\mathfrak{x} - \mathfrak{y}} = \overline{\mathfrak{x}} - \overline{\mathfrak{y}}.
+\]
+\end{proposition}
+
+\begin{proof}
+因为
+\[
+\mathfrak{x} = (\mathfrak{x} - \mathfrak{y}) + \mathfrak{y},
+\]
+所以由定理 260 得
+\[
+\overline{\mathfrak{x}} = \overline{\mathfrak{x} - \mathfrak{y}} + \overline{\mathfrak{y}},
+\]
+\[
+\overline{\mathfrak{x} - \mathfrak{y}} = \overline{\mathfrak{x}} - \overline{\mathfrak{y}}. \qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+对
+\[
+\mathfrak{y} \neq \mathfrak{n},
+\]
+有
+\[
+\overline{\left(\frac{\mathfrak{x}}{\mathfrak{y}}\right)} = \frac{\overline{\mathfrak{x}}}{\overline{\mathfrak{y}}}.
+\]
+\end{proposition}
+
+\begin{proof}
+因为
+\[
+\mathfrak{x} = \frac{\mathfrak{x}}{\mathfrak{y}}\,\mathfrak{y},
+\]
+所以由定理 261 得
+\[
+\overline{\mathfrak{x}} = \overline{\left(\frac{\mathfrak{x}}{\mathfrak{y}}\right)}\,\overline{\mathfrak{y}};
+\]
+又由定理 258 知
+\[
+\overline{\mathfrak{y}} \neq \mathfrak{n},
+\]
+故
+\[
+\overline{\left(\frac{\mathfrak{x}}{\mathfrak{y}}\right)} = \frac{\overline{\mathfrak{x}}}{\overline{\mathfrak{y}}}. \qedhere
+\]
+\end{proof}

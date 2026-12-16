@@ -1,0 +1,184 @@
+\section{将实数纳入复数系}
+
+\begin{proposition}
+\begin{align*}
+[\Xi + \mathrm{H}, 0] &= [\Xi, 0] + [\mathrm{H}, 0];\\
+[\Xi - \mathrm{H}, 0] &= [\Xi, 0] - [\mathrm{H}, 0];\\
+[\Xi \mathrm{H}, 0] &= [\Xi, 0][\mathrm{H}, 0];\\
+\left[\frac{\Xi}{\mathrm{H}}, 0\right] &= \frac{[\Xi, 0]}{[\mathrm{H}, 0]},\qquad \text{若 } \mathrm{H} \neq 0;\\
+[-\Xi, 0] &= -[\Xi, 0];\\
+|[\Xi, 0]| &= |\Xi|.
+\end{align*}
+\end{proposition}
+
+\begin{proof}
+(1)
+\[
+[\Xi, 0] + [\mathrm{H}, 0] = [\Xi + \mathrm{H},\ 0 + 0] = [\Xi + \mathrm{H}, 0].
+\]
+
+(2)
+\[
+[\Xi, 0] - [\mathrm{H}, 0] = [\Xi - \mathrm{H},\ 0 - 0] = [\Xi - \mathrm{H}, 0].
+\]
+
+(3)
+\[
+[\Xi, 0][\mathrm{H}, 0] = [\Xi \mathrm{H} - 0\cdot 0,\ \Xi\cdot 0 + 0\cdot \mathrm{H}] = [\Xi \mathrm{H}, 0].
+\]
+
+(4) 由 (3)，若 \(\mathrm{H} \neq 0\)，则
+\[
+[\mathrm{H}, 0]\left[\frac{\Xi}{\mathrm{H}}, 0\right] = \left[\mathrm{H} \cdot \frac{\Xi}{\mathrm{H}}, 0\right] = [\Xi, 0],
+\]
+从而
+\[
+\frac{[\Xi, 0]}{[\mathrm{H}, 0]} = \left[\frac{\Xi}{\mathrm{H}}, 0\right].
+\]
+
+(5)
+\[
+-[\Xi, 0] = [-\Xi, -0] = [-\Xi, 0].
+\]
+
+(6)
+\[
+|\Xi| = \sqrt{|\Xi|\,|\Xi|} = \sqrt{\Xi\Xi} = \sqrt{\Xi\Xi + 0\cdot 0} = |[\Xi, 0]|.\qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+形如 \([x, 0]\) 的复数满足自然数的五条公理：只需以 \([1, 0]\) 代替 \(1\)，并规定
+\[
+[x, 0]' = [x', 0].
+\]
+\end{proposition}
+
+\begin{proof}
+令 \([\mathfrak{Z}]\) 为全体 \([x, 0]\) 所成的集合。
+
+(1) \([1, 0]\) 属于 \([\mathfrak{Z}]\)。
+
+(2) 只要 \([x, 0]\) 属于 \([\mathfrak{Z}]\)，就有 \([x, 0]'\) 属于 \([\mathfrak{Z}]\)。
+
+(3) 恒有 \(x' \neq 1\)，故
+\[
+[x', 0] \neq [1, 0],
+\]
+即
+\[
+[x, 0]' \neq [1, 0].
+\]
+
+(4) 由
+\[
+[x, 0]' = [y, 0]'
+\]
+推出
+\[
+[x', 0] = [y', 0],
+\]
+故 \(x' = y'\)，从而 \(x = y\)，因此
+\[
+[x, 0] = [y, 0].
+\]
+
+(5) 设由 \([\mathfrak{Z}]\) 中的数所成的集合 \([\mathfrak{M}]\) 具有如下性质：
+
+(I) \([1, 0]\) 属于 \([\mathfrak{M}]\)；
+
+(II) 若 \([x, 0]\) 属于 \([\mathfrak{M}]\)，则 \([x, 0]'\) 属于 \([\mathfrak{M}]\)。
+
+令 \(\mathfrak{M}\) 表示所有使得 \([x, 0]\) 属于 \([\mathfrak{M}]\) 的 \(x\) 所成的集合。于是 \(1\) 属于 \(\mathfrak{M}\)，并且对 \(\mathfrak{M}\) 中的每个 \(x\)，都有 \(x'\) 属于 \(\mathfrak{M}\)。因此每个正整数 \(x\) 都属于 \(\mathfrak{M}\)，从而每个 \([x, 0]\) 都属于 \([\mathfrak{M}]\)。
+\end{proof}
+
+由定理 298，两个形如 \([\Xi, 0]\) 的数的和、差、积以及（若存在时的）商都与旧有概念相对应，记号 \(-[\Xi, 0]\) 与 \(|[\Xi, 0]|\) 亦然；此外，当 \(\Xi > \mathrm{H}\) 时可定义
+\[
+[\Xi, 0] > [\mathrm{H}, 0],
+\]
+当 \(\Xi < \mathrm{H}\) 时可定义
+\[
+[\Xi, 0] < [\mathrm{H}, 0].
+\]
+因此，复数 \([\Xi, 0]\) 具有我们在第 4 章中为实数所证明的一切性质，特别是数 \([x, 0]\) 具有已证明的正整数的一切性质。
+
+于是我们弃去原来的实数，以相应的复数 \([\Xi, 0]\) 代之，从此只需谈论复数即可。（但原来的实数仍然以成对的形式留在复数的概念之中。）
+
+\begin{definition}
+（已腾出的记号）\(\Xi\) 表示复数 \([\Xi, 0]\)，“实数”这一名称也随之转移到它上面。同样地，现在当 \(\Xi\) 为整数、有理数、无理数、正数、负数时，\([\Xi, 0]\) 也分别称为整数、有理数、无理数、正数、负数。
+
+因此，例如我们用 \(0\) 代替 \(\mathfrak{n}\)，用 \(1\) 代替 \(\mathfrak{e}\)。
+\end{definition}
+
+从此我们可以用任意字母表中的小写或大写字母（甚至可以混用）来表示复数。但对于下面这个特殊的数，依照如下定义，习惯上使用一个小写拉丁字母：
+
+\begin{definition}
+\[
+i = [0, 1].
+\]
+\end{definition}
+
+\begin{proposition}
+\[
+i \cdot i = -1.
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+i \cdot i = [0, 1][0, 1] = [0\cdot 0 - 1\cdot 1,\ 0\cdot 1 + 1\cdot 0] = [-1, 0] = -1.\qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+对实数 \(u_1, u_2\)，有
+\[
+u_1 + u_2 i = [u_1, u_2].
+\]
+因此，对每个复数 \(x\)，恰好存在一对实数 \(u_1, u_2\)，使得
+\[
+x = u_1 + u_2 i.
+\]
+\end{proposition}
+
+\begin{proof}
+对实数 \(u_1, u_2\)，有
+\[
+u_1 + u_2 i = [u_1, 0] + [u_2, 0][0, 1]
+= [u_1, 0] + [u_2\cdot 0 - 0\cdot 1,\ u_2\cdot 1 + 0\cdot 0]
+= [u_1, 0] + [0, u_2] = [u_1, u_2].\qedhere
+\]
+\end{proof}
+
+由于定理 301，记号 \([\ ]\) 变得多余；复数正是形如 \(u_1 + u_2 i\) 的数，其中 \(u_1\) 与 \(u_2\) 为实数；相等或不同的有序对 \(u_1, u_2\) 分别对应相等或不同的数，而两个复数 \(u_1 + u_2 i\)、\(v_1 + v_2 i\)（其中 \(u_1, u_2, v_1, v_2\) 为实数）的和、差、积按下列公式计算：
+\begin{align*}
+(u_1 + u_2 i) + (v_1 + v_2 i) &= (u_1 + v_1) + (u_2 + v_2) i,\\
+(u_1 + u_2 i) - (v_1 + v_2 i) &= (u_1 - v_1) + (u_2 - v_2) i,\\
+(u_1 + u_2 i)(v_1 + v_2 i) &= (u_1 v_1 - u_2 v_2) + (u_1 v_2 + u_2 v_1) i.
+\end{align*}
+
+我们甚至不必记住这些公式，只需记住实数的运算律仍然保持并且定理 300 成立，便可照此直接计算：
+\[
+(u_1 + u_2 i) + (v_1 + v_2 i) = (u_1 + v_1) + (u_2 i + v_2 i) = (u_1 + v_1) + (u_2 + v_2) i,
+\]
+\[
+(u_1 + u_2 i) - (v_1 + v_2 i) = (u_1 - v_1) + (u_2 i - v_2 i) = (u_1 - v_1) + (u_2 - v_2) i,
+\]
+\begin{align*}
+(u_1 + u_2 i)(v_1 + v_2 i)
+&= (u_1 + u_2 i) v_1 + (u_1 + u_2 i) v_2 i\\
+&= u_1 v_1 + u_2 i v_1 + u_1 v_2 i + u_2 i v_2 i\\
+&= u_1 v_1 + u_2 v_1 i + u_1 v_2 i + u_2 v_2 i i\\
+&= u_1 v_1 + u_2 v_1 i + u_1 v_2 i + u_2 v_2 (-1)\\
+&= (u_1 v_1 - u_2 v_2) + (u_1 v_2 + u_2 v_1) i.
+\end{align*}
+
+至于除法，当 \(v_1\) 与 \(v_2\) 不全为 \(0\) 时，计算得到
+\begin{align*}
+\frac{u_1 + u_2 i}{v_1 + v_2 i}
+&= \frac{(u_1 + u_2 i)(v_1 - v_2 i)}{(v_1 + v_2 i)(v_1 - v_2 i)}
+ = \frac{(u_1 v_1 + u_2 v_2) + (-(u_1 v_2) + u_2 v_1) i}{(v_1 v_1 + v_2 v_2) + (-(v_1 v_2) + v_2 v_1) i}\\
+&= \frac{(u_1 v_1 + u_2 v_2) + (-(u_1 v_2) + u_2 v_1) i}{v_1 v_1 + v_2 v_2}
+ = \frac{u_1 v_1 + u_2 v_2}{v_1 v_1 + v_2 v_2} + \frac{-(u_1 v_2) + u_2 v_1}{v_1 v_1 + v_2 v_2}\, i,
+\end{align*}
+这就是定理 301 意义下的标准表示。

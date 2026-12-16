@@ -1,0 +1,192 @@
+\section{减法}
+
+\begin{proposition}
+\[
+(\mathfrak{x} - \mathfrak{y}) + \mathfrak{y} = \mathfrak{x}.
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+(\mathfrak{x} - \mathfrak{y}) + \mathfrak{y} = \mathfrak{y} + (\mathfrak{x} - \mathfrak{y}) = \mathfrak{x}. \qedhere
+\]
+\end{proof}
+
+\begin{supplement}[补充说明]
+第一步由加法交换律（定理 209）得到，第二步由差的定义（定理 212 与定义 61）得到。
+\end{supplement}
+
+\begin{proposition}
+\[
+(\mathfrak{x} + \mathfrak{y}) - \mathfrak{y} = \mathfrak{x}.
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+\mathfrak{y} + \mathfrak{x} = \mathfrak{x} + \mathfrak{y}. \qedhere
+\]
+\end{proof}
+
+\begin{supplement}[补充说明]
+按差的定义（定理 212 与定义 61），\((\mathfrak{x} + \mathfrak{y}) - \mathfrak{y}\) 是方程 \(\mathfrak{y} + \mathfrak{u} = \mathfrak{x} + \mathfrak{y}\) 的唯一解；由加法交换律（定理 209）知 \(\mathfrak{u} = \mathfrak{x}\) 满足该方程，故 \((\mathfrak{x} + \mathfrak{y}) - \mathfrak{y} = \mathfrak{x}\)。
+\end{supplement}
+
+\begin{proposition}
+\[
+\mathfrak{x} - (\mathfrak{x} - \mathfrak{y}) = \mathfrak{y}.
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+(\mathfrak{x} - \mathfrak{y}) + \mathfrak{y} = \mathfrak{x}. \qedhere
+\]
+\end{proof}
+
+\begin{supplement}[补充说明]
+按差的定义（定理 212 与定义 61），\(\mathfrak{x} - (\mathfrak{x} - \mathfrak{y})\) 是方程 \((\mathfrak{x} - \mathfrak{y}) + \mathfrak{u} = \mathfrak{x}\) 的唯一解；而由定理 230 知 \(\mathfrak{u} = \mathfrak{y}\) 满足该方程，故该唯一解必为 \(\mathfrak{y}\)。
+\end{supplement}
+
+\begin{proposition}
+\[
+(\mathfrak{x} - \mathfrak{y}) - \mathfrak{z} = \mathfrak{x} - (\mathfrak{y} + \mathfrak{z}).
+\]
+\end{proposition}
+
+\begin{proof}
+\begin{align*}
+(\mathfrak{y} + \mathfrak{z}) + ((\mathfrak{x} - \mathfrak{y}) - \mathfrak{z})
+&= ((\mathfrak{x} - \mathfrak{y}) - \mathfrak{z}) + (\mathfrak{z} + \mathfrak{y}) \\
+&= (((\mathfrak{x} - \mathfrak{y}) - \mathfrak{z}) + \mathfrak{z}) + \mathfrak{y}
+ = (\mathfrak{x} - \mathfrak{y}) + \mathfrak{y}
+ = \mathfrak{x}. \qedhere
+\end{align*}
+\end{proof}
+
+\begin{supplement}[补充说明]
+上述推导依次运用加法交换律（定理 209）、加法结合律（定理 211）以及两次定理 230；这表明 \((\mathfrak{x} - \mathfrak{y}) - \mathfrak{z}\) 是方程 \((\mathfrak{y} + \mathfrak{z}) + \mathfrak{u} = \mathfrak{x}\) 的解，于是按差的定义（定理 212 与定义 61）即得结论。
+\end{supplement}
+
+\begin{proposition}
+\[
+(\mathfrak{x} + \mathfrak{y}) - \mathfrak{z} = \mathfrak{x} + (\mathfrak{y} - \mathfrak{z}).
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+(\mathfrak{x} + (\mathfrak{y} - \mathfrak{z})) + \mathfrak{z}
+= \mathfrak{x} + ((\mathfrak{y} - \mathfrak{z}) + \mathfrak{z})
+= \mathfrak{x} + \mathfrak{y}. \qedhere
+\]
+\end{proof}
+
+\begin{supplement}[补充说明]
+上式由加法结合律（定理 211）与定理 230 得到；再由加法交换律（定理 209）知 \(\mathfrak{z} + (\mathfrak{x} + (\mathfrak{y} - \mathfrak{z})) = \mathfrak{x} + \mathfrak{y}\)，即 \(\mathfrak{x} + (\mathfrak{y} - \mathfrak{z})\) 是方程 \(\mathfrak{z} + \mathfrak{u} = \mathfrak{x} + \mathfrak{y}\) 的解，按差的定义（定理 212 与定义 61）即得结论。
+\end{supplement}
+
+\begin{proposition}
+\[
+(\mathfrak{x} - \mathfrak{y}) + \mathfrak{z} = \mathfrak{x} - (\mathfrak{y} - \mathfrak{z}).
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+((\mathfrak{x} - \mathfrak{y}) + \mathfrak{z}) + (\mathfrak{y} - \mathfrak{z})
+= (\mathfrak{x} - \mathfrak{y}) + (\mathfrak{z} + (\mathfrak{y} - \mathfrak{z}))
+= (\mathfrak{x} - \mathfrak{y}) + \mathfrak{y}
+= \mathfrak{x}. \qedhere
+\]
+\end{proof}
+
+\begin{supplement}[补充说明]
+上式依次运用加法结合律（定理 211）、差的定义（定理 212 与定义 61，给出 \(\mathfrak{z} + (\mathfrak{y} - \mathfrak{z}) = \mathfrak{y}\)）以及定理 230；再由加法交换律（定理 209）知 \((\mathfrak{y} - \mathfrak{z}) + ((\mathfrak{x} - \mathfrak{y}) + \mathfrak{z}) = \mathfrak{x}\)，按差的定义即得结论。
+\end{supplement}
+
+\begin{proposition}
+\[
+(\mathfrak{x} + \mathfrak{z}) - (\mathfrak{y} + \mathfrak{z}) = \mathfrak{x} - \mathfrak{y}.
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+(\mathfrak{x} - \mathfrak{y}) + (\mathfrak{y} + \mathfrak{z})
+= ((\mathfrak{x} - \mathfrak{y}) + \mathfrak{y}) + \mathfrak{z}
+= \mathfrak{x} + \mathfrak{z}. \qedhere
+\]
+\end{proof}
+
+\begin{supplement}[补充说明]
+上式由加法结合律（定理 211）与定理 230 得到；再由加法交换律（定理 209）知 \((\mathfrak{y} + \mathfrak{z}) + (\mathfrak{x} - \mathfrak{y}) = \mathfrak{x} + \mathfrak{z}\)，按差的定义（定理 212 与定义 61）即得结论。
+\end{supplement}
+
+\begin{proposition}
+\[
+(\mathfrak{x} - \mathfrak{y}) + (\mathfrak{z} - \mathfrak{u}) = (\mathfrak{x} + \mathfrak{z}) - (\mathfrak{y} + \mathfrak{u}).
+\]
+\end{proposition}
+
+\begin{proof}
+\begin{align*}
+((\mathfrak{x} - \mathfrak{y}) + (\mathfrak{z} - \mathfrak{u})) + (\mathfrak{y} + \mathfrak{u})
+&= (\mathfrak{x} - \mathfrak{y}) + ((\mathfrak{z} - \mathfrak{u}) + (\mathfrak{u} + \mathfrak{y})) \\
+&= (\mathfrak{x} - \mathfrak{y}) + (((\mathfrak{z} - \mathfrak{u}) + \mathfrak{u}) + \mathfrak{y})
+ = (\mathfrak{x} - \mathfrak{y}) + (\mathfrak{z} + \mathfrak{y})
+ = (\mathfrak{x} - \mathfrak{y}) + (\mathfrak{y} + \mathfrak{z}) \\
+&= ((\mathfrak{x} - \mathfrak{y}) + \mathfrak{y}) + \mathfrak{z}
+ = \mathfrak{x} + \mathfrak{z}. \qedhere
+\end{align*}
+\end{proof}
+
+\begin{supplement}[补充说明]
+上式依次运用加法结合律（定理 211）、交换律（定理 209）及两次定理 230；再由加法交换律（定理 209）知 \((\mathfrak{x} - \mathfrak{y}) + (\mathfrak{z} - \mathfrak{u})\) 满足方程 \((\mathfrak{y} + \mathfrak{u}) + \mathfrak{v} = \mathfrak{x} + \mathfrak{z}\)\footnote{\(\mathfrak{v}\) 为德文哥特体小写字母，对应英文字母 v。标准德语字母读音（IPA）：\ipa{[faʊ̯]}（德语字母名为 \textit{Vau}，注意与英语读音不同）；对应英文读音：\ipa{/viː/}。}，按差的定义（定理 212 与定义 61）即得结论。
+\end{supplement}
+
+\begin{proposition}
+\[
+(\mathfrak{x} - \mathfrak{y}) - (\mathfrak{z} - \mathfrak{u}) = (\mathfrak{x} + \mathfrak{u}) - (\mathfrak{y} + \mathfrak{z}).
+\]
+\end{proposition}
+
+\begin{proof}
+由定理 237 与定理 236 得
+\begin{align*}
+((\mathfrak{x} + \mathfrak{u}) - (\mathfrak{y} + \mathfrak{z})) + (\mathfrak{z} - \mathfrak{u})
+&= ((\mathfrak{x} + \mathfrak{u}) + \mathfrak{z}) - ((\mathfrak{y} + \mathfrak{z}) + \mathfrak{u}) \\
+&= (\mathfrak{x} + (\mathfrak{u} + \mathfrak{z})) - (\mathfrak{y} + (\mathfrak{z} + \mathfrak{u}))
+ = \mathfrak{x} - \mathfrak{y}. \qedhere
+\end{align*}
+\end{proof}
+
+\begin{supplement}[补充说明]
+第二步用加法结合律（定理 211）；第三步先由加法交换律（定理 209）得 \(\mathfrak{z} + \mathfrak{u} = \mathfrak{u} + \mathfrak{z}\)，再用定理 236 消去 \(\mathfrak{u} + \mathfrak{z}\)。最后由加法交换律（定理 209）知 \((\mathfrak{x} + \mathfrak{u}) - (\mathfrak{y} + \mathfrak{z})\) 满足方程 \((\mathfrak{z} - \mathfrak{u}) + \mathfrak{v} = \mathfrak{x} - \mathfrak{y}\)，按差的定义（定理 212 与定义 61）即得结论。
+\end{supplement}
+
+\begin{proposition}
+\[
+\mathfrak{x} - \mathfrak{y} = \mathfrak{z} - \mathfrak{u}
+\]
+当且仅当
+\[
+\mathfrak{x} + \mathfrak{u} = \mathfrak{y} + \mathfrak{z}.
+\]
+\end{proposition}
+
+\begin{proof}
+由定理 213 与定理 238 即得。
+\end{proof}
+
+\begin{supplement}[补充证明]
+由定理 213，\(\mathfrak{x} - \mathfrak{y} = \mathfrak{z} - \mathfrak{u}\) 当且仅当
+\[
+(\mathfrak{x} - \mathfrak{y}) - (\mathfrak{z} - \mathfrak{u}) = \mathfrak{n}.
+\]
+再由定理 238，上式当且仅当
+\[
+(\mathfrak{x} + \mathfrak{u}) - (\mathfrak{y} + \mathfrak{z}) = \mathfrak{n}.
+\]
+最后再应用一次定理 213，即得 \(\mathfrak{x} + \mathfrak{u} = \mathfrak{y} + \mathfrak{z}\)。
+\end{supplement}

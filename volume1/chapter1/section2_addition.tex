@@ -1,0 +1,235 @@
+\section{加法}
+
+\begin{proposition}
+由 \(x \neq y\) 可得 \(x' \neq y'\)。
+\end{proposition}
+\begin{proof}
+否则便有 \(x' = y'\)，于是根据公理 4 可得 \(x = y\)（与假设矛盾）。
+\end{proof}
+
+\begin{proposition}
+\[
+x' \neq x.
+\]
+\end{proposition}
+\begin{proof}
+设 \(\mathfrak{M}\) 为所有使该式成立的 \(x\) 所构成的集合。
+\begin{itemize}
+  \item[(I)] 根据公理 1 与公理 3，有 \(1' \neq 1\)；故 \(1\) 属于 \(\mathfrak{M}\)。
+  \item[(II)] 若 \(x\) 属于 \(\mathfrak{M}\)，则 \(x' \neq x\)，于是根据定理 1 可得 \((x')' \neq x'\)，故 \(x'\) 属于 \(\mathfrak{M}\)。
+\end{itemize}
+因此，根据公理 5，\(\mathfrak{M}\) 包含所有自然数；即对每个 \(x\)，有 \(x' \neq x\)。
+\end{proof}
+
+\begin{proposition}
+若 \(x \neq 1\)，则存在一个（从而根据公理 4 恰有一个）\(u\)，使得
+\[
+x = u'.
+\]
+\end{proposition}
+\begin{proof}
+设 \(\mathfrak{M}\) 是由数 \(1\) 以及所有存在这样的 \(u\) 的自然数 \(x\) 组成的集合。（由公理 3，每个满足 \(x = u'\) 的 \(x\) 自然满足 \(x \neq 1\)。）
+\begin{itemize}
+  \item[(I)] \(1\) 属于 \(\mathfrak{M}\)。
+  \item[(II)] 若 \(x\) 属于 \(\mathfrak{M}\)，则取 \(u\) 为 \(x\) 时便有 \(x' = u'\)，故 \(x'\) 属于 \(\mathfrak{M}\)。
+\end{itemize}
+因此，根据公理 5，\(\mathfrak{M}\) 包含所有自然数；于是对每个 \(x \neq 1\)，都存在 \(u\) 使得 \(x = u'\)。
+\end{proof}
+
+\begin{proposition}[兼定义 1]\refstepcounter{definition}%
+恰有一种方式可以对每一对数 \(x, y\) 指定一个自然数，记作 \(x + y\)（\(+\) 读作“加”），使得：
+\begin{itemize}
+  \item[(1)] 对每个 \(x\)，有 \(x + 1 = x'\)；
+  \item[(2)] 对每个 \(x\) 和每个 \(y\)，有 \(x + y' = (x + y)'\)。
+\end{itemize}
+\(x + y\) 称为 \(x\) 与 \(y\) 的\textbf{和}，或称将 \(y\) 加到 \(x\) 上所得的数。
+\end{proposition}
+\begin{proof}
+\textbf{(A)} 首先证明：对每个固定的 \(x\)，至多只有一种方式能为所有 \(y\) 定义 \(x + y\)，使得 \(x + 1 = x'\)，且对每个 \(y\) 有 \(x + y' = (x + y)'\)。
+
+设 \(a_y\) 与 \(b_y\) 对所有 \(y\) 均有定义，并满足
+\[
+a_1 = x',\quad b_1 = x',\qquad a_{y'} = (a_y)',\quad b_{y'} = (b_y)'\quad (\text{对每个 } y).
+\]
+设 \(\mathfrak{M}\) 为所有满足 \(a_y = b_y\) 的 \(y\) 所构成的集合。
+\begin{itemize}
+  \item[(I)] \(a_1 = x' = b_1\)，故 \(1\) 属于 \(\mathfrak{M}\)。
+  \item[(II)] 若 \(y\) 属于 \(\mathfrak{M}\)，则 \(a_y = b_y\)，于是根据公理 2 有 \((a_y)' = (b_y)'\)，从而
+  \[
+  a_{y'} = (a_y)' = (b_y)' = b_{y'},
+  \]
+  故 \(y'\) 属于 \(\mathfrak{M}\)。
+\end{itemize}
+因此（根据公理 5），\(\mathfrak{M}\) 是全体自然数的集合；即对每个 \(y\)，有 \(a_y = b_y\)。
+
+\medskip
+\textbf{(B)} 现在证明：对每个 \(x\)，确实存在一种方式为所有 \(y\) 定义 \(x + y\)，使得 \(x + 1 = x'\)，且对每个 \(y\) 有 \(x + y' = (x + y)'\)。
+
+设 \(\mathfrak{M}\) 为所有存在一种（从而由 (A) 知恰有一种）这样方式的 \(x\) 所构成的集合。
+\begin{itemize}
+  \item[(I)] 当 \(x = 1\) 时，令
+  \[
+  x + y = y'
+  \]
+  即满足要求。因为
+  \[
+  x + 1 = 1' = x',\qquad x + y' = (y')' = (x + y)'.
+  \]
+  故 \(1\) 属于 \(\mathfrak{M}\)。
+  \item[(II)] 设 \(x\) 属于 \(\mathfrak{M}\)，即对该 \(x\)，\(x + y\) 对所有 \(y\) 均已有定义。那么对 \(x'\)，令
+  \[
+  x' + y = (x + y)'
+  \]
+  即满足要求。因为
+  \[
+  x' + 1 = (x + 1)' = (x')',
+  \]
+  且
+  \[
+  x' + y' = (x + y')' = \bigl((x + y)'\bigr)' = (x' + y)'.
+  \]
+  故 \(x'\) 属于 \(\mathfrak{M}\)。
+\end{itemize}
+因此（根据公理 5），\(\mathfrak{M}\) 包含所有的 \(x\)。
+\end{proof}
+
+\begin{proposition}[加法结合律]
+\[
+(x + y) + z = x + (y + z).
+\]
+\end{proposition}
+\begin{proof}
+设 \(x\) 与 \(y\) 固定，\(\mathfrak{M}\) 为所有使结论成立的 \(z\) 所构成的集合。
+\begin{itemize}
+  \item[(I)]
+  \[
+  (x + y) + 1 = (x + y)' = x + y' = x + (y + 1),
+  \]
+  故 \(1\) 属于 \(\mathfrak{M}\)。
+  \item[(II)] 设 \(z\) 属于 \(\mathfrak{M}\)。则 \((x + y) + z = x + (y + z)\)，于是
+  \[
+  (x + y) + z' = \bigl((x + y) + z\bigr)' = \bigl(x + (y + z)\bigr)' = x + (y + z)' = x + (y + z'),
+  \]
+  故 \(z'\) 属于 \(\mathfrak{M}\)。
+\end{itemize}
+因此（根据公理 5），结论对所有 \(z\) 成立。
+\end{proof}
+
+\begin{proposition}[加法交换律]
+\[
+x + y = y + x.
+\]
+\end{proposition}
+\begin{proof}
+设 \(y\) 固定，\(\mathfrak{M}\) 为所有使结论成立的 \(x\) 所构成的集合。
+\begin{itemize}
+  \item[(I)] 我们有 \(y + 1 = y'\)，并且按照定理 4 证明中的构造有 \(1 + y = y'\)，因此
+  \[
+  1 + y = y + 1,
+  \]
+  故 \(1\) 属于 \(\mathfrak{M}\)。
+  \item[(II)] 若 \(x\) 属于 \(\mathfrak{M}\)，则 \(x + y = y + x\)，于是
+  \[
+  (x + y)' = (y + x)' = y + x'.
+  \]
+  按照定理 4 证明中的构造，有 \(x' + y = (x + y)'\)，因此
+  \[
+  x' + y = y + x',
+  \]
+  故 \(x'\) 属于 \(\mathfrak{M}\)。
+\end{itemize}
+因此（根据公理 5），结论对所有 \(x\) 成立。
+\end{proof}
+
+\begin{proposition}
+\[
+y \neq x + y.
+\]
+\end{proposition}
+\begin{proof}
+设 \(x\) 固定，\(\mathfrak{M}\) 为所有使结论成立的 \(y\) 所构成的集合。
+\begin{itemize}
+  \item[(I)] 由公理 3 与定理 4(1)，有 \(1 \neq x' = x + 1\)，故 \(1\) 属于 \(\mathfrak{M}\)。
+  \item[(II)] 若 \(y\) 属于 \(\mathfrak{M}\)，则 \(y \neq x + y\)，于是根据定理 1 与定理 4(2) 有
+  \[
+  y' \neq (x + y)' = x + y',
+  \]
+  故 \(y'\) 属于 \(\mathfrak{M}\)。
+\end{itemize}
+因此（根据公理 5），结论对所有 \(y\) 成立。
+\end{proof}
+
+\begin{proposition}
+由 \(y \neq z\) 可得 \(x + y \neq x + z\)。
+\end{proposition}
+\begin{proof}
+固定满足 \(y \neq z\) 的 \(y, z\)，设 \(\mathfrak{M}\) 为所有满足 \(x + y \neq x + z\) 的 \(x\) 所构成的集合。
+\begin{itemize}
+  \item[(I)] 由 \(y \neq z\) 及定理 1 得 \(y' \neq z'\)；又由定理 4 证明中的构造有 \(1 + y = y'\) 与 \(1 + z = z'\)，故
+  \[
+  1 + y \neq 1 + z,
+  \]
+  于是 \(1\) 属于 \(\mathfrak{M}\)。
+  \item[(II)] 若 \(x\) 属于 \(\mathfrak{M}\)，则 \(x + y \neq x + z\)，于是根据定理 1 有
+  \[
+  (x + y)' \neq (x + z)',
+  \]
+  再由定理 4 证明中的构造即得
+  \[
+  x' + y \neq x' + z,
+  \]
+  故 \(x'\) 属于 \(\mathfrak{M}\)。
+\end{itemize}
+因此（根据公理 5），结论恒成立。
+\end{proof}
+
+\begin{proposition}
+给定 \(x\) 与 \(y\) 时，以下三种情形中恰有一种成立：
+\begin{itemize}
+  \item[(1)] \(x = y\)；
+  \item[(2)] 存在一个（从而根据定理 8 恰有一个）\(u\)，使得 \(x = y + u\)；
+  \item[(3)] 存在一个（从而根据定理 8 恰有一个）\(v\)，使得 \(y = x + v\)。
+\end{itemize}
+\end{proposition}
+\begin{proof}
+\textbf{(A)} 根据定理 7，(1) 与 (2) 不相容，(1) 与 (3) 也不相容。由定理 7 同样可得 (2) 与 (3) 不相容；否则便有
+\[
+x = y + u = (x + v) + u = x + (v + u) = (v + u) + x,
+\]
+这与定理 7 矛盾。因此，(1)、(2)、(3) 三种情形至多成立一种。
+
+\medskip
+\textbf{(B)} 设 \(x\) 固定，\(\mathfrak{M}\) 为所有使得 (1)、(2)、(3) 之一（从而由 (A) 知恰有一种）成立的 \(y\) 所构成的集合。
+\begin{itemize}
+  \item[(I)] 当 \(y = 1\) 时，根据定理 3，要么
+  \[
+  x = 1 = y \qquad (\text{情形 (1)}),
+  \]
+  要么存在 \(u\) 使得
+  \[
+  x = u' = 1 + u = y + u \qquad (\text{情形 (2)}).
+  \]
+  故 \(1\) 属于 \(\mathfrak{M}\)。
+  \item[(II)] 设 \(y\) 属于 \(\mathfrak{M}\)。分以下情形讨论：
+  \begin{itemize}
+    \item 若（对 \(y\) 为情形 (1)）\(x = y\)，则
+    \[
+    y' = y + 1 = x + 1 \qquad (\text{对 } y' \text{ 为情形 (3)});
+    \]
+    \item 若（对 \(y\) 为情形 (2)）\(x = y + u\)，则：当 \(u = 1\) 时，
+    \[
+    x = y + 1 = y' \qquad (\text{对 } y' \text{ 为情形 (1)});
+    \]
+    当 \(u \neq 1\) 时，由定理 3 存在 \(w\) 使得 \(u = w' = 1 + w\)，于是
+    \[
+    x = y + (1 + w) = (y + 1) + w = y' + w \qquad (\text{对 } y' \text{ 为情形 (2)});
+    \]
+    \item 若（对 \(y\) 为情形 (3)）\(y = x + v\)，则
+    \[
+    y' = (x + v)' = x + v' \qquad (\text{对 } y' \text{ 为情形 (3)}).
+    \]
+  \end{itemize}
+  无论在哪种情形下，\(y'\) 均属于 \(\mathfrak{M}\)。
+\end{itemize}
+因此（根据公理 5），(1)、(2)、(3) 中总有一种成立。
+\end{proof}

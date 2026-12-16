@@ -1,0 +1,202 @@
+\section{序}
+
+\begin{definition}
+若存在 \(u\) 使得 \(x = y + u\)，则记 \(x > y\)（\(>\) 读作“大于”）。
+\end{definition}
+
+\begin{definition}
+若存在 \(v\) 使得 \(y = x + v\)，则记 \(x < y\)（\(<\) 读作“小于”）。
+\end{definition}
+
+\begin{proposition}
+对任意 \(x, y\)，以下三种情形中恰有一种成立：
+\[
+x = y,\qquad x > y,\qquad x < y.
+\]
+\end{proposition}
+\begin{proof}
+由定理 9、定义 2 与定义 3 立即得出。
+\end{proof}
+
+\begin{proposition}
+由 \(x > y\) 可得 \(y < x\)。
+\end{proposition}
+\begin{proof}
+二者均表示对适当的 \(u\) 有 \(x = y + u\)。
+\end{proof}
+
+\begin{proposition}
+由 \(x < y\) 可得 \(y > x\)。
+\end{proposition}
+\begin{proof}
+二者均表示对适当的 \(v\) 有 \(y = x + v\)。
+\end{proof}
+
+\begin{definition}
+\(x \ge y\) 表示 \(x > y\) 或 \(x = y\)（\(\ge\) 读作“大于或等于”）。
+\end{definition}
+
+\begin{definition}
+\(x \le y\) 表示 \(x < y\) 或 \(x = y\)（\(\le\) 读作“小于或等于”）。
+\end{definition}
+
+\begin{proposition}
+由 \(x \ge y\) 可得 \(y \le x\)。
+\end{proposition}
+\begin{proof}
+由定理 11。
+\end{proof}
+
+\begin{proposition}
+由 \(x \le y\) 可得 \(y \ge x\)。
+\end{proposition}
+\begin{proof}
+由定理 12。
+\end{proof}
+
+\begin{proposition}[序的传递性]
+由 \(x < y,\; y < z\) 可得 \(x < z\)。
+\end{proposition}
+
+\noindent\textbf{预备说明：}由此也立即推出，由 \(x > y,\; y > z\) 可得 \(x > z\)（因为 \(z < y,\; y < x\)，从而 \(z < x\)）；但今后对于这类只需倒读便显然成立的表述，不再一一写明。
+
+\begin{proof}
+对适当的 \(v, w\)，有 \(y = x + v,\; z = y + w\)，于是
+\[
+z = (x + v) + w = x + (v + w),
+\]
+故 \(x < z\)。
+\end{proof}
+
+\begin{proposition}
+由 \(x \le y,\; y < z\) 或 \(x < y,\; y \le z\)，可得 \(x < z\)。
+\end{proposition}
+\begin{proof}
+当假设中出现等号时显然成立；否则由定理 15 得证。
+\end{proof}
+
+\begin{proposition}
+由 \(x \le y,\; y \le z\) 可得 \(x \le z\)。
+\end{proposition}
+\begin{proof}
+当假设中两个等号均成立时显然；否则由定理 16 得证。
+\end{proof}
+
+根据定理 15 至定理 17，诸如下述记法
+\[
+a < b \le c < d
+\]
+是合理的；其本意首先是指 \(a < b,\; b \le c,\; c < d\)，但由上述诸定理可知，它还蕴含例如 \(a < c,\; a < d,\; b < d\)。（后续各章同理。）
+
+\begin{proposition}
+\[
+x + y > x.
+\]
+\end{proposition}
+\begin{proof}
+因为 \(x + y = x + y\)（由定义 2 即得）。
+\end{proof}
+
+\begin{proposition}
+由 \(x > y\)、\(x = y\)、\(x < y\) 分别可得
+\[
+x + z > y + z,\qquad x + z = y + z,\qquad x + z < y + z.
+\]
+\end{proposition}
+\begin{proof}
+\begin{itemize}
+  \item[(1)] 由 \(x > y\) 得存在 \(u\) 使得 \(x = y + u\)，于是
+  \[
+  x + z = (y + u) + z = (u + y) + z = u + (y + z) = (y + z) + u,
+  \]
+  故 \(x + z > y + z\)。
+  \item[(2)] 由 \(x = y\) 自然可得 \(x + z = y + z\)。
+  \item[(3)] 由 \(x < y\) 得 \(y > x\)，于是由 (1) 得 \(y + z > x + z\)，即 \(x + z < y + z\)。
+\end{itemize}
+\end{proof}
+
+\begin{proposition}
+由 \(x + z > y + z\)、\(x + z = y + z\)、\(x + z < y + z\) 分别可得
+\[
+x > y,\qquad x = y,\qquad x < y.
+\]
+\end{proposition}
+\begin{proof}
+由定理 19 立即得出，因为前提与结论中的三种情形各自互不相容，且穷尽了一切可能。
+\end{proof}
+
+\begin{supplement}[补充证明]
+亦可不借助定理 10 与定理 19，直接给出如下证明。先证“无减法消去”引理：若 \(a + z = b + z\)，则 \(a = b\)。否则有 \(a \neq b\)，由定理 8 得 \(z + a \neq z + b\)；但由定理 6（加法交换律）有 \(z + a = a + z = b + z = z + b\)，矛盾。故引理成立。
+
+下面分三种情形：
+\begin{itemize}
+  \item[(1)] 若 \(x + z > y + z\)，由定义 2 知存在 \(u\) 使得 \(x + z = (y + z) + u\)。由定理 5 与定理 6 得
+  \[
+  (y + z) + u = y + (z + u) = y + (u + z) = (y + u) + z,
+  \]
+  因而 \(x + z = (y + u) + z\)。由上述消去引理得 \(x = y + u\)，即 \(x > y\)。
+  \item[(2)] 若 \(x + z = y + z\)，由消去引理直接得 \(x = y\)。
+  \item[(3)] 若 \(x + z < y + z\)，则由定理 12 得 \(y + z > x + z\)，由 (1) 得 \(y > x\)，再由定理 11 得 \(x < y\)。
+\end{itemize}
+\end{supplement}
+
+\begin{proposition}
+由 \(x > y,\; z > u\) 可得 \(x + z > y + u\)。
+\end{proposition}
+\begin{proof}
+根据定理 19，有 \(x + z > y + z\) 以及
+\[
+y + z = z + y > u + y = y + u,
+\]
+从而 \(x + z > y + u\)。
+\end{proof}
+
+\begin{proposition}
+由 \(x \ge y,\; z > u\) 或 \(x > y,\; z \ge u\)，可得 \(x + z > y + u\)。
+\end{proposition}
+\begin{proof}
+当假设中出现等号时，由定理 19 得证；否则由定理 21 得证。
+\end{proof}
+
+\begin{proposition}
+由 \(x \ge y,\; z \ge u\) 可得 \(x + z \ge y + u\)。
+\end{proposition}
+\begin{proof}
+当假设中两个等号均成立时显然；否则由定理 22 得证。
+\end{proof}
+
+\begin{proposition}
+\[
+x \ge 1.
+\]
+\end{proposition}
+\begin{proof}
+要么 \(x = 1\)，要么（由定理 3）存在 \(u\) 使得 \(x = u' = u + 1 > 1\)。
+\end{proof}
+
+\begin{proposition}
+由 \(y > x\) 可得 \(y \ge x + 1\)。
+\end{proposition}
+\begin{proof}
+由 \(y > x\) 知存在 \(u\) 使得 \(y = x + u\)；又由定理 24 有 \(u \ge 1\)，因此 \(y \ge x + 1\)。
+\end{proof}
+
+\begin{proposition}
+由 \(y < x + 1\) 可得 \(y \le x\)。
+\end{proposition}
+\begin{proof}
+否则便有 \(y > x\)，于是根据定理 25 可得 \(y \ge x + 1\)（与假设矛盾）。
+\end{proof}
+
+\begin{proposition}
+在任意非空的自然数集合中，都存在一个最小的数（即小于该集合中任何其他数的数）。
+\end{proposition}
+\begin{proof}
+设 \(\mathfrak{N}\)\footnote{\(\mathfrak{N}\) 为德文哥特体大写字母，对应英文字母 N（紧随 \(\mathfrak{M}\) 用以表示另一集合）。标准德语字母读音（IPA）：\ipa{[ɛn]}；对应英文读音：\ipa{/ɛn/}。} 为给定的非空集合，\(\mathfrak{M}\) 为所有小于或等于 \(\mathfrak{N}\) 中每个数的自然数 \(x\) 所构成的集合。
+
+根据定理 24，\(1\) 属于 \(\mathfrak{M}\)。并非每个 \(x\) 都属于 \(\mathfrak{M}\)；因为对 \(\mathfrak{N}\) 中的任意数 \(y\)，由于 \(y + 1 > y\)（定理 18），\(y + 1\) 不属于 \(\mathfrak{M}\)。
+
+因此，\(\mathfrak{M}\) 中存在某个 \(m\)，使得 \(m + 1\) 不属于 \(\mathfrak{M}\)；否则根据公理 5，每个自然数都将属于 \(\mathfrak{M}\)。
+
+对于这个 \(m\)，我断言它小于或等于 \(\mathfrak{N}\) 中的每个 \(n\)，并且它属于 \(\mathfrak{N}\)。前者业已确定。后者可用反证法证明如下：若 \(m\) 不属于 \(\mathfrak{N}\)，则对 \(\mathfrak{N}\) 中的每个 \(n\) 均有 \(m < n\)，于是根据定理 25 有 \(m + 1 \le n\)；这样 \(m + 1\) 便属于 \(\mathfrak{M}\)，与上文矛盾。
+\end{proof}

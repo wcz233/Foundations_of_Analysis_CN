@@ -1,0 +1,292 @@
+\section{幂}
+
+本节中，小写拉丁字母表示整数。
+
+\begin{definition}
+\[
+\mathfrak{x}^x =
+\begin{cases}
+\displaystyle\prod_{n=1}^{x} \mathfrak{x}, & \text{当 } x > 0 \text{ 时},\\[8pt]
+\mathfrak{e}, & \text{当 } \mathfrak{x} \neq \mathfrak{n},\ x = 0 \text{ 时},\\[6pt]
+\dfrac{\mathfrak{e}}{\mathfrak{x}^{|x|}}, & \text{当 } \mathfrak{x} \neq \mathfrak{n},\ x < 0 \text{ 时}.
+\end{cases}
+\]
+（读作：\(\mathfrak{x}\) 的 \(x\) 次幂。）因此，\(\mathfrak{x}^x\) 仅在
+\[
+\mathfrak{x} = \mathfrak{n},\qquad x \le 0
+\]
+时没有定义。
+
+注意：当 \(\mathfrak{x} \neq \mathfrak{n}\)、\(x < 0\) 时，由定义 71 的第一行及定理 289 可知
+\[
+\mathfrak{x}^{|x|} \neq \mathfrak{n},
+\]
+因此这时 \(\dfrac{\mathfrak{e}}{\mathfrak{x}^{|x|}}\) 是有意义的。
+\end{definition}
+
+\begin{proposition}
+若 \(\mathfrak{x} \neq \mathfrak{n}\)，则
+\[
+\mathfrak{x}^x \neq \mathfrak{n}.
+\]
+\end{proposition}
+
+\begin{proof}
+当 \(x > 0\) 时由定理 289 得证；当 \(x = 0\) 时由定义得证；当 \(x < 0\) 时由
+\[
+\mathfrak{x}^x \mathfrak{x}^{|x|} = \mathfrak{e} \neq \mathfrak{n}
+\]
+得证。
+\end{proof}
+
+\begin{proposition}
+\(\mathfrak{x}^1 = \mathfrak{x}\)。
+\end{proposition}
+
+\begin{proof}
+\[
+\mathfrak{x}^1 = \prod_{n=1}^{1} \mathfrak{x} = \mathfrak{x}.\qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+设 \(x > 0\)，或者 \(\mathfrak{x} \neq \mathfrak{n},\ \mathfrak{y} \neq \mathfrak{n}\)。则
+\[
+(\mathfrak{x}\mathfrak{y})^x = \mathfrak{x}^x \mathfrak{y}^x.
+\]
+\end{proposition}
+
+\noindent\textbf{预备说明：}等式两端无论如何都有意义；因为当 \(x \le 0\) 时，有 \(\mathfrak{x}\mathfrak{y} \neq \mathfrak{n}\)。
+
+\begin{proof}
+(1) 固定 \(\mathfrak{x},\mathfrak{y}\)，令 \(\mathfrak{M}\) 为所有满足
+\[
+(\mathfrak{x}\mathfrak{y})^x = \mathfrak{x}^x \mathfrak{y}^x
+\]
+的正整数 \(x > 0\) 所成的集合。
+
+(I) 由定理 291，
+\[
+(\mathfrak{x}\mathfrak{y})^1 = \mathfrak{x}\mathfrak{y} = \mathfrak{x}^1 \mathfrak{y}^1,
+\]
+故 \(1\) 属于 \(\mathfrak{M}\)。
+
+(II) 若 \(x\) 属于 \(\mathfrak{M}\)，则
+\begin{align*}
+(\mathfrak{x}\mathfrak{y})^{x+1}
+&= \prod_{n=1}^{x+1} (\mathfrak{x}\mathfrak{y})
+ = \Bigl(\prod_{n=1}^{x} (\mathfrak{x}\mathfrak{y})\Bigr) \cdot (\mathfrak{x}\mathfrak{y})
+ = (\mathfrak{x}^x \mathfrak{y}^x)(\mathfrak{x}\mathfrak{y})
+ = (\mathfrak{x}^x \mathfrak{x})(\mathfrak{y}^x \mathfrak{y})\\
+&= \Bigl(\prod_{n=1}^{x} \mathfrak{x} \cdot \mathfrak{x}\Bigr)
+   \Bigl(\prod_{n=1}^{x} \mathfrak{y} \cdot \mathfrak{y}\Bigr)
+ = \prod_{n=1}^{x+1} \mathfrak{x} \cdot \prod_{n=1}^{x+1} \mathfrak{y}
+ = \mathfrak{x}^{x+1} \mathfrak{y}^{x+1},
+\end{align*}
+故 \(x + 1\) 属于 \(\mathfrak{M}\)。
+
+因此对一切 \(x > 0\) 恒有
+\[
+(\mathfrak{x}\mathfrak{y})^x = \mathfrak{x}^x \mathfrak{y}^x.
+\]
+
+(2) 设 \(x = 0\)，\(\mathfrak{x} \neq \mathfrak{n}\)，\(\mathfrak{y} \neq \mathfrak{n}\)。则
+\[
+(\mathfrak{x}\mathfrak{y})^x = \mathfrak{e} = \mathfrak{e}\mathfrak{e} = \mathfrak{x}^x \mathfrak{y}^x.
+\]
+
+(3) 设 \(x < 0\)，\(\mathfrak{x} \neq \mathfrak{n}\)，\(\mathfrak{y} \neq \mathfrak{n}\)。由 (1) 得
+\[
+(\mathfrak{x}\mathfrak{y})^{|x|} = \mathfrak{x}^{|x|} \mathfrak{y}^{|x|},
+\]
+\[
+\frac{\mathfrak{e}}{(\mathfrak{x}\mathfrak{y})^{|x|}}
+= \frac{\mathfrak{e}}{\mathfrak{x}^{|x|} \mathfrak{y}^{|x|}}
+= \frac{\mathfrak{e}}{\mathfrak{x}^{|x|}} \cdot \frac{\mathfrak{e}}{\mathfrak{y}^{|x|}},
+\]
+从而
+\[
+(\mathfrak{x}\mathfrak{y})^x = \mathfrak{x}^x \mathfrak{y}^x.\qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+\(\mathfrak{e}^x = \mathfrak{e}\)。
+\end{proposition}
+
+\begin{proof}
+由定理 292 得
+\[
+\mathfrak{e}^x \mathfrak{e} = \mathfrak{e}^x = (\mathfrak{e}\mathfrak{e})^x = \mathfrak{e}^x \mathfrak{e}^x,
+\]
+\[
+\mathfrak{n} = \mathfrak{e}^x \mathfrak{e}^x - \mathfrak{e}^x \mathfrak{e} = \mathfrak{e}^x (\mathfrak{e}^x - \mathfrak{e}),
+\]
+故（由定理 290 与定理 221）
+\[
+\mathfrak{e}^x - \mathfrak{e} = \mathfrak{n},
+\]
+即
+\[
+\mathfrak{e}^x = \mathfrak{e}.\qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+设 \(x > 0,\ y > 0\)，或者 \(\mathfrak{x} \neq \mathfrak{n}\)。则
+\[
+\mathfrak{x}^x \mathfrak{x}^y = \mathfrak{x}^{x+y}.
+\]
+\end{proposition}
+
+\begin{proof}
+(1) 设 \(x > 0,\ y > 0\)。则由定理 281 得
+\[
+\mathfrak{x}^x \mathfrak{x}^y
+= \prod_{n=1}^{x} \mathfrak{x} \cdot \prod_{n=1}^{y} \mathfrak{x}
+= \prod_{n=1}^{x+y} \mathfrak{x}
+= \mathfrak{x}^{x+y}.
+\]
+
+(2) 设 \(\mathfrak{x} \neq \mathfrak{n}\)，且 \(x > 0,\ y > 0\) 不同时成立。
+
+(\(\alpha\)) 设 \(x < 0,\ y < 0\)。则由 (1) 得
+\[
+\mathfrak{x}^{|x|} \mathfrak{x}^{|y|} = \mathfrak{x}^{|x|+|y|} = \mathfrak{x}^{|x+y|},
+\]
+\[
+\mathfrak{x}^x \mathfrak{x}^y
+= \frac{\mathfrak{e}}{\mathfrak{x}^{|x|}} \cdot \frac{\mathfrak{e}}{\mathfrak{x}^{|y|}}
+= \frac{\mathfrak{e}}{\mathfrak{x}^{|x|} \mathfrak{x}^{|y|}}
+= \frac{\mathfrak{e}}{\mathfrak{x}^{|x+y|}}
+= \mathfrak{x}^{x+y}.
+\]
+
+(\(\beta\)) 设 \(x > 0,\ y < 0\)。则
+\[
+\mathfrak{x}^x \mathfrak{x}^y
+= \mathfrak{x}^x \frac{\mathfrak{e}}{\mathfrak{x}^{|y|}}
+= \frac{\mathfrak{x}^x}{\mathfrak{x}^{|y|}}.
+\]
+
+(A) 当 \(x > |y|\) 时，由 (1) 得
+\[
+\frac{\mathfrak{x}^x}{\mathfrak{x}^{|y|}}
+= \frac{\mathfrak{x}^{|y|} \mathfrak{x}^{x-|y|}}{\mathfrak{x}^{|y|}}
+= \mathfrak{x}^{x-|y|}
+= \mathfrak{x}^{x+y}.
+\]
+
+(B) 当 \(x = |y|\) 时，有
+\[
+\frac{\mathfrak{x}^x}{\mathfrak{x}^{|y|}}
+= \mathfrak{e} = \mathfrak{x}^0 = \mathfrak{x}^{x+y}.
+\]
+
+(C) 当 \(x < |y|\) 时，由 (1) 得
+\[
+\frac{\mathfrak{x}^x}{\mathfrak{x}^{|y|}}
+= \mathfrak{x}^x \frac{\mathfrak{e}}{\mathfrak{x}^x \mathfrak{x}^{|y|-x}}
+= \frac{\mathfrak{e}}{\mathfrak{x}^{|y|-x}}
+= \mathfrak{x}^{x-|y|}
+= \mathfrak{x}^{x+y}.
+\]
+
+(\(\gamma\)) 设 \(x < 0,\ y > 0\)。则由 (\(\beta\)) 得
+\[
+\mathfrak{x}^x \mathfrak{x}^y = \mathfrak{x}^y \mathfrak{x}^x = \mathfrak{x}^{y+x} = \mathfrak{x}^{x+y}.
+\]
+
+(\(\delta\)) 设 \(x = 0\)。则
+\[
+\mathfrak{x}^x \mathfrak{x}^y = \mathfrak{e}\mathfrak{x}^y = \mathfrak{x}^y = \mathfrak{x}^{0+y} = \mathfrak{x}^{x+y}.
+\]
+
+(\(\epsilon\))\footnote{\(\epsilon\) 为小写希腊字母，对应大写为 \(\mathrm{E}\)（此处用作分情形标号）；对应英文字母 e。古希腊语古典时期字母名 \grk{εἶ}（IPA：\ipa{[êː]}），后世称 \grk{ἒ ψιλόν}（IPA：\ipa{[e psiˈlon]}）；英文字母名 epsilon，英文读音（IPA）：英 \ipa{/ɛpˈsaɪlən/} 或 \ipa{/ˈɛpsɪlɒn/}，美 \ipa{/ˈɛpsɪlɑːn/}。} 设 \(x \neq 0,\ y = 0\)。则由 (\(\delta\)) 得
+\[
+\mathfrak{x}^x \mathfrak{x}^y = \mathfrak{x}^y \mathfrak{x}^x = \mathfrak{x}^{y+x} = \mathfrak{x}^{x+y}.\qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+若 \(\mathfrak{x} \neq \mathfrak{n}\)，则
+\[
+\frac{\mathfrak{x}^x}{\mathfrak{x}^y} = \mathfrak{x}^{x-y}.
+\]
+\end{proposition}
+
+\begin{proof}
+由定理 294 得
+\[
+\mathfrak{x}^{x-y} \mathfrak{x}^y = \mathfrak{x}^{(x-y)+y} = \mathfrak{x}^x;
+\]
+由定理 290 知 \(\mathfrak{x}^y \neq \mathfrak{n}\)，因此
+\[
+\frac{\mathfrak{x}^x}{\mathfrak{x}^y} = \mathfrak{x}^{x-y}.\qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+若 \(\mathfrak{x} \neq \mathfrak{n}\)，则
+\[
+\frac{\mathfrak{e}}{\mathfrak{x}^x} = \mathfrak{x}^{-x}.
+\]
+\end{proposition}
+
+\begin{proof}
+由定理 295 得
+\[
+\frac{\mathfrak{e}}{\mathfrak{x}^x} = \frac{\mathfrak{x}^0}{\mathfrak{x}^x} = \mathfrak{x}^{0-x} = \mathfrak{x}^{-x}.\qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+设 \(x > 0,\ y > 0\)，或者 \(\mathfrak{x} \neq \mathfrak{n}\)。则
+\[
+(\mathfrak{x}^x)^y = \mathfrak{x}^{xy}.
+\]
+\end{proposition}
+
+\begin{proof}
+(1) 设 \(\mathfrak{x} = \mathfrak{n}\)，\(x > 0\)，\(y > 0\)。则由定理 289 得
+\[
+(\mathfrak{x}^x)^y = (\mathfrak{n}^x)^y = \mathfrak{n}^y = \mathfrak{n} = \mathfrak{n}^{xy} = \mathfrak{x}^{xy}.
+\]
+
+(2) 设 \(\mathfrak{x} \neq \mathfrak{n}\)。
+
+(a) 固定 \(\mathfrak{x}, x\)，令 \(\mathfrak{M}\) 为所有满足
+\[
+(\mathfrak{x}^x)^y = \mathfrak{x}^{xy}
+\]
+的正整数 \(y > 0\) 所成的集合。
+
+(I) \((\mathfrak{x}^x)^1 = \mathfrak{x}^x = \mathfrak{x}^{x\cdot 1}\)，故 \(1\) 属于 \(\mathfrak{M}\)。
+
+(II) 设 \(y\) 属于 \(\mathfrak{M}\)。则由定理 294 得
+\[
+(\mathfrak{x}^x)^{y+1} = (\mathfrak{x}^x)^y (\mathfrak{x}^x)^1 = \mathfrak{x}^{xy} \mathfrak{x}^x = \mathfrak{x}^{xy+x} = \mathfrak{x}^{x(y+1)},
+\]
+故 \(y + 1\) 属于 \(\mathfrak{M}\)。
+
+因此对一切 \(y > 0\) 断言成立。
+
+(b) 设 \(y = 0\)。则
+\[
+(\mathfrak{x}^x)^y = \mathfrak{e} = \mathfrak{x}^{xy}.
+\]
+
+(c) 设 \(y < 0\)。则由 (a) 得
+\[
+(\mathfrak{x}^x)^{|y|} = \mathfrak{x}^{x|y|},
+\]
+故由定理 296 与 (a) 得
+\[
+(\mathfrak{x}^x)^y
+= \frac{\mathfrak{e}}{(\mathfrak{x}^x)^{-y}}
+= \frac{\mathfrak{e}}{(\mathfrak{x}^x)^{|y|}}
+= \frac{\mathfrak{e}}{\mathfrak{x}^{x|y|}}
+= \mathfrak{x}^{-(x|y|)}
+= \mathfrak{x}^{xy}.\qedhere
+\]
+\end{proof}

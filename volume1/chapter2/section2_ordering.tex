@@ -1,0 +1,338 @@
+\section{序}
+
+\begin{definition}
+记 \(\frac{x_1}{x_2} > \frac{y_1}{y_2}\)（\(>\) 读作“大于”），若
+\[
+x_1 y_2 > y_1 x_2.
+\]
+\end{definition}
+
+\begin{definition}
+记 \(\frac{x_1}{x_2} < \frac{y_1}{y_2}\)（\(<\) 读作“小于”），若
+\[
+x_1 y_2 < y_1 x_2.
+\]
+\end{definition}
+
+\begin{proposition}
+对任意分数 \(\frac{x_1}{x_2}, \frac{y_1}{y_2}\)，下列三种情形中恰有一种成立：
+\[
+\frac{x_1}{x_2} \sim \frac{y_1}{y_2}, \qquad
+\frac{x_1}{x_2} > \frac{y_1}{y_2}, \qquad
+\frac{x_1}{x_2} < \frac{y_1}{y_2}.
+\]
+\end{proposition}
+\begin{proof}
+对自然数 \(x_1, x_2, y_1, y_2\)，下列三种情形中恰有一种成立：
+\[
+x_1 y_2 = y_1 x_2, \qquad x_1 y_2 > y_1 x_2, \qquad x_1 y_2 < y_1 x_2.
+\]
+\end{proof}
+
+\begin{proposition}
+若
+\[
+\frac{x_1}{x_2} > \frac{y_1}{y_2},
+\]
+则
+\[
+\frac{y_1}{y_2} < \frac{x_1}{x_2}.
+\]
+\end{proposition}
+\begin{proof}
+由
+\[
+x_1 y_2 > y_1 x_2
+\]
+可得
+\[
+y_1 x_2 < x_1 y_2.
+\]
+\end{proof}
+
+\begin{proposition}
+若
+\[
+\frac{x_1}{x_2} < \frac{y_1}{y_2},
+\]
+则
+\[
+\frac{y_1}{y_2} > \frac{x_1}{x_2}.
+\]
+\end{proposition}
+\begin{proof}
+由
+\[
+x_1 y_2 < y_1 x_2
+\]
+可得
+\[
+y_1 x_2 > x_1 y_2.
+\]
+\end{proof}
+
+\begin{proposition}
+若
+\[
+\frac{x_1}{x_2} > \frac{y_1}{y_2}, \qquad
+\frac{x_1}{x_2} \sim \frac{z_1}{z_2}, \qquad
+\frac{y_1}{y_2} \sim \frac{u_1}{u_2},
+\]
+则
+\[
+\frac{z_1}{z_2} > \frac{u_1}{u_2}.
+\]
+\end{proposition}
+
+\noindent\textbf{预备说明：}因此，若某一类中的一个分数大于另一类中的一个分数，则这对类的所有代表元对都满足同样的大小关系。
+
+\begin{proof}
+由假设有
+\[
+y_1 u_2 = u_1 y_2, \qquad z_1 x_2 = x_1 z_2, \qquad x_1 y_2 > y_1 x_2,
+\]
+故
+\[
+(y_1 u_2)(z_1 x_2) = (u_1 y_2)(x_1 z_2),
+\]
+从而由定理 32 得
+\[
+(y_1 x_2)(z_1 u_2) = (u_1 z_2)(x_1 y_2) > (u_1 z_2)(y_1 x_2),
+\]
+再由定理 33 得
+\[
+z_1 u_2 > u_1 z_2.
+\]
+\end{proof}
+
+\begin{proposition}
+若
+\[
+\frac{x_1}{x_2} < \frac{y_1}{y_2}, \qquad
+\frac{x_1}{x_2} \sim \frac{z_1}{z_2}, \qquad
+\frac{y_1}{y_2} \sim \frac{u_1}{u_2},
+\]
+则
+\[
+\frac{z_1}{z_2} < \frac{u_1}{u_2}.
+\]
+\end{proposition}
+
+\noindent\textbf{预备说明：}因此，若某一类中的一个分数小于另一类中的一个分数，则这对类的所有代表元对都满足同样的大小关系。
+
+\begin{proof}
+由定理 43 有
+\[
+\frac{y_1}{y_2} > \frac{x_1}{x_2};
+\]
+又因为
+\[
+\frac{y_1}{y_2} \sim \frac{u_1}{u_2}, \qquad \frac{x_1}{x_2} \sim \frac{z_1}{z_2},
+\]
+故由定理 44 得
+\[
+\frac{u_1}{u_2} > \frac{z_1}{z_2},
+\]
+再由定理 42 得
+\[
+\frac{z_1}{z_2} < \frac{u_1}{u_2}.
+\]
+\end{proof}
+
+\begin{definition}
+记 \(\frac{x_1}{x_2} \gtrsim \frac{y_1}{y_2}\)（\(\gtrsim\) 读作“大于或等价于”），表示
+\[
+\frac{x_1}{x_2} > \frac{y_1}{y_2} \quad\text{或}\quad \frac{x_1}{x_2} \sim \frac{y_1}{y_2}.
+\]
+\end{definition}
+
+\begin{definition}
+记 \(\frac{x_1}{x_2} \lesssim \frac{y_1}{y_2}\)（\(\lesssim\) 读作“小于或等价于”），表示
+\[
+\frac{x_1}{x_2} < \frac{y_1}{y_2} \quad\text{或}\quad \frac{x_1}{x_2} \sim \frac{y_1}{y_2}.
+\]
+\end{definition}
+
+\begin{proposition}
+若
+\[
+\frac{x_1}{x_2} \gtrsim \frac{y_1}{y_2}, \qquad
+\frac{x_1}{x_2} \sim \frac{z_1}{z_2}, \qquad
+\frac{y_1}{y_2} \sim \frac{u_1}{u_2},
+\]
+则
+\[
+\frac{z_1}{z_2} \gtrsim \frac{u_1}{u_2}.
+\]
+\end{proposition}
+\begin{proof}
+当假设中取 \(>\) 时，由定理 44 显然成立；否则有
+\[
+\frac{z_1}{z_2} \sim \frac{x_1}{x_2} \sim \frac{y_1}{y_2} \sim \frac{u_1}{u_2}.
+\]
+\end{proof}
+
+\begin{proposition}
+若
+\[
+\frac{x_1}{x_2} \lesssim \frac{y_1}{y_2}, \qquad
+\frac{x_1}{x_2} \sim \frac{z_1}{z_2}, \qquad
+\frac{y_1}{y_2} \sim \frac{u_1}{u_2},
+\]
+则
+\[
+\frac{z_1}{z_2} \lesssim \frac{u_1}{u_2}.
+\]
+\end{proposition}
+\begin{proof}
+当假设中取 \(<\) 时，由定理 45 显然成立；否则有
+\[
+\frac{z_1}{z_2} \sim \frac{x_1}{x_2} \sim \frac{y_1}{y_2} \sim \frac{u_1}{u_2}.
+\]
+\end{proof}
+
+\begin{proposition}
+若
+\[
+\frac{x_1}{x_2} \gtrsim \frac{y_1}{y_2},
+\]
+则
+\[
+\frac{y_1}{y_2} \lesssim \frac{x_1}{x_2}.
+\]
+\end{proposition}
+\begin{proof}
+由定理 38 与定理 42 即得。
+\end{proof}
+
+\begin{proposition}
+若
+\[
+\frac{x_1}{x_2} \lesssim \frac{y_1}{y_2},
+\]
+则
+\[
+\frac{y_1}{y_2} \gtrsim \frac{x_1}{x_2}.
+\]
+\end{proposition}
+\begin{proof}
+由定理 38 与定理 43 即得。
+\end{proof}
+
+\begin{proposition}[序的传递性]
+若
+\[
+\frac{x_1}{x_2} < \frac{y_1}{y_2}, \qquad \frac{y_1}{y_2} < \frac{z_1}{z_2},
+\]
+则
+\[
+\frac{x_1}{x_2} < \frac{z_1}{z_2}.
+\]
+\end{proposition}
+\begin{proof}
+由假设有
+\[
+x_1 y_2 < y_1 x_2, \qquad y_1 z_2 < z_1 y_2,
+\]
+故
+\[
+(x_1 y_2)(y_1 z_2) < (y_1 x_2)(z_1 y_2),
+\]
+\[
+(x_1 z_2)(y_1 y_2) < (z_1 x_2)(y_1 y_2),
+\]
+\[
+x_1 z_2 < z_1 x_2.
+\]
+\end{proof}
+
+\begin{supplement}[补充说明]
+上述三步推导依次依据：（1）定理 12、定理 34 与定理 11；（2）定理 39 证明中的乘法重排恒等式 \((x y)(z u) = (x u)(z y)\)；（3）定理 33（自然数乘法的消去律，不等号情形）。
+\end{supplement}
+
+\begin{proposition}
+若
+\[
+\frac{x_1}{x_2} \lesssim \frac{y_1}{y_2}, \quad \frac{y_1}{y_2} < \frac{z_1}{z_2}
+\qquad\text{或}\qquad
+\frac{x_1}{x_2} < \frac{y_1}{y_2}, \quad \frac{y_1}{y_2} \lesssim \frac{z_1}{z_2},
+\]
+则
+\[
+\frac{x_1}{x_2} < \frac{z_1}{z_2}.
+\]
+\end{proposition}
+\begin{proof}
+若假设中出现等价号，由定理 45 证毕；否则由定理 50 证毕。
+\end{proof}
+
+\begin{proposition}
+若
+\[
+\frac{x_1}{x_2} \lesssim \frac{y_1}{y_2}, \qquad \frac{y_1}{y_2} \lesssim \frac{z_1}{z_2},
+\]
+则
+\[
+\frac{x_1}{x_2} \lesssim \frac{z_1}{z_2}.
+\]
+\end{proposition}
+\begin{proof}
+若假设中出现两个等价号，由定理 39 证毕；否则由定理 51 证毕。
+\end{proof}
+
+\begin{proposition}
+对任意 \(\frac{x_1}{x_2}\)，存在分数 \(\frac{z_1}{z_2}\) 使得
+\[
+\frac{z_1}{z_2} > \frac{x_1}{x_2}.
+\]
+\end{proposition}
+\begin{proof}
+\[
+(x_1 + x_1) x_2 = x_1 x_2 + x_1 x_2 > x_1 x_2,
+\]
+\[
+\frac{x_1 + x_1}{x_2} > \frac{x_1}{x_2}.
+\]
+\end{proof}
+
+\begin{proposition}
+对任意 \(\frac{x_1}{x_2}\)，存在分数 \(\frac{z_1}{z_2}\) 使得
+\[
+\frac{z_1}{z_2} < \frac{x_1}{x_2}.
+\]
+\end{proposition}
+\begin{proof}
+\[
+x_1 x_2 < x_1 x_2 + x_1 x_2 = x_1(x_2 + x_2),
+\]
+\[
+\frac{x_1}{x_2 + x_2} < \frac{x_1}{x_2}.
+\]
+\end{proof}
+
+\begin{proposition}
+若
+\[
+\frac{x_1}{x_2} < \frac{y_1}{y_2},
+\]
+则存在分数 \(\frac{z_1}{z_2}\) 使得
+\[
+\frac{x_1}{x_2} < \frac{z_1}{z_2} < \frac{y_1}{y_2}.
+\]
+\end{proposition}
+\begin{proof}
+由假设有
+\[
+x_1 y_2 < y_1 x_2,
+\]
+故
+\[
+x_1 x_2 + x_1 y_2 < x_1 x_2 + y_1 x_2, \qquad x_1 y_2 + y_1 y_2 < y_1 x_2 + y_1 y_2,
+\]
+\[
+x_1(x_2 + y_2) < (x_1 + y_1) x_2, \qquad (x_1 + y_1) y_2 < y_1(x_2 + y_2),
+\]
+\[
+\frac{x_1}{x_2} < \frac{x_1 + y_1}{x_2 + y_2} < \frac{y_1}{y_2}.
+\]
+\end{proof}

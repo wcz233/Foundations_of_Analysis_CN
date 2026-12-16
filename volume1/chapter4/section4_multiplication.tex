@@ -1,0 +1,290 @@
+\section{乘法}
+
+\begin{definition}
+\[
+\Xi \cdot \mathrm{H} =
+\begin{cases}
+-\bigl(\lvert \Xi \rvert\,\lvert \mathrm{H} \rvert\bigr), & \text{若 } \Xi > 0,\ \mathrm{H} < 0\ \text{或}\ \Xi < 0,\ \mathrm{H} > 0; \\
+\lvert \Xi \rvert\,\lvert \mathrm{H} \rvert, & \text{若 } \Xi < 0,\ \mathrm{H} < 0; \\
+0, & \text{若 } \Xi = 0\ \text{或}\ \mathrm{H} = 0.
+\end{cases}
+\]
+（\(\cdot\) 读作“乘”，但乘号通常省略不写。）\(\Xi \cdot \mathrm{H}\) 称为 \(\Xi\) 与 \(\mathrm{H}\) 的\textbf{积}，或称将 \(\Xi\) 与 \(\mathrm{H}\) 相乘所得的数。
+\end{definition}
+
+注意，对于 \(\Xi > 0,\ \mathrm{H} > 0\)，我们由定义 36 已经知道 \(\Xi \cdot \mathrm{H}\)，这在定义 55 中也已被用到。
+
+\begin{proposition}
+\[
+\Xi \mathrm{H} = 0
+\]
+当且仅当 \(\Xi\)、\(\mathrm{H}\) 中至少有一个为零。
+\end{proposition}
+
+\begin{proof}
+由定义 55 即得。
+\end{proof}
+
+\begin{proposition}
+\(\lvert \Xi \mathrm{H} \rvert = \lvert \Xi \rvert\,\lvert \mathrm{H} \rvert\)。
+\end{proposition}
+
+\begin{proof}
+由定义 55 即得。
+\end{proof}
+
+\begin{proposition}[乘法交换律]
+\[
+\Xi \mathrm{H} = \mathrm{H} \Xi.
+\]
+\end{proposition}
+
+\begin{proof}
+对于 \(\Xi > 0,\ \mathrm{H} > 0\)，这就是定理 142；其余情形由定义 55 即得，因为该定义的右端（由定理 142）以及情形的划分关于 \(\Xi\)、\(\mathrm{H}\) 都是对称的。
+\end{proof}
+
+\begin{proposition}
+\(\Xi \cdot 1 = \Xi\)。
+\end{proposition}
+
+\begin{proof}
+对于 \(\Xi > 0\)，这由定理 151 得出；对于 \(\Xi = 0\)，由定义 55 得出；对于 \(\Xi < 0\)，由定义 55 得
+\[
+\Xi \cdot 1 = -(\lvert \Xi \rvert \cdot 1) = -\lvert \Xi \rvert = \Xi.
+\]
+\end{proof}
+
+\begin{proposition}
+若
+\[
+\Xi \neq 0, \qquad \mathrm{H} \neq 0,
+\]
+则
+\[
+\Xi \mathrm{H} = \lvert \Xi \rvert\,\lvert \mathrm{H} \rvert \qquad \text{或} \qquad \Xi \mathrm{H} = -\bigl(\lvert \Xi \rvert\,\lvert \mathrm{H} \rvert\bigr),
+\]
+分别视 \(\Xi\)、\(\mathrm{H}\) 中没有负数或两个均为负数，抑或恰有一个为负数而定。
+\end{proposition}
+
+\begin{proof}
+由定义 55 即得。
+\end{proof}
+
+\begin{proposition}
+\((-\Xi)\mathrm{H} = \Xi(-\mathrm{H}) = -(\Xi \mathrm{H})\)。
+\end{proposition}
+
+\begin{proof}
+(1) 若 \(\Xi\)、\(\mathrm{H}\) 之一为零，则三个表达式均为 \(0\)。
+
+(2) 若
+\[
+\Xi \neq 0, \qquad \mathrm{H} \neq 0,
+\]
+则由定理 193，三个表达式具有相同的绝对值 \(\lvert \Xi \rvert\,\lvert \mathrm{H} \rvert\)；又由定理 196，三者同为 \(> 0\) 或同为 \(< 0\)，分别视 \(\Xi\)、\(\mathrm{H}\) 中恰有一个为负数，抑或没有负数或两个均为负数而定。
+\end{proof}
+
+\begin{proposition}
+\((-\Xi)(-\mathrm{H}) = \Xi \mathrm{H}\)。
+\end{proposition}
+
+\begin{proof}
+由定理 197 得
+\[
+(-\Xi)(-\mathrm{H}) = \Xi(-(-\mathrm{H})) = \Xi \mathrm{H}.
+\]
+\end{proof}
+
+\begin{proposition}[乘法结合律]
+\[
+(\Xi \mathrm{H})\mathrm{Z} = \Xi(\mathrm{H}\mathrm{Z}).
+\]
+\end{proposition}
+
+\begin{proof}
+(1) 若 \(\Xi\)、\(\mathrm{H}\)、\(\mathrm{Z}\) 之一为零，则命题两边均为 \(0\)。
+
+(2) 若
+\[
+\Xi \neq 0, \qquad \mathrm{H} \neq 0, \qquad \mathrm{Z} \neq 0,
+\]
+则由定理 193，两边具有相同的绝对值
+\[
+(\lvert \Xi \rvert\,\lvert \mathrm{H} \rvert)\,\lvert \mathrm{Z} \rvert = \lvert \Xi \rvert\,(\lvert \mathrm{H} \rvert\,\lvert \mathrm{Z} \rvert),
+\]
+又由定理 196，两边同为 \(> 0\) 或同为 \(< 0\)，分别视 \(\Xi\)、\(\mathrm{H}\)、\(\mathrm{Z}\) 中没有负数或恰有两个负数，抑或恰有一个负数或三个均为负数而定。
+\end{proof}
+
+\begin{proposition}
+\(\xi(\eta - \zeta) = \xi\eta - \xi\zeta\)。
+\end{proposition}
+
+\begin{proof}
+(1) 当 \(\eta > \zeta\) 时，有
+\[
+(\eta - \zeta) + \zeta = \eta,
+\]
+从而由定理 144 得
+\[
+\xi(\eta - \zeta) + \xi\zeta = \xi\eta,
+\]
+即
+\[
+\xi(\eta - \zeta) = \xi\eta - \xi\zeta.
+\]
+
+(2) 当 \(\eta = \zeta\) 时，有 \(\eta - \zeta = 0\)，从而
+\[
+\xi(\eta - \zeta) = \xi \cdot 0 = 0 = \xi\eta - \xi\zeta.
+\]
+
+(3) 当 \(\eta < \zeta\) 时，由 (1) 得
+\[
+\xi(\zeta - \eta) = \xi\zeta - \xi\eta,
+\]
+从而
+\[
+\xi(\eta - \zeta) = \xi\bigl(-(\zeta - \eta)\bigr) = -\bigl(\xi(\zeta - \eta)\bigr) = -(\xi\zeta - \xi\eta) = \xi\eta - \xi\zeta.
+\]
+\end{proof}
+
+\begin{proposition}[分配律]
+\[
+\Xi(\mathrm{H} + \mathrm{Z}) = \Xi \mathrm{H} + \Xi \mathrm{Z}.
+\]
+\end{proposition}
+
+\begin{proof}
+(1) 设 \(\Xi > 0\)。由定理 184，可设
+\[
+\mathrm{H} = \eta_1 - \eta_2, \qquad \mathrm{Z} = \zeta_1 - \zeta_2,
+\]
+从而由定理 185 得
+\[
+\mathrm{H} + \mathrm{Z} = (\eta_1 + \zeta_1) - (\eta_2 + \zeta_2).
+\]
+于是由定理 200 与定理 144 得
+\[
+\Xi(\mathrm{H} + \mathrm{Z}) = \Xi(\eta_1 + \zeta_1) - \Xi(\eta_2 + \zeta_2)
+= (\Xi \eta_1 + \Xi \zeta_1) - (\Xi \eta_2 + \Xi \zeta_2),
+\]
+再由定理 185 与定理 200 得
+\[
+\Xi(\mathrm{H} + \mathrm{Z}) = (\Xi \eta_1 - \Xi \eta_2) + (\Xi \zeta_1 - \Xi \zeta_2)
+= \Xi(\eta_1 - \eta_2) + \Xi(\zeta_1 - \zeta_2) = \Xi \mathrm{H} + \Xi \mathrm{Z}.
+\]
+
+(2) 设 \(\Xi = 0\)。则
+\[
+\Xi(\mathrm{H} + \mathrm{Z}) = 0 = \Xi \mathrm{H} + \Xi \mathrm{Z}.
+\]
+
+(3) 设 \(\Xi < 0\)。则由 (1) 得
+\[
+(-\Xi)(\mathrm{H} + \mathrm{Z}) = (-\Xi)\mathrm{H} + (-\Xi)\mathrm{Z},
+\]
+从而
+\[
+-\bigl(\Xi(\mathrm{H} + \mathrm{Z})\bigr) = (-\Xi)\mathrm{H} + (-\Xi)\mathrm{Z},
+\]
+故
+\[
+\Xi(\mathrm{H} + \mathrm{Z}) = -\bigl((-\Xi)\mathrm{H} + (-\Xi)\mathrm{Z}\bigr)
+= -\bigl((-\Xi)\mathrm{H}\bigr) + \bigl(-\bigl((-\Xi)\mathrm{Z}\bigr)\bigr) = \Xi \mathrm{H} + \Xi \mathrm{Z}.
+\]
+\end{proof}
+
+\begin{proposition}
+\(\Xi(\mathrm{H} - \mathrm{Z}) = \Xi \mathrm{H} - \Xi \mathrm{Z}\)。
+\end{proposition}
+
+\begin{proof}
+由定理 201 得
+\[
+\Xi(\mathrm{H} - \mathrm{Z}) = \Xi\bigl(\mathrm{H} + (-\mathrm{Z})\bigr)
+= \Xi \mathrm{H} + \Xi(-\mathrm{Z}) = \Xi \mathrm{H} + \bigl(-(\Xi \mathrm{Z})\bigr) = \Xi \mathrm{H} - \Xi \mathrm{Z}.
+\]
+\end{proof}
+
+\begin{proposition}
+设
+\[
+\Xi > \mathrm{H}.
+\]
+则由
+\[
+\mathrm{Z} > 0 \quad \text{或} \quad \mathrm{Z} = 0 \quad \text{或} \quad \mathrm{Z} < 0
+\]
+分别推出
+\[
+\Xi \mathrm{Z} > \mathrm{H}\mathrm{Z} \quad \text{或} \quad \Xi \mathrm{Z} = \mathrm{H}\mathrm{Z} \quad \text{或} \quad \Xi \mathrm{Z} < \mathrm{H}\mathrm{Z}.
+\]
+\end{proposition}
+
+\begin{proof}
+由假设有 \(\Xi - \mathrm{H} > 0\)，从而
+\[
+(\Xi - \mathrm{H})\mathrm{Z} > 0 \quad \text{或} \quad (\Xi - \mathrm{H})\mathrm{Z} = 0 \quad \text{或} \quad (\Xi - \mathrm{H})\mathrm{Z} < 0,
+\]
+分别视
+\[
+\mathrm{Z} > 0 \quad \text{或} \quad \mathrm{Z} = 0 \quad \text{或} \quad \mathrm{Z} < 0
+\]
+而定。又由定理 202 得
+\[
+(\Xi - \mathrm{H})\mathrm{Z} = \mathrm{Z}(\Xi - \mathrm{H}) = \mathrm{Z}\Xi - \mathrm{Z}\mathrm{H} = \Xi \mathrm{Z} - \mathrm{H}\mathrm{Z},
+\]
+因此由定理 182，在上述各种情形下分别有
+\[
+\Xi \mathrm{Z} > \mathrm{H}\mathrm{Z} \quad \text{或} \quad \Xi \mathrm{Z} = \mathrm{H}\mathrm{Z} \quad \text{或} \quad \Xi \mathrm{Z} < \mathrm{H}\mathrm{Z}.
+\]
+\end{proof}
+
+\begin{proposition}
+方程
+\[
+\mathrm{H}\Upsilon = \Xi,
+\]
+其中 \(\Xi\)、\(\mathrm{H}\) 已给定且 \(\mathrm{H} \neq 0\)，恰有一个解 \(\Upsilon\)。
+\end{proposition}
+
+\begin{proof}
+(I) 至多有一个解；因为由
+\[
+\mathrm{H}\Upsilon_1 = \Xi = \mathrm{H}\Upsilon_2
+\]
+推出
+\[
+0 = \mathrm{H}\Upsilon_1 - \mathrm{H}\Upsilon_2 = \mathrm{H}(\Upsilon_1 - \Upsilon_2),
+\]
+再由定理 192 得
+\[
+0 = \Upsilon_1 - \Upsilon_2, \qquad \Upsilon_1 = \Upsilon_2.
+\]
+
+(II) (1) 设 \(\mathrm{H} > 0\)。则
+\[
+\Upsilon = \frac{1}{\mathrm{H}}\,\Xi
+\]
+是一个解，因为
+\[
+\mathrm{H}\Upsilon = \mathrm{H}\left(\frac{1}{\mathrm{H}}\,\Xi\right)
+= \left(\mathrm{H} \cdot \frac{1}{\mathrm{H}}\right)\Xi = 1 \cdot \Xi = \Xi.
+\]
+
+(2) 设 \(\mathrm{H} < 0\)。则
+\[
+\Upsilon = -\left(\frac{1}{\lvert \mathrm{H} \rvert}\,\Xi\right)
+\]
+是一个解。因为由 (1) 得
+\[
+\Xi = \lvert \mathrm{H} \rvert\left(\frac{1}{\lvert \mathrm{H} \rvert}\,\Xi\right)
+= \lvert \mathrm{H} \rvert(-\Upsilon) = (-\lvert \mathrm{H} \rvert)\Upsilon = \mathrm{H}\Upsilon.
+\]
+\end{proof}
+
+\begin{definition}
+定理 204 中的 \(\Upsilon\) 记作 \(\dfrac{\Xi}{\mathrm{H}}\)（读作“\(\Xi\) 除以 \(\mathrm{H}\)”）。\(\dfrac{\Xi}{\mathrm{H}}\) 也称为 \(\Xi\) 除以 \(\mathrm{H}\) 的\textbf{商}，或称以 \(\mathrm{H}\) 除 \(\Xi\) 所得的数。
+\end{definition}
+
+注意，对于 \(\Xi > 0,\ \mathrm{H} > 0\)，这（理应如此地）与原有的定义 38 一致。

@@ -1,0 +1,243 @@
+\section{序}
+
+\begin{definition}
+\[
+\lvert \Xi \rvert =
+\begin{cases}
+\xi, & \text{若 } \Xi = \xi,\\
+0, & \text{若 } \Xi = 0,\\
+\xi, & \text{若 } \Xi = -\xi.
+\end{cases}
+\]
+数 \(\lvert \Xi \rvert\) 称为 \(\Xi\) 的\textbf{绝对值}。
+\end{definition}
+
+\begin{proposition}
+对于正的以及负的 \(\Xi\)，\(\lvert \Xi \rvert\) 均为正数。
+\end{proposition}
+
+\begin{proof}
+由定义 44 即得。
+\end{proof}
+
+\begin{definition}
+若 \(\Xi\) 与 \(\mathrm{H}\) 不全为正数，则
+\[
+\Xi > \mathrm{H}
+\]
+当且仅当满足下列情形之一：
+\begin{itemize}
+\item \(\Xi\) 为负、\(\mathrm{H}\) 为负，且 \(\lvert \Xi \rvert < \lvert \mathrm{H} \rvert\)；
+\item \(\Xi = 0\)，\(\mathrm{H}\) 为负；
+\item \(\Xi\) 为正，\(\mathrm{H}\) 为负；
+\item \(\Xi\) 为正，\(\mathrm{H} = 0\)。
+\end{itemize}
+（\(>\) 读作“大于”。）
+\end{definition}
+
+注意，对于正的 \(\Xi\) 与正的 \(\mathrm{H}\)，我们已经有了 \(>\) 与 \(<\) 这两个概念，而且在定义 45 的第一种情形中已经用到了后者。
+
+\begin{definition}
+\[
+\Xi < \mathrm{H}
+\]
+当且仅当
+\[
+\mathrm{H} > \Xi.
+\]
+（\(<\) 读作“小于”。）
+\end{definition}
+
+注意，对于正的 \(\Xi\) 与正的 \(\mathrm{H}\)，定义 46 与我们原有的概念一致。
+
+\begin{proposition}
+对于任意 \(\Xi\)、\(\mathrm{H}\)，下列三种情形中恰有一种成立：
+\[
+\Xi = \mathrm{H}, \qquad \Xi > \mathrm{H}, \qquad \Xi < \mathrm{H}.
+\]
+\end{proposition}
+
+\begin{proof}
+(1) 若 \(\Xi\) 与 \(\mathrm{H}\) 均为正数，则由定理 123 已知。
+
+(2) 若 \(\Xi\) 为正，\(\mathrm{H} = 0\) 或 \(\mathrm{H}\) 为负，则
+\[
+\Xi \neq \mathrm{H},
+\]
+再由定义 45 得
+\[
+\Xi > \mathrm{H},
+\]
+而由定义 46 得 \(\Xi \nless \mathrm{H}\)。
+
+(3) 若 \(\Xi = 0\)，\(\mathrm{H}\) 为正，则
+\[
+\Xi \neq \mathrm{H},
+\]
+再由定义 45 得 \(\Xi \ngtr \mathrm{H}\)，而由定义 46 得
+\[
+\Xi < \mathrm{H}.
+\]
+
+(4) 若 \(\Xi = 0\)，\(\mathrm{H} = 0\)，则 \(\Xi = \mathrm{H}\)，\(\Xi \ngtr \mathrm{H}\)，\(\Xi \nless \mathrm{H}\)。
+
+(5) 若 \(\Xi = 0\)，\(\mathrm{H}\) 为负，则 \(\Xi \neq \mathrm{H}\)，\(\Xi > \mathrm{H}\)，\(\Xi \nless \mathrm{H}\)。
+
+(6) 若 \(\Xi\) 为负，\(\mathrm{H}\) 为正或 \(\mathrm{H} = 0\)，则 \(\Xi \neq \mathrm{H}\)，\(\Xi \ngtr \mathrm{H}\)，\(\Xi < \mathrm{H}\)。
+
+(7) 若 \(\Xi\) 为负，\(\mathrm{H}\) 为负，则：
+\begin{itemize}
+\item 当 \(\lvert \Xi \rvert < \lvert \mathrm{H} \rvert\) 时，\(\Xi \neq \mathrm{H}\)，\(\Xi > \mathrm{H}\)，\(\Xi \nless \mathrm{H}\)；
+\item 当 \(\lvert \Xi \rvert = \lvert \mathrm{H} \rvert\) 时，\(\Xi = \mathrm{H}\)，\(\Xi \ngtr \mathrm{H}\)，\(\Xi \nless \mathrm{H}\)；
+\item 当 \(\lvert \Xi \rvert > \lvert \mathrm{H} \rvert\) 时，\(\Xi \neq \mathrm{H}\)，\(\Xi \ngtr \mathrm{H}\)，\(\Xi < \mathrm{H}\)。
+\end{itemize}
+\end{proof}
+
+\begin{definition}
+\[
+\Xi \ge \mathrm{H}
+\]
+表示 \(\Xi > \mathrm{H}\) 或 \(\Xi = \mathrm{H}\)。（\(\ge\) 读作“大于或等于”。）
+\end{definition}
+
+\begin{definition}
+\[
+\Xi \le \mathrm{H}
+\]
+表示 \(\Xi < \mathrm{H}\) 或 \(\Xi = \mathrm{H}\)。（\(\le\) 读作“小于或等于”。）
+\end{definition}
+
+\begin{proposition}
+由
+\[
+\Xi > \mathrm{H}
+\]
+推出
+\[
+\mathrm{H} < \Xi,
+\]
+反之亦然。
+\end{proposition}
+
+\begin{proof}
+由定义 46 即得。
+\end{proof}
+
+\begin{proposition}
+正数就是大于 \(0\) 的数；负数就是小于 \(0\) 的数。
+\end{proposition}
+
+\begin{proof}
+(1) 由定义 45 得 \(\xi > 0\)。
+
+(2) 由 \(\Xi > 0\)，据定义 45 得 \(\Xi = \xi\)。
+
+(3) 由定义 46 得 \(-\xi < 0\)。
+
+(4) 由 \(\Xi < 0\)，据定义 46 得 \(\Xi = -\xi\)。
+\end{proof}
+
+\begin{proposition}
+\(\lvert \Xi \rvert \ge 0\)。
+\end{proposition}
+
+\begin{proof}
+由定义 44、定理 166 与定理 169 即得。
+\end{proof}
+
+\begin{proposition}[序的传递性]
+由
+\[
+\Xi < \mathrm{H}, \qquad \mathrm{H} < \mathrm{Z}
+\]
+推出
+\[
+\Xi < \mathrm{Z}.
+\]
+\end{proposition}
+
+\begin{proof}
+(1) 设 \(\mathrm{Z} > 0\)。若 \(\Xi > 0\)，则 \(\mathrm{H} > 0\)，从而这就是原有的定理 126。若 \(\Xi \le 0\)，则必有 \(\Xi < \mathrm{Z}\)。
+
+(2) 设 \(\mathrm{Z} = 0\)。则 \(\mathrm{H} < 0\)，从而 \(\Xi < 0\)，于是 \(\Xi < \mathrm{Z}\)。
+
+(3) 设 \(\mathrm{Z} < 0\)。则 \(\mathrm{H} < 0\)，\(\Xi < 0\)。进而有
+\[
+\lvert \Xi \rvert > \lvert \mathrm{H} \rvert, \qquad \lvert \mathrm{H} \rvert > \lvert \mathrm{Z} \rvert,
+\]
+从而
+\[
+\lvert \Xi \rvert > \lvert \mathrm{Z} \rvert,
+\]
+故 \(\Xi < \mathrm{Z}\)。
+\end{proof}
+
+\begin{proposition}
+由
+\[
+\Xi \le \mathrm{H},\ \mathrm{H} < \mathrm{Z} \qquad \text{或} \qquad \Xi < \mathrm{H},\ \mathrm{H} \le \mathrm{Z}
+\]
+推出
+\[
+\Xi < \mathrm{Z}.
+\]
+\end{proposition}
+
+\begin{proof}
+条件中含等号的情形是显然的；其余情形由定理 171 解决。
+\end{proof}
+
+\begin{proposition}
+由
+\[
+\Xi \le \mathrm{H}, \qquad \mathrm{H} \le \mathrm{Z}
+\]
+推出
+\[
+\Xi \le \mathrm{Z}.
+\]
+\end{proposition}
+
+\begin{proof}
+条件中两处均取等号的情形是显然的；其余情形由定理 172 解决。
+\end{proof}
+
+\begin{definition}
+若 \(\Xi \le 0\)，则称 \(\Xi\) 为\textbf{有理数}，如果
+\[
+\Xi = 0 \qquad \text{或} \qquad \Xi < 0\ \text{且}\ \lvert \Xi \rvert\ \text{为有理数}.
+\]
+\end{definition}
+
+因此，我们现在有了正有理数、有理数 \(0\) 以及负有理数。
+
+\begin{definition}
+若 \(\Xi \le 0\)，则称 \(\Xi\) 为\textbf{无理数}，如果它不是有理数。
+\end{definition}
+
+因此，我们现在有了正无理数与负无理数。（真是多个“数”吗？是的；我们已有了一个无理数 \(\xi\)；于是对任意正有理数 \(X\)，正数 \(\xi + X\) 恒为无理数，因为若对某正有理数 \(Y\) 有
+\[
+\xi + X = Y,
+\]
+便会推出
+\[
+\xi = Y - X;
+\]
+而 \(-(\xi + X)\) 恒为负无理数。）
+
+\begin{definition}
+若 \(\Xi \le 0\)，则称 \(\Xi\) 为\textbf{整数}，如果
+\[
+\Xi = 0 \qquad \text{或} \qquad \Xi < 0\ \text{且}\ \lvert \Xi \rvert\ \text{为整数}.
+\]
+\end{definition}
+
+因此，我们现在有了正整数、整数 \(0\) 以及负整数。
+
+\begin{proposition}
+每一个整数都是有理数。
+\end{proposition}
+
+\begin{proof}
+对于正数的情形我们已经知道；对于 \(0\) 与负数的情形，由定义 49 与定义 51 即得。
+\end{proof}

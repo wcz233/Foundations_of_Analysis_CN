@@ -1,0 +1,431 @@
+\section{除法}
+
+\begin{proposition}
+若
+\[
+\mathfrak{y} \neq \mathfrak{n},
+\]
+则
+\[
+\frac{\mathfrak{x}}{\mathfrak{y}}\,\mathfrak{y} = \mathfrak{x}.
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+\frac{\mathfrak{x}}{\mathfrak{y}}\,\mathfrak{y} = \mathfrak{y}\,\frac{\mathfrak{x}}{\mathfrak{y}} = \mathfrak{x}. \qedhere
+\]
+\end{proof}
+
+\begin{supplement}[补充说明]
+第一步由乘法交换律（定理 220）得到，第二步由商的定义（定理 229 与定义 64）得到。
+\end{supplement}
+
+\begin{proposition}
+若
+\[
+\mathfrak{y} \neq \mathfrak{n},
+\]
+则
+\[
+\frac{\mathfrak{x}\mathfrak{y}}{\mathfrak{y}} = \mathfrak{x}.
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+\mathfrak{y}\mathfrak{x} = \mathfrak{x}\mathfrak{y}. \qedhere
+\]
+\end{proof}
+
+\begin{supplement}[补充说明]
+按商的定义（定理 229 与定义 64），\(\dfrac{\mathfrak{x}\mathfrak{y}}{\mathfrak{y}}\) 是方程 \(\mathfrak{y}\mathfrak{u} = \mathfrak{x}\mathfrak{y}\) 的唯一解；由乘法交换律（定理 220）知 \(\mathfrak{u} = \mathfrak{x}\) 满足该方程，故 \(\dfrac{\mathfrak{x}\mathfrak{y}}{\mathfrak{y}} = \mathfrak{x}\)。
+\end{supplement}
+
+\begin{proposition}
+若
+\[
+\mathfrak{x} \neq \mathfrak{n}, \quad \mathfrak{y} \neq \mathfrak{n},
+\]
+则
+\[
+\frac{\mathfrak{x}}{\,\frac{\mathfrak{x}}{\mathfrak{y}}\,} = \mathfrak{y}.
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+\frac{\mathfrak{x}}{\mathfrak{y}}\,\mathfrak{y} = \mathfrak{x}. \qedhere
+\]
+\end{proof}
+
+\begin{supplement}[补充说明]
+首先需确认分母 \(\dfrac{\mathfrak{x}}{\mathfrak{y}} \neq \mathfrak{n}\)：若 \(\dfrac{\mathfrak{x}}{\mathfrak{y}} = \mathfrak{n}\)，则由定义 64 与定理 221 得 \(\mathfrak{x} = \mathfrak{y}\dfrac{\mathfrak{x}}{\mathfrak{y}} = \mathfrak{y}\mathfrak{n} = \mathfrak{n}\)，与 \(\mathfrak{x} \neq \mathfrak{n}\) 矛盾。因 \(\dfrac{\mathfrak{x}}{\mathfrak{y}} \neq \mathfrak{n}\)，按商的定义（定理 229 与定义 64），\(\dfrac{\mathfrak{x}}{\mathfrak{x}/\mathfrak{y}}\) 是方程 \(\dfrac{\mathfrak{x}}{\mathfrak{y}}\,\mathfrak{u} = \mathfrak{x}\) 的唯一解；由定理 240 知 \(\mathfrak{u} = \mathfrak{y}\) 是该方程的解，故该唯一解即为 \(\mathfrak{y}\)。
+\end{supplement}
+
+\begin{proposition}
+若
+\[
+\mathfrak{y} \neq \mathfrak{n}, \quad \mathfrak{z} \neq \mathfrak{n},
+\]
+则
+\[
+\frac{\,\frac{\mathfrak{x}}{\mathfrak{y}}\,}{\mathfrak{z}} = \frac{\mathfrak{x}}{\mathfrak{y}\mathfrak{z}}.
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+(\mathfrak{y}\mathfrak{z})\frac{\,\frac{\mathfrak{x}}{\mathfrak{y}}\,}{\mathfrak{z}}
+= \frac{\,\frac{\mathfrak{x}}{\mathfrak{y}}\,}{\mathfrak{z}}(\mathfrak{z}\mathfrak{y})
+= \left(\frac{\,\frac{\mathfrak{x}}{\mathfrak{y}}\,}{\mathfrak{z}}\,\mathfrak{z}\right)\mathfrak{y}
+= \frac{\mathfrak{x}}{\mathfrak{y}}\,\mathfrak{y}
+= \mathfrak{x}. \qedhere
+\]
+\end{proof}
+
+\begin{supplement}[补充证明]
+因 \(\mathfrak{y} \neq \mathfrak{n}\) 且 \(\mathfrak{z} \neq \mathfrak{n}\)，由定理 221 知 \(\mathfrak{y}\mathfrak{z} \neq \mathfrak{n}\)。令 \(\mathfrak{u} = \dfrac{\mathfrak{x}/\mathfrak{y}}{\mathfrak{z}}\)，按商的定义（定义 64）有 \(\mathfrak{z}\mathfrak{u} = \dfrac{\mathfrak{x}}{\mathfrak{y}}\)。两边左乘 \(\mathfrak{y}\) 并用乘法结合律（定理 226）与定义 64，得
+\[
+(\mathfrak{y}\mathfrak{z})\mathfrak{u} = \mathfrak{y}(\mathfrak{z}\mathfrak{u}) = \mathfrak{y}\,\frac{\mathfrak{x}}{\mathfrak{y}} = \mathfrak{x}.
+\]
+由此及定理 229 与定义 64 即得 \(\mathfrak{u} = \dfrac{\mathfrak{x}}{\mathfrak{y}\mathfrak{z}}\)。
+\end{supplement}
+
+\begin{proposition}
+若
+\[
+\mathfrak{z} \neq \mathfrak{n},
+\]
+则
+\[
+\frac{\mathfrak{x}\mathfrak{y}}{\mathfrak{z}} = \mathfrak{x}\,\frac{\mathfrak{y}}{\mathfrak{z}}.
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+\left(\mathfrak{x}\,\frac{\mathfrak{y}}{\mathfrak{z}}\right)\mathfrak{z}
+= \mathfrak{x}\left(\frac{\mathfrak{y}}{\mathfrak{z}}\,\mathfrak{z}\right)
+= \mathfrak{x}\mathfrak{y}. \qedhere
+\]
+\end{proof}
+
+\begin{supplement}[补充说明]
+上式由乘法结合律（定理 226）与定理 240 得到；再由乘法交换律（定理 220）知 \(\mathfrak{z}\left(\mathfrak{x}\,\dfrac{\mathfrak{y}}{\mathfrak{z}}\right) = \mathfrak{x}\mathfrak{y}\)，于是按商的定义（定理 229 与定义 64）即得 \(\dfrac{\mathfrak{x}\mathfrak{y}}{\mathfrak{z}} = \mathfrak{x}\,\dfrac{\mathfrak{y}}{\mathfrak{z}}\)。
+\end{supplement}
+
+\begin{proposition}
+若
+\[
+\mathfrak{y} \neq \mathfrak{n}, \quad \mathfrak{z} \neq \mathfrak{n},
+\]
+则
+\[
+\frac{\mathfrak{x}}{\mathfrak{y}}\,\mathfrak{z} = \frac{\mathfrak{x}}{\,\frac{\mathfrak{y}}{\mathfrak{z}}\,}.
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+\left(\frac{\mathfrak{x}}{\mathfrak{y}}\,\mathfrak{z}\right)\frac{\mathfrak{y}}{\mathfrak{z}}
+= \frac{\mathfrak{x}}{\mathfrak{y}}\left(\mathfrak{z}\,\frac{\mathfrak{y}}{\mathfrak{z}}\right)
+= \frac{\mathfrak{x}}{\mathfrak{y}}\,\mathfrak{y}
+= \mathfrak{x}. \qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+若
+\[
+\mathfrak{y} \neq \mathfrak{n}, \quad \mathfrak{z} \neq \mathfrak{n},
+\]
+则
+\[
+\frac{\mathfrak{x}\mathfrak{z}}{\mathfrak{y}\mathfrak{z}} = \frac{\mathfrak{x}}{\mathfrak{y}}.
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+\frac{\mathfrak{x}}{\mathfrak{y}}(\mathfrak{y}\mathfrak{z})
+= \left(\frac{\mathfrak{x}}{\mathfrak{y}}\,\mathfrak{y}\right)\mathfrak{z}
+= \mathfrak{x}\mathfrak{z}. \qedhere
+\]
+\end{proof}
+
+\begin{supplement}[补充证明]
+亦可由前面已证定理直接推出：先由定理 243（以 \(\mathfrak{x}\mathfrak{z}\) 代 \(\mathfrak{x}\)）得
+\[
+\frac{\mathfrak{x}\mathfrak{z}}{\mathfrak{y}\mathfrak{z}} = \frac{\,\frac{\mathfrak{x}\mathfrak{z}}{\mathfrak{y}}\,}{\mathfrak{z}}.
+\]
+再由乘法交换律（定理 220）与定理 244 得
+\[
+\frac{\mathfrak{x}\mathfrak{z}}{\mathfrak{y}}
+= \frac{\mathfrak{z}\mathfrak{x}}{\mathfrak{y}}
+= \mathfrak{z}\,\frac{\mathfrak{x}}{\mathfrak{y}}
+= \frac{\mathfrak{x}}{\mathfrak{y}}\,\mathfrak{z}.
+\]
+代入前式并应用定理 241 即得
+\[
+\frac{\mathfrak{x}\mathfrak{z}}{\mathfrak{y}\mathfrak{z}}
+= \frac{\,\frac{\mathfrak{x}}{\mathfrak{y}}\,\mathfrak{z}\,}{\mathfrak{z}}
+= \frac{\mathfrak{x}}{\mathfrak{y}}.
+\]
+\end{supplement}
+
+\begin{proposition}
+若
+\[
+\mathfrak{y} \neq \mathfrak{n}, \quad \mathfrak{u} \neq \mathfrak{n},
+\]
+则
+\[
+\frac{\mathfrak{x}}{\mathfrak{y}} \cdot \frac{\mathfrak{z}}{\mathfrak{u}} = \frac{\mathfrak{x}\mathfrak{z}}{\mathfrak{y}\mathfrak{u}}.
+\]
+\end{proposition}
+
+\begin{proof}
+\begin{align*}
+\left(\frac{\mathfrak{x}}{\mathfrak{y}} \cdot \frac{\mathfrak{z}}{\mathfrak{u}}\right)(\mathfrak{y}\mathfrak{u})
+&= \frac{\mathfrak{x}}{\mathfrak{y}}\left(\frac{\mathfrak{z}}{\mathfrak{u}}(\mathfrak{u}\mathfrak{y})\right)
+ = \frac{\mathfrak{x}}{\mathfrak{y}}\left(\left(\frac{\mathfrak{z}}{\mathfrak{u}}\,\mathfrak{u}\right)\mathfrak{y}\right) \\
+&= \frac{\mathfrak{x}}{\mathfrak{y}}(\mathfrak{z}\mathfrak{y})
+ = \frac{\mathfrak{x}}{\mathfrak{y}}(\mathfrak{y}\mathfrak{z})
+ = \left(\frac{\mathfrak{x}}{\mathfrak{y}}\,\mathfrak{y}\right)\mathfrak{z}
+ = \mathfrak{x}\mathfrak{z}. \qedhere
+\end{align*}
+\end{proof}
+
+\begin{supplement}[补充说明]
+因 \(\mathfrak{y} \neq \mathfrak{n}\) 且 \(\mathfrak{u} \neq \mathfrak{n}\)，由定理 221 知 \(\mathfrak{y}\mathfrak{u} \neq \mathfrak{n}\)。上述推导由乘法交换律（定理 220）、结合律（定理 226）及定理 240 得出 \(\left(\dfrac{\mathfrak{x}}{\mathfrak{y}} \cdot \dfrac{\mathfrak{z}}{\mathfrak{u}}\right)(\mathfrak{y}\mathfrak{u}) = \mathfrak{x}\mathfrak{z}\)；再由乘法交换律知 \((\mathfrak{y}\mathfrak{u})\left(\dfrac{\mathfrak{x}}{\mathfrak{y}} \cdot \dfrac{\mathfrak{z}}{\mathfrak{u}}\right) = \mathfrak{x}\mathfrak{z}\)，于是按商的定义（定理 229 与定义 64）即得结论。
+\end{supplement}
+
+\begin{proposition}
+若
+\[
+\mathfrak{y} \neq \mathfrak{n}, \quad \mathfrak{z} \neq \mathfrak{n}, \quad \mathfrak{u} \neq \mathfrak{n},
+\]
+则
+\[
+\frac{\,\frac{\mathfrak{x}}{\mathfrak{y}}\,}{\,\frac{\mathfrak{z}}{\mathfrak{u}}\,} = \frac{\mathfrak{x}\mathfrak{u}}{\mathfrak{y}\mathfrak{z}}.
+\]
+\end{proposition}
+
+\begin{proof}
+由定理 247 与定理 246 得
+\[
+\frac{\mathfrak{x}\mathfrak{u}}{\mathfrak{y}\mathfrak{z}} \cdot \frac{\mathfrak{z}}{\mathfrak{u}}
+= \frac{(\mathfrak{x}\mathfrak{u})\mathfrak{z}}{(\mathfrak{y}\mathfrak{z})\mathfrak{u}}
+= \frac{\mathfrak{x}(\mathfrak{u}\mathfrak{z})}{\mathfrak{y}(\mathfrak{z}\mathfrak{u})}
+= \frac{\mathfrak{x}}{\mathfrak{y}}. \qedhere
+\]
+\end{proof}
+
+\begin{supplement}[补充说明]
+由 \(\mathfrak{y}, \mathfrak{z}, \mathfrak{u} \neq \mathfrak{n}\) 及定理 221 可知 \(\mathfrak{y}\mathfrak{z} \neq \mathfrak{n}\)、\(\mathfrak{z}\mathfrak{u} \neq \mathfrak{n}\)，且由定义 64 与定理 221 知 \(\dfrac{\mathfrak{z}}{\mathfrak{u}} \neq \mathfrak{n}\)。上式第二步用乘法结合律（定理 226），第三步用乘法交换律（定理 220，得 \(\mathfrak{u}\mathfrak{z} = \mathfrak{z}\mathfrak{u}\)）与定理 246；最后再由乘法交换律及商的定义（定理 229 与定义 64）即得结论。
+\end{supplement}
+
+\begin{proposition}
+若
+\[
+\mathfrak{x} \neq \mathfrak{n},
+\]
+则
+\[
+\frac{\mathfrak{n}}{\mathfrak{x}} = \mathfrak{n}.
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+\mathfrak{x}\mathfrak{n} = \mathfrak{n}. \qedhere
+\]
+\end{proof}
+
+\begin{supplement}[补充说明]
+由定理 221 知 \(\mathfrak{x}\mathfrak{n} = \mathfrak{n}\)，即 \(\mathfrak{u} = \mathfrak{n}\) 满足方程 \(\mathfrak{x}\mathfrak{u} = \mathfrak{n}\)，按商的定义（定理 229 与定义 64）即得 \(\dfrac{\mathfrak{n}}{\mathfrak{x}} = \mathfrak{n}\)。
+\end{supplement}
+
+\begin{proposition}
+若
+\[
+\mathfrak{x} \neq \mathfrak{n},
+\]
+则
+\[
+\frac{\mathfrak{x}}{\mathfrak{x}} = \mathfrak{e}.
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+\mathfrak{x}\mathfrak{e} = \mathfrak{x}. \qedhere
+\]
+\end{proof}
+
+\begin{supplement}[补充说明]
+由定理 222 知 \(\mathfrak{x}\mathfrak{e} = \mathfrak{x}\)，即 \(\mathfrak{u} = \mathfrak{e}\) 满足方程 \(\mathfrak{x}\mathfrak{u} = \mathfrak{x}\)，按商的定义（定理 229 与定义 64）即得 \(\dfrac{\mathfrak{x}}{\mathfrak{x}} = \mathfrak{e}\)。
+\end{supplement}
+
+\begin{proposition}
+若
+\[
+\mathfrak{y} \neq \mathfrak{n},
+\]
+则
+\[
+\frac{\mathfrak{x}}{\mathfrak{y}} = \mathfrak{e}
+\]
+当且仅当
+\[
+\mathfrak{x} = \mathfrak{y}.
+\]
+\end{proposition}
+
+\begin{proof}
+1) 若
+\[
+\mathfrak{x} = \mathfrak{y},
+\]
+则由定理 250 得
+\[
+\frac{\mathfrak{x}}{\mathfrak{y}} = \frac{\mathfrak{y}}{\mathfrak{y}} = \mathfrak{e}.
+\]
+
+2) 若
+\[
+\frac{\mathfrak{x}}{\mathfrak{y}} = \mathfrak{e},
+\]
+则由定理 222 得
+\[
+\mathfrak{x} = \mathfrak{y}\mathfrak{e} = \mathfrak{y}. \qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+若
+\[
+\mathfrak{y} \neq \mathfrak{n}, \quad \mathfrak{u} \neq \mathfrak{n},
+\]
+则
+\[
+\frac{\mathfrak{x}}{\mathfrak{y}} = \frac{\mathfrak{z}}{\mathfrak{u}}
+\]
+当且仅当
+\[
+\mathfrak{x}\mathfrak{u} = \mathfrak{y}\mathfrak{z}.
+\]
+\end{proposition}
+
+\begin{proof}
+当
+\[
+\mathfrak{z} = \mathfrak{n}
+\]
+时，结论显然。
+
+否则，由定理 248 得
+\[
+\frac{\,\frac{\mathfrak{x}}{\mathfrak{y}}\,}{\,\frac{\mathfrak{z}}{\mathfrak{u}}\,} = \frac{\mathfrak{x}\mathfrak{u}}{\mathfrak{y}\mathfrak{z}},
+\]
+于是定理 251 即给出结论。
+\end{proof}
+
+\begin{supplement}[补充说明]
+当 \(\mathfrak{z} = \mathfrak{n}\) 时，由定理 249 与定理 221 分别有 \(\dfrac{\mathfrak{z}}{\mathfrak{u}} = \mathfrak{n}\) 与 \(\mathfrak{y}\mathfrak{z} = \mathfrak{n}\)；由于 \(\mathfrak{y} \neq \mathfrak{n}\) 且 \(\mathfrak{u} \neq \mathfrak{n}\)，利用定义 64、定理 221 与定理 249 易见 \(\dfrac{\mathfrak{x}}{\mathfrak{y}} = \mathfrak{n}\) 与 \(\mathfrak{x}\mathfrak{u} = \mathfrak{n}\) 均等价于 \(\mathfrak{x} = \mathfrak{n}\)。当 \(\mathfrak{z} \neq \mathfrak{n}\) 时，因 \(\dfrac{\mathfrak{z}}{\mathfrak{u}} \neq \mathfrak{n}\) 且 \(\mathfrak{y}\mathfrak{z} \neq \mathfrak{n}\)，两次应用定理 251 并结合定理 248 即得
+\[
+\frac{\mathfrak{x}}{\mathfrak{y}} = \frac{\mathfrak{z}}{\mathfrak{u}}
+\iff \frac{\,\frac{\mathfrak{x}}{\mathfrak{y}}\,}{\,\frac{\mathfrak{z}}{\mathfrak{u}}\,} = \mathfrak{e}
+\iff \frac{\mathfrak{x}\mathfrak{u}}{\mathfrak{y}\mathfrak{z}} = \mathfrak{e}
+\iff \mathfrak{x}\mathfrak{u} = \mathfrak{y}\mathfrak{z}.
+\]
+\end{supplement}
+
+\begin{proposition}
+若
+\[
+\mathfrak{y} \neq \mathfrak{n},
+\]
+则
+\[
+\frac{\mathfrak{x}}{\mathfrak{y}} + \frac{\mathfrak{z}}{\mathfrak{y}} = \frac{\mathfrak{x} + \mathfrak{z}}{\mathfrak{y}}.
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+\mathfrak{y}\left(\frac{\mathfrak{x}}{\mathfrak{y}} + \frac{\mathfrak{z}}{\mathfrak{y}}\right)
+= \mathfrak{y} \cdot \frac{\mathfrak{x}}{\mathfrak{y}} + \mathfrak{y} \cdot \frac{\mathfrak{z}}{\mathfrak{y}}
+= \mathfrak{x} + \mathfrak{z}. \qedhere
+\]
+\end{proof}
+
+\begin{supplement}[补充说明]
+上式依次由分配律（定理 227）与商的定义（定义 64）得到；从而 \(\dfrac{\mathfrak{x}}{\mathfrak{y}} + \dfrac{\mathfrak{z}}{\mathfrak{y}}\) 满足方程 \(\mathfrak{y}\mathfrak{u} = \mathfrak{x} + \mathfrak{z}\)，按商的定义（定理 229 与定义 64）即得结论。
+\end{supplement}
+
+\begin{proposition}
+若
+\[
+\mathfrak{y} \neq \mathfrak{n}, \quad \mathfrak{u} \neq \mathfrak{n},
+\]
+则
+\[
+\frac{\mathfrak{x}}{\mathfrak{y}} + \frac{\mathfrak{z}}{\mathfrak{u}}
+= \frac{\mathfrak{x}\mathfrak{u} + \mathfrak{y}\mathfrak{z}}{\mathfrak{y}\mathfrak{u}}.
+\]
+\end{proposition}
+
+\begin{proof}
+由定理 246 与定理 253 得
+\[
+\frac{\mathfrak{x}}{\mathfrak{y}} + \frac{\mathfrak{z}}{\mathfrak{u}}
+= \frac{\mathfrak{x}\mathfrak{u}}{\mathfrak{y}\mathfrak{u}} + \frac{\mathfrak{y}\mathfrak{z}}{\mathfrak{y}\mathfrak{u}}
+= \frac{\mathfrak{x}\mathfrak{u} + \mathfrak{y}\mathfrak{z}}{\mathfrak{y}\mathfrak{u}}. \qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+若
+\[
+\mathfrak{y} \neq \mathfrak{n},
+\]
+则
+\[
+\frac{\mathfrak{x}}{\mathfrak{y}} - \frac{\mathfrak{z}}{\mathfrak{y}} = \frac{\mathfrak{x} - \mathfrak{z}}{\mathfrak{y}}.
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+\mathfrak{y}\left(\frac{\mathfrak{x}}{\mathfrak{y}} - \frac{\mathfrak{z}}{\mathfrak{y}}\right)
+= \mathfrak{y} \cdot \frac{\mathfrak{x}}{\mathfrak{y}} - \mathfrak{y} \cdot \frac{\mathfrak{z}}{\mathfrak{y}}
+= \mathfrak{x} - \mathfrak{z}. \qedhere
+\]
+\end{proof}
+
+\begin{supplement}[补充说明]
+上式依次由定理 228 与商的定义（定义 64）得到；从而 \(\dfrac{\mathfrak{x}}{\mathfrak{y}} - \dfrac{\mathfrak{z}}{\mathfrak{y}}\) 满足方程 \(\mathfrak{y}\mathfrak{u} = \mathfrak{x} - \mathfrak{z}\)，按商的定义（定理 229 与定义 64）即得结论。
+\end{supplement}
+
+\begin{proposition}
+若
+\[
+\mathfrak{y} \neq \mathfrak{n}, \quad \mathfrak{u} \neq \mathfrak{n},
+\]
+则
+\[
+\frac{\mathfrak{x}}{\mathfrak{y}} - \frac{\mathfrak{z}}{\mathfrak{u}}
+= \frac{\mathfrak{x}\mathfrak{u} - \mathfrak{y}\mathfrak{z}}{\mathfrak{y}\mathfrak{u}}.
+\]
+\end{proposition}
+
+\begin{proof}
+由定理 246 与定理 255 得
+\[
+\frac{\mathfrak{x}}{\mathfrak{y}} - \frac{\mathfrak{z}}{\mathfrak{u}}
+= \frac{\mathfrak{x}\mathfrak{u}}{\mathfrak{y}\mathfrak{u}} - \frac{\mathfrak{y}\mathfrak{z}}{\mathfrak{y}\mathfrak{u}}
+= \frac{\mathfrak{x}\mathfrak{u} - \mathfrak{y}\mathfrak{z}}{\mathfrak{y}\mathfrak{u}}. \qedhere
+\]
+\end{proof}

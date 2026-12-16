@@ -1,0 +1,215 @@
+\section{加法}
+
+\begin{definition}
+若
+\[
+\mathfrak{x} = [\Xi_1, \Xi_2], \quad \mathfrak{y} = [\mathrm{H}_1, \mathrm{H}_2],
+\]
+则
+\[
+\mathfrak{x} + \mathfrak{y} = [\Xi_1 + \mathrm{H}_1, \Xi_2 + \mathrm{H}_2].
+\]
+（\(+\) 读作“加”。）\(\mathfrak{x} + \mathfrak{y}\) 称为 \(\mathfrak{x}\) 与 \(\mathfrak{y}\) 的\textbf{和}，或称把 \(\mathfrak{y}\) 加到 \(\mathfrak{x}\) 上所得的（复）数。
+\end{definition}
+
+\begin{proposition}[加法交换律]
+\[
+\mathfrak{x} + \mathfrak{y} = \mathfrak{y} + \mathfrak{x}.
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+[\Xi_1 + \mathrm{H}_1, \Xi_2 + \mathrm{H}_2] = [\mathrm{H}_1 + \Xi_1, \mathrm{H}_2 + \Xi_2]. \qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+\[
+\mathfrak{x} + \mathfrak{n} = \mathfrak{x}.
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+[\Xi_1, \Xi_2] + [0, 0] = [\Xi_1 + 0, \Xi_2 + 0] = [\Xi_1, \Xi_2]. \qedhere
+\]
+\end{proof}
+
+\begin{proposition}[加法结合律]
+\[
+(\mathfrak{x} + \mathfrak{y}) + \mathfrak{z} = \mathfrak{x} + (\mathfrak{y} + \mathfrak{z}).
+\]
+\end{proposition}
+
+\begin{proof}
+若
+\[
+\mathfrak{x} = [\Xi_1, \Xi_2], \quad \mathfrak{y} = [\mathrm{H}_1, \mathrm{H}_2], \quad \mathfrak{z} = [\mathrm{Z}_1, \mathrm{Z}_2],
+\]
+则由定理 186 得
+\begin{align*}
+(\mathfrak{x} + \mathfrak{y}) + \mathfrak{z}
+&= [\Xi_1 + \mathrm{H}_1, \Xi_2 + \mathrm{H}_2] + [\mathrm{Z}_1, \mathrm{Z}_2]
+ = [(\Xi_1 + \mathrm{H}_1) + \mathrm{Z}_1, (\Xi_2 + \mathrm{H}_2) + \mathrm{Z}_2] \\
+&= [\Xi_1 + (\mathrm{H}_1 + \mathrm{Z}_1), \Xi_2 + (\mathrm{H}_2 + \mathrm{Z}_2)]
+ = [\Xi_1, \Xi_2] + [\mathrm{H}_1 + \mathrm{Z}_1, \mathrm{H}_2 + \mathrm{Z}_2]
+ = \mathfrak{x} + (\mathfrak{y} + \mathfrak{z}). \qedhere
+\end{align*}
+\end{proof}
+
+\begin{proposition}
+对给定的 \(\mathfrak{x}, \mathfrak{y}\)，方程
+\[
+\mathfrak{y} + \mathfrak{u}\footnotemark = \mathfrak{x}
+\]
+\footnotetext{\(\mathfrak{u}\) 为德文哥特体小写字母，对应英文字母 u。标准德语字母读音（IPA）：\ipa{[uː]}；对应英文读音：\ipa{/juː/}。}%
+恰有一个解 \(\mathfrak{u}\)；具体地，设
+\[
+\mathfrak{x} = [\Xi_1, \Xi_2], \quad \mathfrak{y} = [\mathrm{H}_1, \mathrm{H}_2],
+\]
+则
+\[
+\mathfrak{u} = [\Xi_1 - \mathrm{H}_1, \Xi_2 - \mathrm{H}_2].
+\]
+\end{proposition}
+
+\begin{proof}
+对任意
+\[
+\mathfrak{u} = [\Upsilon_1, \Upsilon_2],
+\]
+有
+\[
+\mathfrak{y} + \mathfrak{u} = [\mathrm{H}_1 + \Upsilon_1, \mathrm{H}_2 + \Upsilon_2],
+\]
+于是所要求的恰好是
+\[
+\mathrm{H}_1 + \Upsilon_1 = \Xi_1, \quad \mathrm{H}_2 + \Upsilon_2 = \Xi_2,
+\]
+从而定理 187 证明了一切。
+\end{proof}
+
+\begin{definition}
+定理 212 中的 \(\mathfrak{u}\) 称为 \(\mathfrak{x} - \mathfrak{y}\)（\(-\) 读作“减”）。\(\mathfrak{x} - \mathfrak{y}\) 也称为差“\(\mathfrak{x}\) 减 \(\mathfrak{y}\)”，或称从 \(\mathfrak{x}\) 中减去 \(\mathfrak{y}\) 所得的数。
+\end{definition}
+
+\begin{proposition}
+\[
+\mathfrak{x} - \mathfrak{y} = \mathfrak{n}
+\]
+当且仅当
+\[
+\mathfrak{x} = \mathfrak{y}.
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+\Xi_1 - \mathrm{H}_1 = \Xi_2 - \mathrm{H}_2 = 0
+\]
+当且仅当
+\[
+\Xi_1 = \mathrm{H}_1, \quad \Xi_2 = \mathrm{H}_2. \qedhere
+\]
+\end{proof}
+
+\begin{definition}
+\[
+-\mathfrak{x} = \mathfrak{n} - \mathfrak{x}.
+\]
+（左边的 \(-\) 读作“负”。）
+\end{definition}
+
+\begin{proposition}
+对
+\[
+\mathfrak{x} = [\Xi_1, \Xi_2],
+\]
+有
+\[
+-\mathfrak{x} = [-\Xi_1, -\Xi_2].
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+-[\Xi_1, \Xi_2] = [0, 0] - [\Xi_1, \Xi_2] = [0 - \Xi_1, 0 - \Xi_2] = [-\Xi_1, -\Xi_2]. \qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+\[
+-(-\mathfrak{x}) = \mathfrak{x}.
+\]
+\end{proposition}
+
+\begin{proof}
+由定理 177，有
+\[
+-(-\Xi_1) = \Xi_1, \quad -(-\Xi_2) = \Xi_2. \qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+\[
+\mathfrak{x} + (-\mathfrak{x}) = \mathfrak{n}.
+\]
+\end{proposition}
+
+\begin{proof}
+由定理 179，有
+\[
+\Xi_1 + (-\Xi_1) = 0, \quad \Xi_2 + (-\Xi_2) = 0. \qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+\[
+-(\mathfrak{x} + \mathfrak{y}) = -\mathfrak{x} + (-\mathfrak{y}).
+\]
+\end{proposition}
+
+\begin{proof}
+设
+\[
+\mathfrak{x} = [\Xi_1, \Xi_2], \quad \mathfrak{y} = [\mathrm{H}_1, \mathrm{H}_2],
+\]
+则由定理 180 得
+\begin{align*}
+-(\mathfrak{x} + \mathfrak{y})
+&= [-(\Xi_1 + \mathrm{H}_1), -(\Xi_2 + \mathrm{H}_2)]
+ = [-\Xi_1 + (-\mathrm{H}_1), -\Xi_2 + (-\mathrm{H}_2)] \\
+&= [-\Xi_1, -\Xi_2] + [-\mathrm{H}_1, -\mathrm{H}_2]
+ = -\mathfrak{x} + (-\mathfrak{y}). \qedhere
+\end{align*}
+\end{proof}
+
+\begin{proposition}
+\[
+\mathfrak{x} - \mathfrak{y} = \mathfrak{x} + (-\mathfrak{y}).
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+[\Xi_1 - \mathrm{H}_1, \Xi_2 - \mathrm{H}_2] = [\Xi_1, \Xi_2] + [-\mathrm{H}_1, -\mathrm{H}_2]. \qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+\[
+-(\mathfrak{x} - \mathfrak{y}) = \mathfrak{y} - \mathfrak{x}.
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+-(\mathfrak{x} - \mathfrak{y})
+= -(\mathfrak{x} + (-\mathfrak{y}))
+= -\mathfrak{x} + (-(-\mathfrak{y}))
+= -\mathfrak{x} + \mathfrak{y}
+= \mathfrak{y} + (-\mathfrak{x})
+= \mathfrak{y} - \mathfrak{x}. \qedhere
+\]
+\end{proof}

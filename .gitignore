@@ -1,0 +1,24 @@
+# 默认忽略全部文件，仅白名单跟踪公有版源码、说明与成书 PDF
+*
+
+# 严格隔离非公有或非本版产物（第三方扫描件、OCR 文本、旧稿、构建缓存）
+/de_original/
+/chapter1/
+
+# 允许进入公有源码子目录
+!/frontmatter/
+!/volume1/
+!/volume1/chapter1/
+!/volume1/chapter2/
+!/volume1/chapter3/
+!/volume1/chapter4/
+!/volume1/chapter5/
+
+# 白名单跟踪文件
+!.gitignore
+!README.md
+!/analysis.tex
+!/analysis.pdf
+!/frontmatter/*.tex
+!/volume1/volume1.tex
+!/volume1/chapter*/*.tex

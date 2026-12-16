@@ -1,0 +1,274 @@
+\section{绝对值}
+
+\begin{definition}
+用 \(\sqrt{\zeta}\) 表示方程
+\[
+\xi\xi = \zeta
+\]
+依据定理 161 唯一存在的（正的）解 \(\xi\)。
+\end{definition}
+
+\begin{definition}
+\(\sqrt{0} = 0\)。
+\end{definition}
+
+\begin{definition}
+\[
+|[\Xi_1, \Xi_2]| = \sqrt{\Xi_1\Xi_1 + \Xi_2\Xi_2}.
+\]
+（\(|\ |\) 读作：绝对值。）
+\end{definition}
+
+\begin{proposition}
+\[
+|\mathfrak{x}|
+\begin{cases}
+> 0, & \text{当 }\mathfrak{x} \neq \mathfrak{n}\text{ 时},\\
+= 0, & \text{当 }\mathfrak{x} = \mathfrak{n}\text{ 时}.
+\end{cases}
+\]
+\end{proposition}
+
+\begin{proof}
+由定义 68、66 与 67 即得。
+\end{proof}
+
+\begin{proposition}
+\[
+|[\Xi_1, \Xi_2]| \ge |\Xi_1|,\qquad
+|[\Xi_1, \Xi_2]| \ge |\Xi_2|.
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+|[\Xi_1, \Xi_2]|\,|[\Xi_1, \Xi_2]| = \Xi_1\Xi_1 + \Xi_2\Xi_2
+\begin{cases}
+\ge \Xi_1\Xi_1 = |\Xi_1|\,|\Xi_1|,\\
+\ge \Xi_2\Xi_2 = |\Xi_2|\,|\Xi_2|.
+\end{cases}
+\]
+由
+\[
+\Xi\Xi \ge \mathrm{H}\mathrm{H},\qquad \Xi \ge 0,\qquad \mathrm{H} \ge 0
+\]
+可推出
+\[
+\Xi \ge \mathrm{H},
+\]
+因为否则就会有
+\[
+0 \le \Xi < \mathrm{H},
+\]
+从而 \(\Xi\Xi < \mathrm{H}\mathrm{H}\)，矛盾。定理 265 至此证毕。
+\end{proof}
+
+\begin{proposition}
+由
+\[
+[\Xi, 0][\Xi, 0] = [\mathrm{H}, 0][\mathrm{H}, 0],\qquad \Xi \ge 0,\qquad \mathrm{H} \ge 0
+\]
+可推出
+\[
+\Xi = \mathrm{H}.
+\]
+\end{proposition}
+
+\begin{proof}
+由于
+\[
+[\mathrm{Z}, 0][\mathrm{Z}, 0] = [\mathrm{Z}\mathrm{Z} - 0\cdot 0,\ \mathrm{Z}\cdot 0 + 0\cdot \mathrm{Z}] = [\mathrm{Z}\mathrm{Z}, 0],
+\]
+故由假设得
+\[
+[\Xi\Xi, 0] = [\mathrm{H}\mathrm{H}, 0],
+\]
+即
+\[
+\Xi\Xi = \mathrm{H}\mathrm{H}.
+\]
+若 \(\Xi > 0\)，则推出
+\[
+\mathrm{H}\mathrm{H} = \Xi\Xi > 0,
+\]
+从而 \(\mathrm{H} > 0\)，于是按定理 161 有
+\[
+\Xi = \mathrm{H}.
+\]
+若 \(\Xi = 0\)，则推出
+\[
+\mathrm{H}\mathrm{H} = \Xi\Xi = 0,
+\]
+从而
+\[
+\mathrm{H} = 0 = \Xi.\qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+\[
+[|\mathfrak{x}|, 0][|\mathfrak{x}|, 0] = \mathfrak{x}\overline{\mathfrak{x}}.
+\]
+\end{proposition}
+
+\begin{proof}
+设 \(\mathfrak{x} = [\Xi_1, \Xi_2]\)，则
+\begin{align*}
+[|\mathfrak{x}|, 0][|\mathfrak{x}|, 0]
+&= [|\mathfrak{x}|\,|\mathfrak{x}|, 0] = [\Xi_1\Xi_1 + \Xi_2\Xi_2, 0]\\
+&= [\Xi_1\Xi_1 - \Xi_2(-\Xi_2),\ \Xi_1(-\Xi_2) + \Xi_2\Xi_1]
+ = [\Xi_1, \Xi_2][\Xi_1, -\Xi_2] = \mathfrak{x}\overline{\mathfrak{x}}.\qedhere
+\end{align*}
+\end{proof}
+
+\begin{proposition}
+\[
+|\mathfrak{x}\mathfrak{y}| = |\mathfrak{x}|\,|\mathfrak{y}|.
+\]
+\end{proposition}
+
+\begin{proof}
+由定理 267 与定理 261，
+\begin{align*}
+[|\mathfrak{x}\mathfrak{y}|, 0][|\mathfrak{x}\mathfrak{y}|, 0]
+&= (\mathfrak{x}\mathfrak{y})\,\overline{\mathfrak{x}\mathfrak{y}}
+ = (\mathfrak{x}\mathfrak{y})(\overline{\mathfrak{x}}\,\overline{\mathfrak{y}})
+ = (\mathfrak{x}\overline{\mathfrak{x}})(\mathfrak{y}\overline{\mathfrak{y}})\\
+&= ([|\mathfrak{x}|, 0][|\mathfrak{x}|, 0])([|\mathfrak{y}|, 0][|\mathfrak{y}|, 0])\\
+&= ([|\mathfrak{x}|, 0][|\mathfrak{y}|, 0])([|\mathfrak{x}|, 0][|\mathfrak{y}|, 0])\\
+&= [|\mathfrak{x}|\,|\mathfrak{y}| - 0\cdot 0,\ |\mathfrak{x}|\cdot 0 + 0\cdot |\mathfrak{y}|]
+   [|\mathfrak{x}|\,|\mathfrak{y}| - 0\cdot 0,\ |\mathfrak{x}|\cdot 0 + 0\cdot |\mathfrak{y}|]\\
+&= [|\mathfrak{x}|\,|\mathfrak{y}|, 0][|\mathfrak{x}|\,|\mathfrak{y}|, 0],
+\end{align*}
+故由定理 266 得
+\[
+|\mathfrak{x}\mathfrak{y}| = |\mathfrak{x}|\,|\mathfrak{y}|.\qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+若 \(\mathfrak{y} \neq \mathfrak{n}\)，则
+\[
+\left|\frac{\mathfrak{x}}{\mathfrak{y}}\right| = \frac{|\mathfrak{x}|}{|\mathfrak{y}|}.
+\]
+\end{proposition}
+
+\begin{proof}
+\(|\mathfrak{y}| > 0\)，且
+\[
+\frac{\mathfrak{x}}{\mathfrak{y}}\,\mathfrak{y} = \mathfrak{x},
+\]
+故由定理 268 得
+\[
+\left|\frac{\mathfrak{x}}{\mathfrak{y}}\right|\,|\mathfrak{y}| = |\mathfrak{x}|,
+\]
+从而
+\[
+\left|\frac{\mathfrak{x}}{\mathfrak{y}}\right| = \frac{|\mathfrak{x}|}{|\mathfrak{y}|}.\qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+由 \(\mathfrak{x} + \mathfrak{y} = \mathfrak{e}\) 可推出
+\[
+|\mathfrak{x}| + |\mathfrak{y}| \ge 1.
+\]
+\end{proposition}
+
+\begin{proof}
+设 \(\mathfrak{x} = [\Xi_1, \Xi_2]\)，\(\mathfrak{y} = [\mathrm{H}_1, \mathrm{H}_2]\)，则由定理 265 得
+\[
+|\mathfrak{x}| \ge |\Xi_1| \ge \Xi_1,\qquad
+|\mathfrak{y}| \ge |\mathrm{H}_1| \ge \mathrm{H}_1,
+\]
+因此
+\[
+|\mathfrak{x}| + |\mathfrak{y}| \ge \Xi_1 + \mathrm{H}_1 = 1.\qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+\[
+|\mathfrak{x} + \mathfrak{y}| \le |\mathfrak{x}| + |\mathfrak{y}|.
+\]
+\end{proposition}
+
+\begin{proof}
+(1) 若 \(\mathfrak{x} + \mathfrak{y} = \mathfrak{n}\)，则所要证明的不等式左端为 \(0\)，从而 \(\le\) 右端。
+
+(2) 若 \(\mathfrak{x} + \mathfrak{y} \neq \mathfrak{n}\)，则由于
+\[
+\frac{\mathfrak{x}}{\mathfrak{x} + \mathfrak{y}} + \frac{\mathfrak{y}}{\mathfrak{x} + \mathfrak{y}}
+= \frac{\mathfrak{x} + \mathfrak{y}}{\mathfrak{x} + \mathfrak{y}} = \mathfrak{e},
+\]
+由定理 270 得
+\[
+\left|\frac{\mathfrak{x}}{\mathfrak{x} + \mathfrak{y}}\right|
++ \left|\frac{\mathfrak{y}}{\mathfrak{x} + \mathfrak{y}}\right| \ge 1,
+\]
+再由定理 269 得
+\[
+\frac{|\mathfrak{x}|}{|\mathfrak{x} + \mathfrak{y}|}
++ \frac{|\mathfrak{y}|}{|\mathfrak{x} + \mathfrak{y}|} \ge 1,
+\]
+因此
+\[
+|\mathfrak{x}| + |\mathfrak{y}|
+= |\mathfrak{x} + \mathfrak{y}|
+\left(\frac{|\mathfrak{x}|}{|\mathfrak{x} + \mathfrak{y}|}
++ \frac{|\mathfrak{y}|}{|\mathfrak{x} + \mathfrak{y}|}\right)
+\ge |\mathfrak{x} + \mathfrak{y}|.\qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+\[
+|-\mathfrak{x}| = |\mathfrak{x}|.
+\]
+\end{proposition}
+
+\begin{proof}
+设 \(\mathfrak{x} = [\Xi_1, \Xi_2]\)，则
+\[
+(-\Xi_1)(-\Xi_1) + (-\Xi_2)(-\Xi_2) = \Xi_1\Xi_1 + \Xi_2\Xi_2,
+\]
+由定义 68 即得结论。
+\end{proof}
+
+\begin{proposition}
+\[
+|\mathfrak{x} - \mathfrak{y}| \ge \bigl||\mathfrak{x}| - |\mathfrak{y}|\bigr|.
+\]
+\end{proposition}
+
+\begin{proof}
+因为 \(\mathfrak{x} = \mathfrak{y} + (\mathfrak{x} - \mathfrak{y})\)，故由定理 271 得
+\[
+|\mathfrak{x}| \le |\mathfrak{y}| + |\mathfrak{x} - \mathfrak{y}|,
+\]
+即
+\[
+|\mathfrak{x} - \mathfrak{y}| \ge |\mathfrak{x}| - |\mathfrak{y}|.
+\]
+将 \(\mathfrak{x}\) 与 \(\mathfrak{y}\) 互换，由此可得
+\[
+|\mathfrak{y} - \mathfrak{x}| \ge |\mathfrak{y}| - |\mathfrak{x}|,
+\]
+再由定理 272 得
+\[
+|\mathfrak{x} - \mathfrak{y}| = |-(\mathfrak{y} - \mathfrak{x})| = |\mathfrak{y} - \mathfrak{x}|
+\ge |\mathfrak{y}| - |\mathfrak{x}| = -(|\mathfrak{x}| - |\mathfrak{y}|).
+\]
+但由
+\[
+\Xi \ge \mathrm{H},\qquad \Xi \ge -\mathrm{H}
+\]
+可推出（因为 \(|\mathrm{H}|\) 非 \(\mathrm{H}\) 即 \(-\mathrm{H}\)）
+\[
+\Xi \ge |\mathrm{H}|.
+\]
+因此
+\[
+|\mathfrak{x} - \mathfrak{y}| \ge \bigl||\mathfrak{x}| - |\mathfrak{y}|\bigr|.\qedhere
+\]
+\end{proof}

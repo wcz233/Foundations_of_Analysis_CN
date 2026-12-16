@@ -1,0 +1,100 @@
+\section{序}
+
+\begin{definition}
+设 \(\xi\) 与 \(\eta\) 为分割。若存在 \(\xi\) 的一个下数，它同时是 \(\eta\) 的上数，则记
+\[
+\xi > \eta
+\]
+（\(>\) 读作“大于”）。
+\end{definition}
+
+\begin{definition}
+设 \(\xi\) 与 \(\eta\) 为分割。若存在 \(\xi\) 的一个上数，它同时是 \(\eta\) 的下数，则记
+\[
+\xi < \eta
+\]
+（\(<\) 读作“小于”）。
+\end{definition}
+
+\begin{proposition}
+若 \(\xi > \eta\)，则 \(\eta < \xi\)。
+\end{proposition}
+\begin{proof}
+因为存在 \(\eta\) 的一个上数，它同时是 \(\xi\) 的下数。
+\end{proof}
+
+\begin{proposition}
+若 \(\xi < \eta\)，则 \(\eta > \xi\)。
+\end{proposition}
+\begin{proof}
+因为存在 \(\eta\) 的一个下数，它同时是 \(\xi\) 的上数。
+\end{proof}
+
+\begin{proposition}
+对任意 \(\xi, \eta\)，下列三种情形中恰有一种成立：
+\[
+\xi = \eta, \qquad \xi > \eta, \qquad \xi < \eta.
+\]
+\end{proposition}
+\begin{proof}
+(1) 由定义 29 与定义 30 可知，\(\xi = \eta\) 与 \(\xi > \eta\) 不相容；由定义 29 与定义 31 可知，\(\xi = \eta\) 与 \(\xi < \eta\) 不相容。若同时有 \(\xi > \eta\) 与 \(\xi < \eta\)，则存在 \(\xi\) 的下数 \(X\) 同时是 \(\eta\) 的上数，且存在 \(\xi\) 的上数 \(Y\) 同时是 \(\eta\) 的下数。于是分别对 \(\xi\) 与 \(\eta\) 应用定义 28 的 (2)，便同时有
+\[
+X < Y, \qquad X > Y,
+\]
+矛盾。因此三种情形至多有一种成立。
+
+(2) 若 \(\xi \neq \eta\)，则两者的下类不相同。因此，或者存在 \(\xi\) 的某个下数是 \(\eta\) 的上数，此时 \(\xi > \eta\)；或者存在 \(\eta\) 的某个下数是 \(\xi\) 的上数，此时 \(\xi < \eta\)。
+\end{proof}
+
+\begin{definition}
+\[
+\xi \ge \eta
+\]
+表示 \(\xi > \eta\) 或 \(\xi = \eta\)。（\(\ge\) 读作“大于或等于”。）
+\end{definition}
+
+\begin{definition}
+\[
+\xi \le \eta
+\]
+表示 \(\xi < \eta\) 或 \(\xi = \eta\)。（\(\le\) 读作“小于或等于”。）
+\end{definition}
+
+\begin{proposition}
+若 \(\xi \ge \eta\)，则 \(\eta \le \xi\)。
+\end{proposition}
+\begin{proof}
+由定理 121 得证。
+\end{proof}
+
+\begin{proposition}
+若 \(\xi \le \eta\)，则 \(\eta \ge \xi\)。
+\end{proposition}
+\begin{proof}
+由定理 122 得证。
+\end{proof}
+
+\begin{proposition}[序的传递性]
+若 \(\xi < \eta\) 且 \(\eta < \zeta\)，则 \(\xi < \zeta\)。
+\end{proposition}
+\begin{proof}
+存在 \(\xi\) 的一个上数 \(X\)，它同时是 \(\eta\) 的下数；并存在 \(\eta\) 的一个上数 \(Y\)，它同时是 \(\zeta\) 的下数。由 \(\eta\) 的分割性质 (2) 得
+\[
+X < Y,
+\]
+从而 \(Y\) 是 \(\xi\) 的上数。因此 \(\xi < \zeta\)。
+\end{proof}
+
+\begin{proposition}
+若 \(\xi \le \eta,\ \eta < \zeta\) 或 \(\xi < \eta,\ \eta \le \zeta\)，则 \(\xi < \zeta\)。
+\end{proposition}
+\begin{proof}
+前提中含等号时结论显然；否则由定理 126 得证。
+\end{proof}
+
+\begin{proposition}
+若 \(\xi \le \eta\) 且 \(\eta \le \zeta\)，则 \(\xi \le \zeta\)。
+\end{proposition}
+\begin{proof}
+前提中两处均为等号时结论显然；否则由定理 127 得证。
+\end{proof}

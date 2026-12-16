@@ -1,0 +1,268 @@
+\section{加法}
+
+\begin{proposition}
+(I) 设 \(\xi\) 与 \(\eta\) 为分割。则全体可表为 \(X + Y\) 形式的有理数所组成的集合（其中 \(X\) 是 \(\xi\) 的下数，\(Y\) 是 \(\eta\) 的下数）是一个分割。
+
+(II) 该集合中没有任何数可以表为 \(\xi\) 的一个上数与 \(\eta\) 的一个上数之和。
+\end{proposition}
+\begin{proof}
+(1) 取 \(\xi\) 的任意下数 \(X\) 与 \(\eta\) 的任意下数 \(Y\)，则 \(X + Y\) 属于该集合。
+
+取 \(\xi\) 的任意上数 \(X_1\) 与 \(\eta\) 的任意上数 \(Y_1\)，则对 \(\xi\) 与 \(\eta\) 的一切下数 \(X, Y\) 均有
+\[
+X < X_1, \qquad Y < Y_1,
+\]
+从而
+\[
+X + Y < X_1 + Y_1, \qquad X_1 + Y_1 \neq X + Y;
+\]
+因此 \(X_1 + Y_1\) 不属于该集合。由此 (II) 也已一并证得。
+
+(2) 须证小于集合中某数的任何有理数也属于该集合。设 \(X\) 是 \(\xi\) 的下数，\(Y\) 是 \(\eta\) 的下数，且
+\[
+Z < X + Y.
+\]
+则
+\[
+(X + Y) \cdot \frac{Z}{X + Y} = Z < (X + Y) \cdot 1,
+\]
+故由定理 106 得
+\[
+\frac{Z}{X + Y} < 1,
+\]
+从而由定理 105 得
+\[
+X \cdot \frac{Z}{X + Y} < X, \qquad Y \cdot \frac{Z}{X + Y} < Y.
+\]
+于是根据 \(\xi\) 与 \(\eta\) 的第二条分割性质，\(X \cdot \frac{Z}{X + Y}\) 与 \(Y \cdot \frac{Z}{X + Y}\) 分别是 \(\xi\) 与 \(\eta\) 的下数。这两个有理数之和正是给定的 \(Z\)，因为
+\[
+X \cdot \frac{Z}{X + Y} + Y \cdot \frac{Z}{X + Y} = (X + Y) \cdot \frac{Z}{X + Y} = Z.
+\]
+
+(3) 任给集合中的一个数，它形如 \(X + Y\)，其中 \(X\) 是 \(\xi\) 的下数，\(Y\) 是 \(\eta\) 的下数。根据 \(\xi\) 的第三条分割性质，取 \(\xi\) 的下数 \(X_1 > X\)；则
+\[
+X_1 + Y > X + Y,
+\]
+故集合中存在大于 \(X + Y\) 的数。
+\end{proof}
+
+\begin{supplement}[补充说明]
+上述证明中的 (1)、(2)、(3) 正是按定理 120 后所列的三条等价判别准则依次验证：(1) 集合非空且存在不属于该集合的有理数；(2) 向下封闭；(3) 无最大数。后文证明其他有理数集合构成分割时亦同此例。
+\end{supplement}
+
+\begin{definition}
+定理 129 所构造的分割记作 \(\xi + \eta\)（\(+\) 读作“加”）。它也称为 \(\xi\) 与 \(\eta\) 的\textbf{和}，或称将 \(\eta\) 加到 \(\xi\) 上所得的分割。
+\end{definition}
+
+\begin{proposition}[加法的交换律]
+\(\xi + \eta = \eta + \xi\)。
+\end{proposition}
+\begin{proof}
+每个 \(X + Y\) 也是 \(Y + X\)，反之亦然。
+\end{proof}
+
+\begin{proposition}[加法的结合律]
+\((\xi + \eta) + \zeta = \xi + (\eta + \zeta)\)。
+\end{proposition}
+\begin{proof}
+每个 \((X + Y) + Z\) 也是 \(X + (Y + Z)\)，反之亦然。
+\end{proof}
+
+\begin{proposition}
+对任意分割以及任意给定的有理数 \(A\)，都存在该分割的一个下数 \(X\) 与一个上数 \(U\)，使得
+\[
+U - X = A.
+\]
+\end{proposition}
+\begin{proof}
+设 \(X_1\) 为任一下数。考虑所有形如
+\[
+X_1 + nA
+\]
+的有理数，其中 \(n\) 为整数。它们并非全是下数；因为若 \(Y\) 为任一上数，则 \(Y > X_1\)，故由定理 115，对适当的整数 \(n\) 有
+\[
+nA > Y - X_1,
+\]
+\[
+X_1 + nA > (Y - X_1) + X_1 = Y,
+\]
+因此 \(X_1 + nA\) 为上数。
+
+在所有使 \(X_1 + nA\) 为上数的整数 \(n\) 所组成的集合中，由定理 27 存在最小的整数，记之为 \(u\)。
+
+若 \(u = 1\)，令
+\[
+X = X_1, \qquad U = X_1 + A;
+\]
+若 \(u > 1\)，令
+\[
+X = X_1 + (u - 1)A, \qquad U = X_1 + uA = X + A.
+\]
+两种情形下都有 \(X\) 为下数、\(U\) 为上数，且 \(U - X = A\)。
+\end{proof}
+
+\begin{proposition}
+\(\xi + \eta > \xi\)。
+\end{proposition}
+\begin{proof}
+设 \(Y\) 是 \(\eta\) 的一个下数。由定理 132，取 \(\xi\) 的下数 \(X\) 与上数 \(U\) 使
+\[
+U - X = Y;
+\]
+则
+\[
+U = X + Y
+\]
+既是 \(\xi\) 的上数，又是 \(\xi + \eta\) 的下数。因此 \(\xi + \eta > \xi\)。
+\end{proof}
+
+\begin{proposition}
+若 \(\xi > \eta\)，则 \(\xi + \zeta > \eta + \zeta\)。
+\end{proposition}
+\begin{proof}
+存在 \(\eta\) 的上数 \(Y\)，它同时是 \(\xi\) 的下数。取 \(\xi\) 的更大的下数 \(X > Y\)，则 \(X\) 也是 \(\eta\) 的上数。由定理 132，在 \(\zeta\) 中取上数 \(Z\) 与下数 \(U\) 使
+\[
+Z - U = X - Y.
+\]
+于是
+\[
+Y + Z = Y + ((X - Y) + U) = (Y + (X - Y)) + U = X + U,
+\]
+故该数既是 \(\xi + \zeta\) 的下数，又是（由定理 129 的 (II)）\(\eta + \zeta\) 的上数。因此 \(\xi + \zeta > \eta + \zeta\)。
+\end{proof}
+
+\begin{proposition}
+若 \(\xi > \eta\)、或 \(\xi = \eta\)、或 \(\xi < \eta\)，则分别有
+\[
+\xi + \zeta > \eta + \zeta, \qquad \xi + \zeta = \eta + \zeta, \qquad \xi + \zeta < \eta + \zeta.
+\]
+\end{proposition}
+\begin{proof}
+第一部分即定理 134；第二部分显然；第三部分由第一部分推出，因为由 \(\xi < \eta\) 得 \(\eta > \xi\)，从而 \(\eta + \zeta > \xi + \zeta\)，即 \(\xi + \zeta < \eta + \zeta\)。
+\end{proof}
+
+\begin{proposition}
+若 \(\xi + \zeta > \eta + \zeta\)、或 \(\xi + \zeta = \eta + \zeta\)、或 \(\xi + \zeta < \eta + \zeta\)，则分别有
+\[
+\xi > \eta, \qquad \xi = \eta, \qquad \xi < \eta.
+\]
+\end{proposition}
+\begin{proof}
+由定理 135 推出，因为上述三种情形在两处都彼此排斥且穷尽一切可能。
+\end{proof}
+
+\begin{proposition}
+若 \(\xi > \eta\) 且 \(\zeta > \upsilon\)\footnote{\(\upsilon\) 为小写希腊字母，对应大写为 \(\Upsilon\)（注意与拉丁字母 \(v\) 区分）；对应英文字母 u/y。古希腊语古典时期字母名 \grk{ὖ}（IPA：\ipa{[ŷː]}），后世称 \grk{ὖ ψιλόν}（IPA：\ipa{[yː psiˈlon]}）；英文字母名 upsilon，英文读音（IPA）：英 \ipa{/ʌpˈsaɪlən/} 或 \ipa{/ˈjuːpsɪlɒn/}，美 \ipa{/ˈʊpsɪlɑːn/} 或 \ipa{/ˈjuːpsɪlɑːn/}。}，则 \(\xi + \zeta > \eta + \upsilon\)。
+\end{proposition}
+\begin{proof}
+由定理 134 得
+\[
+\xi + \zeta > \eta + \zeta
+\]
+以及
+\[
+\eta + \zeta = \zeta + \eta > \upsilon + \eta = \eta + \upsilon,
+\]
+因此 \(\xi + \zeta > \eta + \upsilon\)。
+\end{proof}
+
+\begin{proposition}
+若 \(\xi \ge \eta,\ \zeta > \upsilon\) 或 \(\xi > \eta,\ \zeta \ge \upsilon\)，则 \(\xi + \zeta > \eta + \upsilon\)。
+\end{proposition}
+\begin{proof}
+前提中含等号时由定理 134 得证；否则由定理 137 得证。
+\end{proof}
+
+\begin{proposition}
+若 \(\xi \ge \eta\) 且 \(\zeta \ge \upsilon\)，则 \(\xi + \zeta \ge \eta + \upsilon\)。
+\end{proposition}
+\begin{proof}
+前提中两处均为等号时结论显然；否则由定理 138 得证。
+\end{proof}
+
+\begin{proposition}
+若 \(\xi > \eta\)，则方程
+\[
+\eta + \upsilon = \xi
+\]
+恰有一个解 \(\upsilon\)。
+\end{proposition}
+
+\noindent\textbf{预备说明：}当 \(\xi \le \eta\) 时，由定理 133 可知该方程无解。
+
+\begin{proof}
+(I) 解至多有一个；因为当 \(\upsilon_1 \neq \upsilon_2\) 时，由定理 135 有
+\[
+\eta + \upsilon_1 \neq \eta + \upsilon_2.
+\]
+
+(II) 先证明，全体形如 \(X - Y\)（从而 \(X > Y\)）的有理数所组成的集合是一个分割，其中 \(X\) 是 \(\xi\) 的下数，\(Y\) 是 \(\eta\) 的上数。
+
+(1) 由定理 134 证明的开头可知，这样的 \(X - Y\) 存在。
+
+没有任何 \(\xi\) 的上数 \(X_1\) 是这样的 \(X - Y\)；因为对每个这种形式的数，都有
+\[
+X - Y < (X - Y) + Y = X < X_1.
+\]
+
+(2) 设给定上述形式的 \(X - Y\)，且 \(U < X - Y\)，则
+\[
+U + Y < (X - Y) + Y = X,
+\]
+于是 \(U + Y = X_2\) 是 \(\xi\) 的下数，从而
+\[
+U = X_2 - Y
+\]
+属于我们的集合。
+
+(3) 设给定上述形式的 \(X - Y\)，在 \(\xi\) 中取下数 \(X_3 > X\)。则
+\[
+(X_3 - Y) + Y > (X - Y) + Y, \qquad X_3 - Y > X - Y,
+\]
+故 \(X_3 - Y\) 是我们集合中一个大于给定的 \(X - Y\) 的数。
+
+因此我们的集合是一个分割，记之为 \(\upsilon\)。下面证明它满足
+\[
+\eta + \upsilon = \xi.
+\]
+为此只需证明两点：
+
+(A) \(\upsilon + \eta\) 的每个下数都是 \(\xi\) 的下数。
+
+(B) \(\xi\) 的每个下数都是 \(\upsilon + \eta\) 的下数。
+
+证 (A)：\(\upsilon + \eta\) 的每个下数都形如
+\[
+(X - Y) + Y_1,
+\]
+其中 \(X\) 是 \(\xi\) 的下数，\(Y\) 是 \(\eta\) 的上数，\(Y_1\) 是 \(\eta\) 的下数，且 \(X > Y\)。今有 \(Y > Y_1\)，故
+\[
+((X - Y) + Y_1) + (Y - Y_1) = (X - Y) + (Y_1 + (Y - Y_1)) = (X - Y) + Y = X,
+\]
+\[
+(X - Y) + Y_1 < X,
+\]
+因此 \((X - Y) + Y_1\) 是 \(\xi\) 的下数。
+
+证 (B)：(a) 设所给 \(\xi\) 的下数同时是 \(\eta\) 的上数，记之为 \(Y\)。取 \(\xi\) 的下数 \(X\) 使 \(X > Y\)，并由定理 132 在 \(\eta\) 中取下数 \(Y_1\) 与上数 \(Y_2\) 使
+\[
+Y_2 - Y_1 = X - Y.
+\]
+则 \(Y > Y_1\)，从而
+\[
+\begin{aligned}
+Y_2 + (Y - Y_1) &= ((X - Y) + Y_1) + (Y - Y_1) = (X - Y) + (Y_1 + (Y - Y_1)) \\
+&= (X - Y) + Y = X,
+\end{aligned}
+\]
+\[
+Y - Y_1 = X - Y_2, \qquad Y = (Y - Y_1) + Y_1 = (X - Y_2) + Y_1;
+\]
+故 \(Y\) 是 \(\upsilon + \eta\) 的下数。
+
+(b) 若所给 \(\xi\) 的下数同时是 \(\eta\) 的下数，则它小于 (a) 中已证为 \(\upsilon + \eta\) 的下数的每个有理数，因而它本身也是 \(\upsilon + \eta\) 的下数。
+\end{proof}
+
+\begin{definition}
+定理 140 中的 \(\upsilon\) 记作 \(\xi - \eta\)（\(-\) 读作“减”）。\(\xi - \eta\) 也称为\textbf{差} \(\xi\) 减 \(\eta\)，或称从 \(\xi\) 中减去 \(\eta\) 所得的分割。
+\end{definition}

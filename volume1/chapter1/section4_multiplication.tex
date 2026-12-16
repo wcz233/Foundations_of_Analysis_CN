@@ -1,0 +1,208 @@
+\section{乘法}
+
+\begin{proposition}[兼定义 6]\refstepcounter{definition}%
+恰有一种方式可以对每一对数 \(x, y\) 指定一个自然数，记作 \(x \cdot y\)（\(\cdot\) 读作“乘”，但通常省略该点写作 \(xy\)），使得：
+\begin{itemize}
+  \item[(1)] 对每个 \(x\)，有 \(x \cdot 1 = x\)；
+  \item[(2)] 对每个 \(x\) 和每个 \(y\)，有 \(x \cdot y' = x \cdot y + x\)。
+\end{itemize}
+\(x \cdot y\) 称为 \(x\) 与 \(y\) 的\textbf{积}，或称以 \(y\) 乘 \(x\) 所得的数。
+\end{proposition}
+\begin{proof}
+（作适当修改后与定理 4 的证明逐字一致。）
+
+\textbf{(A)} 首先证明：对每个固定的 \(x\)，至多只有一种方式能为所有 \(y\) 定义 \(xy\)，使得 \(x \cdot 1 = x\)，且对每个 \(y\) 有 \(xy' = xy + x\)。
+
+设 \(a_y\) 与 \(b_y\) 对所有 \(y\) 均有定义，并满足
+\[
+a_1 = x,\quad b_1 = x,\qquad a_{y'} = a_y + x,\quad b_{y'} = b_y + x\quad (\text{对每个 } y).
+\]
+设 \(\mathfrak{M}\) 为所有满足 \(a_y = b_y\) 的 \(y\) 所构成的集合。
+\begin{itemize}
+  \item[(I)] \(a_1 = x = b_1\)，故 \(1\) 属于 \(\mathfrak{M}\)。
+  \item[(II)] 若 \(y\) 属于 \(\mathfrak{M}\)，则 \(a_y = b_y\)，于是
+  \[
+  a_{y'} = a_y + x = b_y + x = b_{y'},
+  \]
+  故 \(y'\) 属于 \(\mathfrak{M}\)。
+\end{itemize}
+因此（根据公理 5），\(\mathfrak{M}\) 是全体自然数的集合；即对每个 \(y\)，有 \(a_y = b_y\)。
+
+\medskip
+\textbf{(B)} 现在证明：对每个 \(x\)，确实存在一种方式为所有 \(y\) 定义 \(xy\)，使得 \(x \cdot 1 = x\)，且对每个 \(y\) 有 \(xy' = xy + x\)。
+
+设 \(\mathfrak{M}\) 为所有存在一种（从而由 (A) 知恰有一种）这样方式的 \(x\) 所构成的集合。
+\begin{itemize}
+  \item[(I)] 当 \(x = 1\) 时，令
+  \[
+  xy = y
+  \]
+  即满足要求。因为
+  \[
+  x \cdot 1 = 1 = x,\qquad xy' = y' = y + 1 = xy + x.
+  \]
+  故 \(1\) 属于 \(\mathfrak{M}\)。
+  \item[(II)] 设 \(x\) 属于 \(\mathfrak{M}\)，即对该 \(x\)，\(xy\) 对所有 \(y\) 均已有定义。那么对 \(x'\)，令
+  \[
+  x'y = xy + y
+  \]
+  即满足要求。因为
+  \[
+  x' \cdot 1 = x \cdot 1 + 1 = x + 1 = x',
+  \]
+  且
+  \[
+  \begin{aligned}
+  x'y' &= xy' + y' = (xy + x) + y' = xy + (x + y') = xy + (x + y)' \\
+       &= xy + (x' + y) = xy + (y + x') = (xy + y) + x' = x'y + x'.
+  \end{aligned}
+  \]
+  故 \(x'\) 属于 \(\mathfrak{M}\)。
+\end{itemize}
+因此（根据公理 5），\(\mathfrak{M}\) 包含所有的 \(x\)。
+\end{proof}
+
+\begin{proposition}[乘法交换律]
+\[
+xy = yx.
+\]
+\end{proposition}
+\begin{proof}
+设 \(y\) 固定，\(\mathfrak{M}\) 为所有使结论成立的 \(x\) 所构成的集合。
+\begin{itemize}
+  \item[(I)] 我们有 \(y \cdot 1 = y\)，并且按照定理 28 证明中的构造有 \(1 \cdot y = y\)，因此
+  \[
+  1 \cdot y = y \cdot 1,
+  \]
+  故 \(1\) 属于 \(\mathfrak{M}\)。
+  \item[(II)] 若 \(x\) 属于 \(\mathfrak{M}\)，则 \(xy = yx\)，于是
+  \[
+  xy + y = yx + y = yx'.
+  \]
+  按照定理 28 证明中的构造，有 \(x'y = xy + y\)，因此
+  \[
+  x'y = yx',
+  \]
+  故 \(x'\) 属于 \(\mathfrak{M}\)。
+\end{itemize}
+因此（根据公理 5），结论对所有 \(x\) 成立。
+\end{proof}
+
+\begin{proposition}[分配律]
+\[
+x(y + z) = xy + xz.
+\]
+\end{proposition}
+
+\noindent\textbf{预备说明：}由定理 30 与定理 29 推出的公式
+\[
+(y + z)x = yx + zx
+\]
+以及今后类似的对应公式，不再专门陈述为定理，甚至不必一一写出。
+
+\begin{proof}
+对固定的 \(x, y\)，设 \(\mathfrak{M}\) 为所有使结论成立的 \(z\) 所构成的集合。
+\begin{itemize}
+  \item[(I)]
+  \[
+  x(y + 1) = xy' = xy + x = xy + x \cdot 1,
+  \]
+  故 \(1\) 属于 \(\mathfrak{M}\)。
+  \item[(II)] 若 \(z\) 属于 \(\mathfrak{M}\)，则 \(x(y + z) = xy + xz\)，于是
+  \[
+  \begin{aligned}
+  x(y + z') &= x\bigl((y + z)'\bigr) = x(y + z) + x = (xy + xz) + x \\
+            &= xy + (xz + x) = xy + xz',
+  \end{aligned}
+  \]
+  故 \(z'\) 属于 \(\mathfrak{M}\)。
+\end{itemize}
+因此（根据公理 5），结论恒成立。
+\end{proof}
+
+\begin{proposition}[乘法结合律]
+\[
+(xy)z = x(yz).
+\]
+\end{proposition}
+\begin{proof}
+设 \(x\) 与 \(y\) 固定，\(\mathfrak{M}\) 为所有使结论成立的 \(z\) 所构成的集合。
+\begin{itemize}
+  \item[(I)]
+  \[
+  (xy) \cdot 1 = xy = x(y \cdot 1),
+  \]
+  故 \(1\) 属于 \(\mathfrak{M}\)。
+  \item[(II)] 设 \(z\) 属于 \(\mathfrak{M}\)。则 \((xy)z = x(yz)\)，于是利用定理 30 可得
+  \[
+  (xy)z' = (xy)z + xy = x(yz) + xy = x(yz + y) = x(yz'),
+  \]
+  故 \(z'\) 属于 \(\mathfrak{M}\)。
+\end{itemize}
+因此（根据公理 5），\(\mathfrak{M}\) 包含所有自然数。
+\end{proof}
+
+\begin{proposition}
+由 \(x > y\)、\(x = y\)、\(x < y\) 分别可得
+\[
+xz > yz,\qquad xz = yz,\qquad xz < yz.
+\]
+\end{proposition}
+\begin{proof}
+\begin{itemize}
+  \item[(1)] 由 \(x > y\) 得存在 \(u\) 使得 \(x = y + u\)，于是
+  \[
+  xz = (y + u)z = yz + uz > yz.
+  \]
+  \item[(2)] 由 \(x = y\) 自然可得 \(xz = yz\)。
+  \item[(3)] 由 \(x < y\) 得 \(y > x\)，于是由 (1) 得 \(yz > xz\)，即 \(xz < yz\)。
+\end{itemize}
+\end{proof}
+
+\begin{proposition}
+由 \(xz > yz\)、\(xz = yz\)、\(xz < yz\) 分别可得
+\[
+x > y,\qquad x = y,\qquad x < y.
+\]
+\end{proposition}
+\begin{proof}
+由定理 32 立即得出，因为前提与结论中的三种情形各自互不相容，且穷尽了一切可能。
+\end{proof}
+
+\begin{supplement}[补充说明]
+具体展开如下：由定理 10，对任意 \(x, y\)，三种情形 \(x > y\)、\(x = y\)、\(x < y\) 中恰有一种成立；同样地，\(xz > yz\)、\(xz = yz\)、\(xz < yz\) 三者也互不相容。由定理 32 知：
+\[
+x > y \Rightarrow xz > yz,\qquad x = y \Rightarrow xz = yz,\qquad x < y \Rightarrow xz < yz.
+\]
+分三种情形讨论：
+\begin{itemize}
+  \item[(1)] 若 \(xz > yz\)，则不可能有 \(x = y\)（否则 \(xz = yz\)），也不可能有 \(x < y\)（否则 \(xz < yz\)），故必有 \(x > y\)。
+  \item[(2)] 若 \(xz = yz\)，则不可能有 \(x > y\)（否则 \(xz > yz\)），也不可能有 \(x < y\)（否则 \(xz < yz\)），故必有 \(x = y\)。
+  \item[(3)] 若 \(xz < yz\)，则由定理 12 得 \(yz > xz\)，由 (1)（将 \(x, y\) 互换）得 \(y > x\)，再由定理 11 得 \(x < y\)。
+\end{itemize}
+\end{supplement}
+
+\begin{proposition}
+由 \(x > y,\; z > u\) 可得 \(xz > yu\)。
+\end{proposition}
+\begin{proof}
+根据定理 32，有 \(xz > yz\) 以及
+\[
+yz = zy > uy = yu,
+\]
+从而 \(xz > yu\)。
+\end{proof}
+
+\begin{proposition}
+由 \(x \ge y,\; z > u\) 或 \(x > y,\; z \ge u\)，可得 \(xz > yu\)。
+\end{proposition}
+\begin{proof}
+当假设中出现等号时，由定理 32 得证；否则由定理 34 得证。
+\end{proof}
+
+\begin{proposition}
+由 \(x \ge y,\; z \ge u\) 可得 \(xz \ge yu\)。
+\end{proposition}
+\begin{proof}
+当假设中两个等号均成立时显然；否则由定理 35 得证。
+\end{proof}

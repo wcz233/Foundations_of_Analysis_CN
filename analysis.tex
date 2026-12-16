@@ -1,0 +1,43 @@
+\documentclass[oneside,openany]{ctexbook}
+
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage[a4paper, margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+
+% --- pagination ---
+% 禁止 book 类在标题页/目录/章之间为“从右页开始(openright)”而自动补空白页
+\let\cleardoublepage\clearpage
+
+% --- theorem-like environments ---
+% 中文文档里“斜体正文 + 加粗片段”容易触发“粗斜体字形缺失”的字体警告；
+% 这里统一用正文字体的 theoremstyle=definition，更符合中文排版习惯。
+\theoremstyle{definition}
+\newtheorem{definition}{定义}
+\newtheorem{axiom}{公理}
+\newtheorem{proposition}{定理}
+
+% --- 国际音标（IPA）与多调古希腊语字体支持（用于德文字母与希腊字母读音注释） ---
+\newfontfamily\ipafont{Gentium Plus}
+\newcommand{\ipa}[1]{{\ipafont #1}}
+\newcommand{\grk}[1]{{\ipafont #1}}
+
+% --- 脚注编号加方括号 [1]，避免附着在数学字母旁时与上标/幂混淆 ---
+\renewcommand{\thefootnote}{[\arabic{footnote}]}
+
+% --- 补充证明与校注环境（用于清晰区分 1930 年德文原著正文与增补内容） ---
+\newenvironment{supplement}[1][补充证明]{%
+  \par\smallskip\noindent\textbf{【#1】}\ignorespaces
+}{\par\smallskip}
+
+\begin{document}
+
+\frontmatter
+\input{frontmatter/landau_frontmatter.tex}
+
+\tableofcontents
+
+\mainmatter
+\input{volume1/volume1.tex}
+
+\end{document}

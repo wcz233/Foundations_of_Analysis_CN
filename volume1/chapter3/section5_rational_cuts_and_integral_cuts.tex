@@ -1,0 +1,342 @@
+\section{有理分割与整数分割}
+
+\begin{definition}
+形如 \(X^*\) 的分割称为\textbf{有理分割}。
+\end{definition}
+
+\begin{definition}
+形如 \(x^*\) 的分割称为\textbf{整数分割}。
+
+（因此，带星号的小写拉丁字母表示分割，而不是整数。）
+\end{definition}
+
+\begin{proposition}
+若 \(X > Y\)、或 \(X = Y\)、或 \(X < Y\)，则分别有
+\[
+X^* > Y^*, \qquad X^* = Y^*, \qquad X^* < Y^*,
+\]
+反之亦然。
+\end{proposition}
+\begin{proof}
+(I) (1) 若 \(X > Y\)，则 \(Y\) 是 \(X^*\) 的下数，而 \(Y\) 是 \(Y^*\) 的上数。因此 \(X^* > Y^*\)。
+
+(2) 若 \(X = Y\)，则自然有 \(X^* = Y^*\)。
+
+(3) 若 \(X < Y\)，则 \(Y > X\)，故由 (1) 得 \(Y^* > X^*\)，即 \(X^* < Y^*\)。
+
+(II) 逆命题显然成立，因为上述三种情形在两处都彼此排斥且穷尽一切可能。
+\end{proof}
+
+\begin{proposition}
+\[
+\begin{gathered}
+(X + Y)^* = X^* + Y^*; \\
+(X - Y)^* = X^* - Y^* \quad (\text{若 } X > Y); \\
+(XY)^* = X^* Y^*; \\
+\left(\frac{X}{Y}\right)^{\!*} = \frac{X^*}{Y^*}.
+\end{gathered}
+\]
+\end{proposition}
+\begin{proof}
+(I) (a) \(X^* + Y^*\) 的每个下数都是一个小于 \(X\) 的有理数与一个小于 \(Y\) 的有理数之和；因此它小于 \(X + Y\)，从而是 \((X + Y)^*\) 的下数。
+
+(b) \((X + Y)^*\) 的每个下数 \(U\) 都小于 \(X + Y\)。由
+\[
+\frac{U}{X + Y} < 1, \qquad U = X \cdot \frac{U}{X + Y} + Y \cdot \frac{U}{X + Y}
+\]
+可知，\(U\) 是一个小于 \(X\) 的有理数与一个小于 \(Y\) 的有理数之和，因而是 \(X^* + Y^*\) 的下数。
+
+因此 \((X + Y)^* = X^* + Y^*\)。
+
+(II) 若 \(X > Y\)，则 \(X = (X - Y) + Y\)，故由 (I) 得
+\[
+X^* = (X - Y)^* + Y^*,
+\]
+\[
+(X - Y)^* = X^* - Y^*.
+\]
+
+(III) (a) \(X^* Y^*\) 的每个下数都是一个小于 \(X\) 的有理数与一个小于 \(Y\) 的有理数之积；因此它小于 \(XY\)，从而是 \((XY)^*\) 的下数。
+
+(b) \((XY)^*\) 的每个下数 \(U\) 都小于 \(XY\)。由定理 91 取有理数 \(U_1\) 使得
+\[
+U < U_1 < XY.
+\]
+则
+\[
+\frac{U_1}{X} < Y, \qquad \left(\frac{U}{U_1}\right) X < X.
+\]
+通过
+\[
+U = \left(\left(\frac{U}{U_1}\right) X\right)\left(\frac{U_1}{X}\right)
+\]
+就把 \(U\) 表为了 \(X^*\) 的一个下数与 \(Y^*\) 的一个下数之积，因此 \(U\) 是 \(X^* Y^*\) 的下数。
+
+因此 \((XY)^* = X^* Y^*\)。
+
+(IV) 由
+\[
+X = \left(\frac{X}{Y}\right) \cdot Y
+\]
+及 (III) 得
+\[
+X^* = \left(\frac{X}{Y}\right)^{\!*} Y^*,
+\]
+\[
+\left(\frac{X}{Y}\right)^{\!*} = \frac{X^*}{Y^*}.
+\]
+\end{proof}
+
+\begin{proposition}
+若以 \(1^*\) 代替 \(1\)，并规定
+\[
+(x^*)' = (x')^*,
+\]
+则整数分割满足自然数的五条公理。
+\end{proposition}
+\begin{proof}
+设 \(\mathfrak{Z}^*\) 为全体整数分割组成的集合。
+
+(1) \(1^*\) 属于 \(\mathfrak{Z}^*\)。
+
+(2) 对每个 \(x^*\)，\((x^*)'\) 属于 \(\mathfrak{Z}^*\)。
+
+(3) 恒有 \(x' \neq 1\)，从而 \((x')^* \neq 1^*\)，即 \((x^*)' \neq 1^*\)。
+
+(4) 由 \((x^*)' = (y^*)'\) 得 \((x')^* = (y')^*\)，故 \(x' = y'\)，从而 \(x = y\)，即 \(x^* = y^*\)。
+
+(5) 设整数分割集合 \(\mathfrak{M}^*\) 具有如下性质：
+
+(I) \(1^*\) 属于 \(\mathfrak{M}^*\)；
+
+(II) 若 \(x^*\) 属于 \(\mathfrak{M}^*\)，则 \((x^*)'\) 也属于 \(\mathfrak{M}^*\)。
+
+记 \(\mathfrak{M}\) 为所有使 \(x^*\) 属于 \(\mathfrak{M}^*\) 的 \(x\) 组成的集合。于是 \(1\) 属于 \(\mathfrak{M}\)，且随 \(\mathfrak{M}\) 中的每个 \(x\)，\(x'\) 也属于 \(\mathfrak{M}\)。因此每个整数都属于 \(\mathfrak{M}\)，从而每个整数分割都属于 \(\mathfrak{M}^*\)。
+\end{proof}
+
+由定理 154 与定理 155 可知，在有理分割中，\(=\)、\(>\)、\(<\)、和、差（只要存在）、积与商都与旧概念一一对应，因此有理分割具有我们在第 2 章中为有理数所证明的一切性质，而整数分割尤其具有我们为整数所证明的一切性质。
+
+因此，我们舍弃旧的有理数，以相应的有理分割取而代之，今后在涉及上述内容时便只谈分割。（不过，旧的有理数仍作为集合的元素保留在分割的概念之中。）
+
+\begin{definition}
+（腾出的符号）\(X\) 表示有理分割 \(X^*\)，“有理数”一词也随之移用于该分割；同样，“整数”一词也移用于整数分割。
+
+于是，例如我们现在不再写
+\[
+\xi\,\frac{1^*}{\xi} = 1^*,
+\]
+而是简单地写作
+\[
+\xi\,\frac{1}{\xi} = 1.
+\]
+\end{definition}
+
+\begin{proposition}
+有理数正是存在最小上数 \(X\) 的那些分割；并且此时该分割就是 \(X\)。
+\end{proposition}
+\begin{proof}
+(1) 对分割 \(X\)（即旧记号中的 \(X^*\)），\(X\)（旧意义下的有理数）是其最小上数。
+
+(2) 若某分割 \(\xi\) 存在最小上数 \(X\)，则其每个下数都小于 \(X\)，每个上数都大于或等于 \(X\)，因此该分割就是 \(X\)（即旧记号中的 \(X^*\)）。
+\end{proof}
+
+\begin{proposition}
+设 \(\xi\) 是一个分割。则 \(X\) 是 \(\xi\) 的下数当且仅当
+\[
+X < \xi,
+\]
+因而是 \(\xi\) 的上数当且仅当
+\[
+X \ge \xi.
+\]
+\end{proposition}
+\begin{proof}
+(1) 若 \(X\) 是 \(\xi\) 的下数，由于 \(X\) 是分割 \(X\)（旧记号中的 \(X^*\)）的上数，故 \(X < \xi\)。
+
+(2) 若 \(X\) 是 \(\xi\) 的上数且为最小上数，则由定理 157 得 \(X = \xi\)。
+
+(3) 若 \(X\) 是 \(\xi\) 的上数但不是最小上数，则取一个更小的上数 \(X_1\)。此时 \(X_1\) 是分割 \(X\) 的下数，故 \(X > \xi\)。
+\end{proof}
+
+\begin{proposition}
+若 \(\xi < \eta\)，则存在 \(Z\) 使得
+\[
+\xi < Z < \eta.
+\]
+\end{proposition}
+\begin{proof}
+取一个 \(\xi\) 的上数 \(X\)，它同时是 \(\eta\) 的下数；再取 \(\eta\) 的一个更大的下数 \(Z\)。于是按定理 158 有
+\[
+\xi \le X < Z < \eta.
+\]
+\end{proof}
+
+\begin{proposition}
+每个满足 \(Z > \xi\eta\) 的 \(Z\) 都可以写成
+\[
+Z = XY, \qquad X > \xi, \qquad Y > \eta.
+\]
+\end{proposition}
+\begin{proof}
+记 \(\zeta\) 为两个分割 \(1\) 与
+\[
+\frac{Z - \xi\eta}{(\xi + \eta) + 1}
+\]
+中的较小者。则
+\[
+\zeta \le 1, \qquad \zeta \le \frac{Z - \xi\eta}{(\xi + \eta) + 1}.
+\]
+由定理 159 取 \(Z_1\) 与 \(Z_2\) 使
+\[
+\xi < Z_1 < \xi + \zeta, \qquad \eta < Z_2 < \eta + \zeta.
+\]
+于是
+\[
+\begin{aligned}
+Z_1 Z_2 &< (\xi + \zeta)(\eta + \zeta) = (\xi + \zeta)\eta + (\xi + \zeta)\zeta \le (\xi + \zeta)\eta + (\xi + 1)\zeta \\
+&= (\xi\eta + \zeta\eta) + (\xi + 1)\zeta = \xi\eta + ((\xi + \eta) + 1)\zeta \le \xi\eta + (Z - \xi\eta) = Z.
+\end{aligned}
+\]
+在
+\[
+Z = \frac{Z}{Z_2} \cdot Z_2
+\]
+中，有
+\[
+X = \frac{Z}{Z_2} = Z \cdot \frac{1}{Z_2} > (Z_1 Z_2) \cdot \frac{1}{Z_2} = Z_1 > \xi, \qquad Y = Z_2 > \eta;
+\]
+故 \(Z\) 已按要求分解。
+\end{proof}
+
+\begin{proposition}
+对每个 \(\zeta\)，方程
+\[
+\xi\xi = \zeta
+\]
+恰有一个解。
+\end{proposition}
+\begin{proof}
+(I) 解至多有一个；因为由 \(\xi_1 > \xi_2\) 可得 \(\xi_1\xi_1 > \xi_2\xi_2\)。
+
+(II) 考虑全体满足
+\[
+XX < \zeta
+\]
+的有理数 \(X\) 所组成的集合。它构成一个分割，因为：
+
+(1) 若 \(X < 1\) 且 \(X < \zeta\)，则 \(XX < X \cdot 1 = X < \zeta\)。若 \(X \ge 1\) 且 \(X \ge \zeta\)，则 \(XX \ge X \cdot 1 = X \ge \zeta\)。
+
+(2) 由 \(XX < \zeta\) 且 \(Y < X\) 得 \(YY < XX < \zeta\)。
+
+(3) 设 \(XX < \zeta\)。取 \(Z\) 小于两个分割 \(1\) 与
+\[
+\frac{\zeta - XX}{X + (X + 1)}
+\]
+中的较小者。于是
+\[
+Z < 1, \qquad Z \le \frac{\zeta - XX}{X + (X + 1)};
+\]
+从而 \(X + Z > X\)，并且
+\[
+\begin{aligned}
+(X + Z)(X + Z) &= (X + Z)X + (X + Z)Z < (XX + ZX) + (X + 1)Z \\
+&= XX + (X + (X + 1))Z \le XX + (\zeta - XX) = \zeta.
+\end{aligned}
+\]
+
+记所构造的分割为 \(\xi\)，现断言
+\[
+\xi\xi = \zeta.
+\]
+
+若 \(\xi\xi > \zeta\)，则由定理 159 取 \(Z\) 使 \(\xi\xi > Z > \zeta\)。作为 \(\xi\xi\) 的下数，\(Z\) 可写成
+\[
+Z = X_1 X_2, \qquad X_1 < \xi, \qquad X_2 < \xi;
+\]
+记 \(X\) 为 \(X_1\) 与 \(X_2\) 中的较大者，则 \(X < \xi\)，从而
+\[
+Z \le XX < \zeta,
+\]
+与上文矛盾。
+
+若 \(\xi\xi < \zeta\)，则由定理 159 取 \(Z\) 使 \(\xi\xi < Z < \zeta\)。由定理 160，\(Z\) 可写成
+\[
+Z = X_1 X_2, \qquad X_1 > \xi, \qquad X_2 > \xi;
+\]
+记 \(X\) 为 \(X_1\) 与 \(X_2\) 中的较小者，则 \(X > \xi\)，从而
+\[
+Z \ge XX \ge \zeta,
+\]
+与上文矛盾。故必有 \(\xi\xi = \zeta\)。
+\end{proof}
+
+\begin{definition}
+任何不是有理数的分割称为\textbf{无理数}。
+\end{definition}
+
+\begin{proposition}
+存在无理数。
+\end{proposition}
+\begin{proof}
+只需证明由定理 161 保证存在的方程
+\[
+\xi\xi = 1'
+\]
+的解是无理数。
+
+否则便有
+\[
+\xi = \frac{x}{y};
+\]
+在所有这样的表示中，由定理 27 选取使 \(y\) 尽可能小的一种。因为
+\[
+1' = \left(\frac{x}{y}\right)\left(\frac{x}{y}\right) = \frac{xx}{yy},
+\]
+所以
+\[
+yy < 1'(yy) = xx = (1'y)y < (1'y)(1'y),
+\]
+\[
+y < x < 1'y.
+\]
+令
+\[
+x - y = u.
+\]
+则
+\[
+y + u = x < 1'y = y + y, \qquad u < y.
+\]
+又因为
+\[
+\begin{aligned}
+(v + w)(v + w) &= (v + w)v + (v + w)w = (vv + wv) + (vw + ww) \\
+&= (vv + 1'(vw)) + ww,
+\end{aligned}
+\]
+令
+\[
+y - u = t,
+\]
+便得
+\[
+\begin{aligned}
+xx + tt &= (y + u)(y + u) + tt = (yy + 1'(yu)) + (uu + tt) \\
+&= (yy + (1'u)(u + t)) + (uu + tt) \\
+&= (yy + 1'(uu)) + ((1'(ut) + uu) + tt) \\
+&= (yy + 1'(uu)) + (u + t)(u + t) \\
+&= (yy + 1'(uu)) + yy = 1'(yy) + 1'(uu) = xx + 1'(uu),
+\end{aligned}
+\]
+\[
+tt = 1'(uu),
+\]
+\[
+\frac{t}{u} \cdot \frac{t}{u} = 1',
+\]
+与 \(u < y\) 矛盾（由定理 161 解的唯一性知 \(\xi = \frac{t}{u}\)，这与 \(y\) 的最小性相违背）。
+\end{proof}
+
+\begin{supplement}[补充说明]
+上述证明中由 \(yy < xx < (1'y)(1'y)\) 推出 \(y < x < 1'y\)，可直接应用定理 146 后补充证明中的等价性（\(\xi < \eta \iff \xi\xi < \eta\eta\)）。
+\end{supplement}

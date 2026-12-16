@@ -1,0 +1,105 @@
+\section{定义与等价}
+
+\begin{definition}
+所谓\textbf{分数} \(\frac{x_1}{x_2}\)（读作“\(x_2\) 分之 \(x_1\)”），是指按此顺序给定的一对自然数 \(x_1, x_2\)。
+\end{definition}
+
+\begin{definition}
+称两个分数 \(\frac{x_1}{x_2}\) 与 \(\frac{y_1}{y_2}\) \textbf{等价}，记作 \(\frac{x_1}{x_2} \sim \frac{y_1}{y_2}\)（\(\sim\) 读作“等价”），若
+\[
+x_1 y_2 = y_1 x_2.
+\]
+\end{definition}
+
+\begin{proposition}
+\[
+\frac{x_1}{x_2} \sim \frac{x_1}{x_2}.
+\]
+\end{proposition}
+\begin{proof}
+\[
+x_1 x_2 = x_1 x_2.
+\]
+\end{proof}
+
+\begin{proposition}
+若
+\[
+\frac{x_1}{x_2} \sim \frac{y_1}{y_2},
+\]
+则
+\[
+\frac{y_1}{y_2} \sim \frac{x_1}{x_2}.
+\]
+\end{proposition}
+\begin{proof}
+由
+\[
+x_1 y_2 = y_1 x_2
+\]
+可得
+\[
+y_1 x_2 = x_1 y_2.
+\]
+\end{proof}
+
+\begin{proposition}
+若
+\[
+\frac{x_1}{x_2} \sim \frac{y_1}{y_2}, \qquad \frac{y_1}{y_2} \sim \frac{z_1}{z_2},
+\]
+则
+\[
+\frac{x_1}{x_2} \sim \frac{z_1}{z_2}.
+\]
+\end{proposition}
+\begin{proof}
+由假设有
+\[
+x_1 y_2 = y_1 x_2, \qquad y_1 z_2 = z_1 y_2,
+\]
+故
+\[
+(x_1 y_2)(y_1 z_2) = (y_1 x_2)(z_1 y_2).
+\]
+恒有
+\[
+(x y)(z u) = x\bigl(y(z u)\bigr) = x\bigl((y z) u\bigr) = x\bigl(u(y z)\bigr) = (x u)(y z) = (x u)(z y);
+\]
+因此
+\[
+(x_1 y_2)(y_1 z_2) = (x_1 z_2)(y_1 y_2)
+\]
+且
+\[
+(y_1 x_2)(z_1 y_2) = (y_1 y_2)(z_1 x_2) = (z_1 x_2)(y_1 y_2),
+\]
+从而由上式推出
+\[
+(x_1 z_2)(y_1 y_2) = (z_1 x_2)(y_1 y_2),
+\]
+\[
+x_1 z_2 = z_1 x_2.
+\]
+\end{proof}
+
+\begin{supplement}[补充说明]
+证明的最后一步由 \((x_1 z_2)(y_1 y_2) = (z_1 x_2)(y_1 y_2)\) 推出 \(x_1 z_2 = z_1 x_2\)，依据的是定理 33（自然数乘法的消去律，等号情形）。
+\end{supplement}
+
+根据定理 37 至定理 39，所有分数划分为若干\textbf{类}（等价类），使得
+\[
+\frac{x_1}{x_2} \sim \frac{y_1}{y_2}
+\]
+当且仅当 \(\frac{x_1}{x_2}\) 与 \(\frac{y_1}{y_2}\) 属于同一类。
+
+\begin{proposition}
+\[
+\frac{x_1}{x_2} \sim \frac{x_1 x}{x_2 x}.
+\]
+\end{proposition}
+\begin{proof}
+\[
+x_1(x_2 x) = x_1(x x_2) = (x_1 x) x_2.
+\]
+\end{proof}

@@ -1,0 +1,242 @@
+\section{乘法}
+
+\begin{definition}
+所谓 \(\frac{x_1}{x_2} \cdot \frac{y_1}{y_2}\)（\(\cdot\) 读作“乘”，但乘号通常省略不写），是指分数
+\[
+\frac{x_1 y_1}{x_2 y_2}.
+\]
+它称为 \(\frac{x_1}{x_2}\) 与 \(\frac{y_1}{y_2}\) 的\textbf{积}，或称用 \(\frac{y_1}{y_2}\) 乘 \(\frac{x_1}{x_2}\) 所得的分数。
+\end{definition}
+
+\begin{proposition}
+若
+\[
+\frac{x_1}{x_2} \sim \frac{y_1}{y_2}, \qquad \frac{z_1}{z_2} \sim \frac{u_1}{u_2},
+\]
+则
+\[
+\frac{x_1}{x_2} \cdot \frac{z_1}{z_2} \sim \frac{y_1}{y_2} \cdot \frac{u_1}{u_2}.
+\]
+\end{proposition}
+
+\noindent\textbf{预备说明：}因此，积所在的类只依赖于两个“因子”所属的类。
+
+\begin{proof}
+由假设有
+\[
+x_1 y_2 = y_1 x_2, \qquad z_1 u_2 = u_1 z_2,
+\]
+故
+\[
+(x_1 y_2)(z_1 u_2) = (y_1 x_2)(u_1 z_2),
+\]
+\[
+(x_1 z_1)(y_2 u_2) = (y_1 u_1)(x_2 z_2).
+\]
+\end{proof}
+
+\begin{proposition}[乘法交换律]
+\[
+\frac{x_1}{x_2} \cdot \frac{y_1}{y_2} \sim \frac{y_1}{y_2} \cdot \frac{x_1}{x_2}.
+\]
+\end{proposition}
+\begin{proof}
+\[
+\frac{x_1}{x_2} \cdot \frac{y_1}{y_2} \sim \frac{x_1 y_1}{x_2 y_2} \sim \frac{y_1 x_1}{y_2 x_2} \sim \frac{y_1}{y_2} \cdot \frac{x_1}{x_2}.
+\]
+\end{proof}
+
+\begin{proposition}[乘法结合律]
+\[
+\left(\frac{x_1}{x_2} \cdot \frac{y_1}{y_2}\right) \cdot \frac{z_1}{z_2} \sim \frac{x_1}{x_2} \cdot \left(\frac{y_1}{y_2} \cdot \frac{z_1}{z_2}\right).
+\]
+\end{proposition}
+\begin{proof}
+\[
+\begin{aligned}
+\left(\frac{x_1}{x_2} \cdot \frac{y_1}{y_2}\right) \cdot \frac{z_1}{z_2}
+&\sim \frac{x_1 y_1}{x_2 y_2} \cdot \frac{z_1}{z_2}
+\sim \frac{(x_1 y_1) z_1}{(x_2 y_2) z_2} \\
+&\sim \frac{x_1(y_1 z_1)}{x_2(y_2 z_2)}
+\sim \frac{x_1}{x_2} \cdot \frac{y_1 z_1}{y_2 z_2}
+\sim \frac{x_1}{x_2} \cdot \left(\frac{y_1}{y_2} \cdot \frac{z_1}{z_2}\right).
+\end{aligned}
+\]
+\end{proof}
+
+\begin{proposition}[分配律]
+\[
+\frac{x_1}{x_2} \cdot \left(\frac{y_1}{y_2} + \frac{z_1}{z_2}\right) \sim \frac{x_1}{x_2} \cdot \frac{y_1}{y_2} + \frac{x_1}{x_2} \cdot \frac{z_1}{z_2}.
+\]
+\end{proposition}
+\begin{proof}
+\[
+\begin{aligned}
+\frac{x_1}{x_2} \cdot \left(\frac{y_1}{y_2} + \frac{z_1}{z_2}\right)
+&\sim \frac{x_1}{x_2} \cdot \frac{y_1 z_2 + z_1 y_2}{y_2 z_2}
+\sim \frac{x_1(y_1 z_2 + z_1 y_2)}{x_2(y_2 z_2)} \\
+&\sim \frac{x_1 y_1 z_2 + x_1 z_1 y_2}{x_2 y_2 z_2}
+\sim \frac{(x_1 y_1)(x_2 z_2) + (x_1 z_1)(x_2 y_2)}{(x_2 y_2)(x_2 z_2)} \\
+&\sim \frac{x_1 y_1}{x_2 y_2} + \frac{x_1 z_1}{x_2 z_2}
+\sim \frac{x_1}{x_2} \cdot \frac{y_1}{y_2} + \frac{x_1}{x_2} \cdot \frac{z_1}{z_2}.
+\end{aligned}
+\]
+\end{proof}
+
+\begin{supplement}[补充说明]
+第四步等价是将分数 \(\frac{x_1 y_1 z_2 + x_1 z_1 y_2}{x_2 y_2 z_2}\) 的分子与分母同乘 \(x_2\)（依据定理 40），再利用自然数的乘法交换律、结合律与分配律（定理 29、定理 31、定理 30）化为 \(\frac{(x_1 y_1)(x_2 z_2) + (x_1 z_1)(x_2 y_2)}{(x_2 y_2)(x_2 z_2)}\)，然后由定义 13 即得第五步。
+\end{supplement}
+
+\begin{proposition}
+若 \(\frac{x_1}{x_2} > \frac{y_1}{y_2}\)、\(\frac{x_1}{x_2} \sim \frac{y_1}{y_2}\) 或 \(\frac{x_1}{x_2} < \frac{y_1}{y_2}\)，则分别有
+\[
+\frac{x_1}{x_2} \cdot \frac{z_1}{z_2} > \frac{y_1}{y_2} \cdot \frac{z_1}{z_2}, \qquad
+\frac{x_1}{x_2} \cdot \frac{z_1}{z_2} \sim \frac{y_1}{y_2} \cdot \frac{z_1}{z_2}, \qquad
+\frac{x_1}{x_2} \cdot \frac{z_1}{z_2} < \frac{y_1}{y_2} \cdot \frac{z_1}{z_2}.
+\]
+\end{proposition}
+\begin{proof}
+1) 若
+\[
+\frac{x_1}{x_2} > \frac{y_1}{y_2},
+\]
+则
+\[
+x_1 y_2 > y_1 x_2,
+\]
+\[
+(x_1 y_2)(z_1 z_2) > (y_1 x_2)(z_1 z_2),
+\]
+\[
+(x_1 z_1)(y_2 z_2) > (y_1 z_1)(x_2 z_2),
+\]
+\[
+\frac{x_1 z_1}{x_2 z_2} > \frac{y_1 z_1}{y_2 z_2}.
+\]
+
+2) 若
+\[
+\frac{x_1}{x_2} \sim \frac{y_1}{y_2},
+\]
+则由定理 68 得
+\[
+\frac{x_1}{x_2} \cdot \frac{z_1}{z_2} \sim \frac{y_1}{y_2} \cdot \frac{z_1}{z_2}.
+\]
+
+3) 若
+\[
+\frac{x_1}{x_2} < \frac{y_1}{y_2},
+\]
+则
+\[
+\frac{y_1}{y_2} > \frac{x_1}{x_2},
+\]
+故由 1) 得
+\[
+\frac{y_1}{y_2} \cdot \frac{z_1}{z_2} > \frac{x_1}{x_2} \cdot \frac{z_1}{z_2},
+\]
+\[
+\frac{x_1}{x_2} \cdot \frac{z_1}{z_2} < \frac{y_1}{y_2} \cdot \frac{z_1}{z_2}.
+\]
+\end{proof}
+
+\begin{proposition}
+若 \(\frac{x_1}{x_2} \cdot \frac{z_1}{z_2} > \frac{y_1}{y_2} \cdot \frac{z_1}{z_2}\)、\(\frac{x_1}{x_2} \cdot \frac{z_1}{z_2} \sim \frac{y_1}{y_2} \cdot \frac{z_1}{z_2}\) 或 \(\frac{x_1}{x_2} \cdot \frac{z_1}{z_2} < \frac{y_1}{y_2} \cdot \frac{z_1}{z_2}\)，则分别有
+\[
+\frac{x_1}{x_2} > \frac{y_1}{y_2}, \qquad
+\frac{x_1}{x_2} \sim \frac{y_1}{y_2}, \qquad
+\frac{x_1}{x_2} < \frac{y_1}{y_2}.
+\]
+\end{proposition}
+\begin{proof}
+由定理 72 推出，因为两处的三种情形均互相排斥且穷尽一切可能。
+\end{proof}
+
+\begin{proposition}
+若
+\[
+\frac{x_1}{x_2} > \frac{y_1}{y_2}, \qquad \frac{z_1}{z_2} > \frac{u_1}{u_2},
+\]
+则
+\[
+\frac{x_1}{x_2} \cdot \frac{z_1}{z_2} > \frac{y_1}{y_2} \cdot \frac{u_1}{u_2}.
+\]
+\end{proposition}
+\begin{proof}
+由定理 72 得
+\[
+\frac{x_1}{x_2} \cdot \frac{z_1}{z_2} > \frac{y_1}{y_2} \cdot \frac{z_1}{z_2}
+\]
+以及
+\[
+\frac{y_1}{y_2} \cdot \frac{z_1}{z_2} \sim \frac{z_1}{z_2} \cdot \frac{y_1}{y_2} > \frac{u_1}{u_2} \cdot \frac{y_1}{y_2} \sim \frac{y_1}{y_2} \cdot \frac{u_1}{u_2},
+\]
+故
+\[
+\frac{x_1}{x_2} \cdot \frac{z_1}{z_2} > \frac{y_1}{y_2} \cdot \frac{u_1}{u_2}.
+\]
+\end{proof}
+
+\begin{proposition}
+若
+\[
+\frac{x_1}{x_2} \gtrsim \frac{y_1}{y_2}, \quad \frac{z_1}{z_2} > \frac{u_1}{u_2}
+\qquad\text{或}\qquad
+\frac{x_1}{x_2} > \frac{y_1}{y_2}, \quad \frac{z_1}{z_2} \gtrsim \frac{u_1}{u_2},
+\]
+则
+\[
+\frac{x_1}{x_2} \cdot \frac{z_1}{z_2} > \frac{y_1}{y_2} \cdot \frac{u_1}{u_2}.
+\]
+\end{proposition}
+\begin{proof}
+若假设中出现等价号，由定理 68 与定理 72 证毕；否则由定理 74 证毕。
+\end{proof}
+
+\begin{proposition}
+若
+\[
+\frac{x_1}{x_2} \gtrsim \frac{y_1}{y_2}, \qquad \frac{z_1}{z_2} \gtrsim \frac{u_1}{u_2},
+\]
+则
+\[
+\frac{x_1}{x_2} \cdot \frac{z_1}{z_2} \gtrsim \frac{y_1}{y_2} \cdot \frac{u_1}{u_2}.
+\]
+\end{proposition}
+\begin{proof}
+若假设中出现两个等价号，由定理 68 证毕；否则由定理 75 证毕。
+\end{proof}
+
+\begin{proposition}
+给定 \(\frac{x_1}{x_2}\) 与 \(\frac{y_1}{y_2}\)，等价式
+\[
+\frac{y_1}{y_2} \cdot \frac{u_1}{u_2} \sim \frac{x_1}{x_2}
+\]
+有解 \(\frac{u_1}{u_2}\)。若 \(\frac{u_1}{u_2}\) 与 \(\frac{w_1}{w_2}\) 都是解，则
+\[
+\frac{u_1}{u_2} \sim \frac{w_1}{w_2}.
+\]
+\end{proposition}
+\begin{proof}
+第二个断言直接由定理 73 推出：因为当
+\[
+\frac{y_1}{y_2} \cdot \frac{u_1}{u_2} \sim \frac{x_1}{x_2} \sim \frac{y_1}{y_2} \cdot \frac{w_1}{w_2}
+\]
+时，由该定理即有
+\[
+\frac{u_1}{u_2} \sim \frac{w_1}{w_2}.
+\]
+
+\(\frac{u_1}{u_2}\) 的存在性（第一个断言）证明如下。取
+\[
+u_1 = x_1 y_2, \qquad u_2 = x_2 y_1,
+\]
+则 \(\frac{u_1}{u_2}\) 即为所求之解，因为
+\[
+\frac{y_1}{y_2} \cdot \frac{u_1}{u_2} \sim \frac{y_1}{y_2} \cdot \frac{x_1 y_2}{x_2 y_1} \sim \frac{y_1(x_1 y_2)}{y_2(x_2 y_1)} \sim \frac{x_1(y_1 y_2)}{x_2(y_1 y_2)} \sim \frac{x_1}{x_2}.
+\]
+\end{proof}
+
+\begin{supplement}[补充说明]
+存在性证明中，倒数第二步利用自然数的乘法交换律与结合律（定理 29 与定理 31），最后一步由定理 40 与定理 38 推出。
+\end{supplement}

@@ -1,0 +1,326 @@
+\section{乘法}
+
+\begin{definition}
+若
+\[
+\mathfrak{x} = [\Xi_1, \Xi_2], \quad \mathfrak{y} = [\mathrm{H}_1, \mathrm{H}_2],
+\]
+则
+\[
+\mathfrak{x} \cdot \mathfrak{y} = [\Xi_1 \mathrm{H}_1 - \Xi_2 \mathrm{H}_2, \Xi_1 \mathrm{H}_2 + \Xi_2 \mathrm{H}_1].
+\]
+（\(\cdot\) 读作“乘”；但这个点通常省略不写。）\(\mathfrak{x} \cdot \mathfrak{y}\) 称为 \(\mathfrak{x}\) 与 \(\mathfrak{y}\) 的\textbf{积}，或称将 \(\mathfrak{x}\) 与 \(\mathfrak{y}\) 相乘所得的数。
+\end{definition}
+
+\begin{proposition}[乘法交换律]
+\[
+\mathfrak{x}\mathfrak{y} = \mathfrak{y}\mathfrak{x}.
+\]
+\end{proposition}
+
+\begin{proof}
+\begin{align*}
+[\Xi_1, \Xi_2][\mathrm{H}_1, \mathrm{H}_2]
+&= [\Xi_1 \mathrm{H}_1 - \Xi_2 \mathrm{H}_2, \Xi_1 \mathrm{H}_2 + \Xi_2 \mathrm{H}_1] \\
+&= [\mathrm{H}_1 \Xi_1 - \mathrm{H}_2 \Xi_2, \mathrm{H}_1 \Xi_2 + \mathrm{H}_2 \Xi_1]
+ = [\mathrm{H}_1, \mathrm{H}_2][\Xi_1, \Xi_2]. \qedhere
+\end{align*}
+\end{proof}
+
+\begin{proposition}
+\[
+\mathfrak{x}\mathfrak{y} = \mathfrak{n}
+\]
+当且仅当 \(\mathfrak{x}, \mathfrak{y}\) 两数中至少有一个等于 \(\mathfrak{n}\)。
+\end{proposition}
+
+\begin{proof}
+设
+\[
+\mathfrak{x} = [\Xi_1, \Xi_2], \quad \mathfrak{y} = [\mathrm{H}_1, \mathrm{H}_2].
+\]
+
+1) 由
+\[
+\mathfrak{x} = \mathfrak{n}
+\]
+得
+\[
+\Xi_1 = \Xi_2 = 0,
+\]
+\[
+\mathfrak{x}\mathfrak{y} = [0 \cdot \mathrm{H}_1 - 0 \cdot \mathrm{H}_2, 0 \cdot \mathrm{H}_2 + 0 \cdot \mathrm{H}_1] = [0, 0] = \mathfrak{n}.
+\]
+
+2) 由
+\[
+\mathfrak{y} = \mathfrak{n}
+\]
+及定理 220 与 1) 得
+\[
+\mathfrak{x}\mathfrak{y} = \mathfrak{y}\mathfrak{x} = \mathfrak{n}\mathfrak{x} = \mathfrak{n}.
+\]
+
+3) 今需由
+\[
+\mathfrak{x}\mathfrak{y} = \mathfrak{n}
+\]
+推出
+\[
+\mathfrak{x} = \mathfrak{n} \quad \text{或} \quad \mathfrak{y} = \mathfrak{n}.
+\]
+因此不妨假定
+\[
+\mathfrak{y} \neq \mathfrak{n},
+\]
+即
+\[
+\mathrm{H}_1 \mathrm{H}_1 + \mathrm{H}_2 \mathrm{H}_2 > 0,
+\]
+并证明
+\[
+\mathfrak{x} = \mathfrak{n},
+\]
+即
+\[
+\Xi_1 = \Xi_2 = 0.
+\]
+由假设有
+\[
+\Xi_1 \mathrm{H}_1 - \Xi_2 \mathrm{H}_2 = 0 = \Xi_1 \mathrm{H}_2 + \Xi_2 \mathrm{H}_1,
+\]
+从而
+\begin{align*}
+0 &= (\Xi_1 \mathrm{H}_1 - \Xi_2 \mathrm{H}_2)\mathrm{H}_1 + (\Xi_1 \mathrm{H}_2 + \Xi_2 \mathrm{H}_1)\mathrm{H}_2 \\
+  &= ((\Xi_1 \mathrm{H}_1)\mathrm{H}_1 - (\Xi_2 \mathrm{H}_2)\mathrm{H}_1) + ((\Xi_1 \mathrm{H}_2)\mathrm{H}_2 + (\Xi_2 \mathrm{H}_1)\mathrm{H}_2) \\
+  &= (\Xi_1(\mathrm{H}_1 \mathrm{H}_1) - \Xi_2(\mathrm{H}_2 \mathrm{H}_1)) + (\Xi_1(\mathrm{H}_2 \mathrm{H}_2) + \Xi_2(\mathrm{H}_1 \mathrm{H}_2)) \\
+  &= ((\Xi_1(\mathrm{H}_1 \mathrm{H}_1) - \Xi_2(\mathrm{H}_2 \mathrm{H}_1)) + \Xi_2(\mathrm{H}_1 \mathrm{H}_2)) + \Xi_1(\mathrm{H}_2 \mathrm{H}_2) \\
+  &= \Xi_1(\mathrm{H}_1 \mathrm{H}_1) + \Xi_1(\mathrm{H}_2 \mathrm{H}_2) = \Xi_1(\mathrm{H}_1 \mathrm{H}_1 + \mathrm{H}_2 \mathrm{H}_2),
+\end{align*}
+于是
+\[
+\Xi_1 = 0,
+\]
+\[
+\Xi_2 \mathrm{H}_2 = 0 = \Xi_2 \mathrm{H}_1.
+\]
+由于 \(\mathrm{H}_1\) 与 \(\mathrm{H}_2\) 不全为 \(0\)，故得
+\[
+\Xi_2 = 0. \qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+\[
+\mathfrak{x}\mathfrak{e} = \mathfrak{x}.
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+[\Xi_1, \Xi_2][1, 0] = [\Xi_1 \cdot 1 - \Xi_2 \cdot 0, \Xi_1 \cdot 0 + \Xi_2 \cdot 1] = [\Xi_1, \Xi_2]. \qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+\[
+\mathfrak{x}(-\mathfrak{e}) = -\mathfrak{x}.
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+[\Xi_1, \Xi_2][-1, 0] = [\Xi_1(-1) - \Xi_2 \cdot 0, \Xi_1 \cdot 0 + \Xi_2(-1)] = [-\Xi_1, -\Xi_2]. \qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+\[
+(-\mathfrak{x})\mathfrak{y} = \mathfrak{x}(-\mathfrak{y}) = -(\mathfrak{x}\mathfrak{y}).
+\]
+\end{proposition}
+
+\begin{proof}
+1)
+\begin{align*}
+[-\Xi_1, -\Xi_2][\mathrm{H}_1, \mathrm{H}_2]
+&= [(-\Xi_1)\mathrm{H}_1 - (-\Xi_2)\mathrm{H}_2, (-\Xi_1)\mathrm{H}_2 + (-\Xi_2)\mathrm{H}_1] \\
+&= [-(\Xi_1 \mathrm{H}_1) + \Xi_2 \mathrm{H}_2, -(\Xi_1 \mathrm{H}_2) - \Xi_2 \mathrm{H}_1] \\
+&= [-(\Xi_1 \mathrm{H}_1 - \Xi_2 \mathrm{H}_2), -(\Xi_1 \mathrm{H}_2 + \Xi_2 \mathrm{H}_1)] \\
+&= -([\Xi_1, \Xi_2][\mathrm{H}_1, \mathrm{H}_2]),
+\end{align*}
+故
+\[
+(-\mathfrak{x})\mathfrak{y} = -(\mathfrak{x}\mathfrak{y}).
+\]
+
+2) 由 1) 得
+\[
+\mathfrak{x}(-\mathfrak{y}) = (-\mathfrak{y})\mathfrak{x} = -(\mathfrak{y}\mathfrak{x}) = -(\mathfrak{x}\mathfrak{y}). \qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+\[
+(-\mathfrak{x})(-\mathfrak{y}) = \mathfrak{x}\mathfrak{y}.
+\]
+\end{proposition}
+
+\begin{proof}
+由定理 224 得
+\[
+(-\mathfrak{x})(-\mathfrak{y}) = \mathfrak{x}(-(-\mathfrak{y})) = \mathfrak{x}\mathfrak{y}. \qedhere
+\]
+\end{proof}
+
+\begin{proposition}[乘法结合律]
+\[
+(\mathfrak{x}\mathfrak{y})\mathfrak{z} = \mathfrak{x}(\mathfrak{y}\mathfrak{z}).
+\]
+\end{proposition}
+
+\begin{proof}
+为清晰起见，在本证明中破例采用以下简记：
+\[
+(\Xi + \mathrm{H}) + \mathrm{Z} = \Xi + \mathrm{H} + \mathrm{Z},
+\]
+\[
+(\Xi \mathrm{H})\mathrm{Z} = \Xi \mathrm{H} \mathrm{Z},
+\]
+从而同样有
+\[
+\Xi + (\mathrm{H} + \mathrm{Z}) = \Xi + \mathrm{H} + \mathrm{Z},
+\]
+\[
+\Xi(\mathrm{H} \mathrm{Z}) = \Xi \mathrm{H} \mathrm{Z}.
+\]
+
+设
+\[
+\mathfrak{x} = [\Xi_1, \Xi_2], \quad \mathfrak{y} = [\mathrm{H}_1, \mathrm{H}_2], \quad \mathfrak{z} = [\mathrm{Z}_1, \mathrm{Z}_2].
+\]
+则
+\begin{align*}
+(\mathfrak{x}\mathfrak{y})\mathfrak{z}
+&= [\Xi_1 \mathrm{H}_1 - \Xi_2 \mathrm{H}_2, \Xi_1 \mathrm{H}_2 + \Xi_2 \mathrm{H}_1][\mathrm{Z}_1, \mathrm{Z}_2] \\
+&= [(\Xi_1 \mathrm{H}_1 - \Xi_2 \mathrm{H}_2)\mathrm{Z}_1 - (\Xi_1 \mathrm{H}_2 + \Xi_2 \mathrm{H}_1)\mathrm{Z}_2, \\
+&\qquad (\Xi_1 \mathrm{H}_1 - \Xi_2 \mathrm{H}_2)\mathrm{Z}_2 + (\Xi_1 \mathrm{H}_2 + \Xi_2 \mathrm{H}_1)\mathrm{Z}_1] \\
+&= [(\Xi_1 \mathrm{H}_1 \mathrm{Z}_1 - \Xi_2 \mathrm{H}_2 \mathrm{Z}_1) - (\Xi_1 \mathrm{H}_2 \mathrm{Z}_2 + \Xi_2 \mathrm{H}_1 \mathrm{Z}_2), \\
+&\qquad (\Xi_1 \mathrm{H}_1 \mathrm{Z}_2 - \Xi_2 \mathrm{H}_2 \mathrm{Z}_2) + (\Xi_1 \mathrm{H}_2 \mathrm{Z}_1 + \Xi_2 \mathrm{H}_1 \mathrm{Z}_1)] \\
+&= [(\Xi_1 \mathrm{H}_1 \mathrm{Z}_1 + (-(\Xi_2 \mathrm{H}_2 \mathrm{Z}_1))) + (-(\Xi_1 \mathrm{H}_2 \mathrm{Z}_2 + \Xi_2 \mathrm{H}_1 \mathrm{Z}_2)), \\
+&\qquad (\Xi_1 \mathrm{H}_2 \mathrm{Z}_1 + \Xi_2 \mathrm{H}_1 \mathrm{Z}_1) + (\Xi_1 \mathrm{H}_1 \mathrm{Z}_2 + (-(\Xi_2 \mathrm{H}_2 \mathrm{Z}_2)))] \\
+&= [\Xi_1 \mathrm{H}_1 \mathrm{Z}_1 - (\Xi_2 \mathrm{H}_2 \mathrm{Z}_1 + \Xi_1 \mathrm{H}_2 \mathrm{Z}_2 + \Xi_2 \mathrm{H}_1 \mathrm{Z}_2), \\
+&\qquad (\Xi_1 \mathrm{H}_2 \mathrm{Z}_1 + \Xi_2 \mathrm{H}_1 \mathrm{Z}_1 + \Xi_1 \mathrm{H}_1 \mathrm{Z}_2) - \Xi_2 \mathrm{H}_2 \mathrm{Z}_2].
+\end{align*}
+因为
+\[
+\mathfrak{x}(\mathfrak{y}\mathfrak{z}) = (\mathfrak{y}\mathfrak{z})\mathfrak{x},
+\]
+故将字母轮换（以 \(\mathrm{H}\) 代 \(\Xi\)，以 \(\mathrm{Z}\) 代 \(\mathrm{H}\)，以 \(\Xi\) 代 \(\mathrm{Z}\)）即得
+\begin{align*}
+\mathfrak{x}(\mathfrak{y}\mathfrak{z})
+&= [\mathrm{H}_1 \mathrm{Z}_1 \Xi_1 - (\mathrm{H}_2 \mathrm{Z}_2 \Xi_1 + \mathrm{H}_1 \mathrm{Z}_2 \Xi_2 + \mathrm{H}_2 \mathrm{Z}_1 \Xi_2), \\
+&\qquad (\mathrm{H}_1 \mathrm{Z}_2 \Xi_1 + \mathrm{H}_2 \mathrm{Z}_1 \Xi_1 + \mathrm{H}_1 \mathrm{Z}_1 \Xi_2) - \mathrm{H}_2 \mathrm{Z}_2 \Xi_2].
+\end{align*}
+由于
+\[
+\Xi \mathrm{H} \mathrm{Z} = \Xi(\mathrm{H} \mathrm{Z}) = (\mathrm{H} \mathrm{Z})\Xi = \mathrm{H} \mathrm{Z} \Xi,
+\]
+\[
+\Xi + \mathrm{H} + \mathrm{Z} = \Xi + (\mathrm{H} + \mathrm{Z}) = (\mathrm{H} + \mathrm{Z}) + \Xi = \mathrm{H} + \mathrm{Z} + \Xi,
+\]
+对照上面算出的两个表达式即看出
+\[
+(\mathfrak{x}\mathfrak{y})\mathfrak{z} = \mathfrak{x}(\mathfrak{y}\mathfrak{z}). \qedhere
+\]
+\end{proof}
+
+\begin{proposition}[分配律]
+\[
+\mathfrak{x}(\mathfrak{y} + \mathfrak{z}) = \mathfrak{x}\mathfrak{y} + \mathfrak{x}\mathfrak{z}.
+\]
+\end{proposition}
+
+\begin{proof}
+\begin{align*}
+[\Xi_1, \Xi_2]([\mathrm{H}_1, \mathrm{H}_2] + [\mathrm{Z}_1, \mathrm{Z}_2])
+&= [\Xi_1, \Xi_2][\mathrm{H}_1 + \mathrm{Z}_1, \mathrm{H}_2 + \mathrm{Z}_2] \\
+&= [\Xi_1(\mathrm{H}_1 + \mathrm{Z}_1) - \Xi_2(\mathrm{H}_2 + \mathrm{Z}_2), \Xi_1(\mathrm{H}_2 + \mathrm{Z}_2) + \Xi_2(\mathrm{H}_1 + \mathrm{Z}_1)] \\
+&= [(\Xi_1 \mathrm{H}_1 + \Xi_1 \mathrm{Z}_1) + (-(\Xi_2 \mathrm{H}_2) + (-(\Xi_2 \mathrm{Z}_2))), \\
+&\qquad (\Xi_1 \mathrm{H}_2 + \Xi_1 \mathrm{Z}_2) + (\Xi_2 \mathrm{H}_1 + \Xi_2 \mathrm{Z}_1)] \\
+&= [(\Xi_1 \mathrm{H}_1 - \Xi_2 \mathrm{H}_2) + (\Xi_1 \mathrm{Z}_1 - \Xi_2 \mathrm{Z}_2), \\
+&\qquad (\Xi_1 \mathrm{H}_2 + \Xi_2 \mathrm{H}_1) + (\Xi_1 \mathrm{Z}_2 + \Xi_2 \mathrm{Z}_1)] \\
+&= [\Xi_1 \mathrm{H}_1 - \Xi_2 \mathrm{H}_2, \Xi_1 \mathrm{H}_2 + \Xi_2 \mathrm{H}_1] + [\Xi_1 \mathrm{Z}_1 - \Xi_2 \mathrm{Z}_2, \Xi_1 \mathrm{Z}_2 + \Xi_2 \mathrm{Z}_1] \\
+&= [\Xi_1, \Xi_2][\mathrm{H}_1, \mathrm{H}_2] + [\Xi_1, \Xi_2][\mathrm{Z}_1, \mathrm{Z}_2]. \qedhere
+\end{align*}
+\end{proof}
+
+\begin{proposition}
+\[
+\mathfrak{x}(\mathfrak{y} - \mathfrak{z}) = \mathfrak{x}\mathfrak{y} - \mathfrak{x}\mathfrak{z}.
+\]
+\end{proposition}
+
+\begin{proof}
+\[
+\mathfrak{x}(\mathfrak{y} - \mathfrak{z})
+= \mathfrak{x}(\mathfrak{y} + (-\mathfrak{z}))
+= \mathfrak{x}\mathfrak{y} + \mathfrak{x}(-\mathfrak{z})
+= \mathfrak{x}\mathfrak{y} + (-(\mathfrak{x}\mathfrak{z}))
+= \mathfrak{x}\mathfrak{y} - \mathfrak{x}\mathfrak{z}. \qedhere
+\]
+\end{proof}
+
+\begin{proposition}
+方程
+\[
+\mathfrak{y}\mathfrak{u} = \mathfrak{x},
+\]
+其中 \(\mathfrak{x}, \mathfrak{y}\) 给定且
+\[
+\mathfrak{y} \neq \mathfrak{n},
+\]
+恰有一个解 \(\mathfrak{u}\)。
+\end{proposition}
+
+\begin{proof}
+1) 至多有一个解；因为由
+\[
+\mathfrak{y}\mathfrak{u}_1 = \mathfrak{x} = \mathfrak{y}\mathfrak{u}_2
+\]
+推出
+\[
+\mathfrak{n} = \mathfrak{y}\mathfrak{u}_1 - \mathfrak{y}\mathfrak{u}_2 = \mathfrak{y}(\mathfrak{u}_1 - \mathfrak{u}_2),
+\]
+从而由定理 221 得
+\[
+\mathfrak{n} = \mathfrak{u}_1 - \mathfrak{u}_2,
+\]
+\[
+\mathfrak{u}_1 = \mathfrak{u}_2.
+\]
+
+2) 若
+\[
+\mathfrak{y} = [\mathrm{H}_1, \mathrm{H}_2],
+\]
+则
+\[
+\mathrm{H} = \mathrm{H}_1 \mathrm{H}_1 + \mathrm{H}_2 \mathrm{H}_2 > 0,
+\]
+且
+\[
+\mathfrak{u} = \left[\frac{\mathrm{H}_1}{\mathrm{H}}, -\frac{\mathrm{H}_2}{\mathrm{H}}\right]\mathfrak{x}
+\]
+是一个解，因为
+\begin{align*}
+\mathfrak{y}\mathfrak{u}
+&= \left([\mathrm{H}_1, \mathrm{H}_2]\left[\frac{\mathrm{H}_1}{\mathrm{H}}, -\frac{\mathrm{H}_2}{\mathrm{H}}\right]\right)\mathfrak{x}
+ = \left[\frac{\mathrm{H}_1 \mathrm{H}_1 + \mathrm{H}_2 \mathrm{H}_2}{\mathrm{H}}, \frac{-(\mathrm{H}_1 \mathrm{H}_2) + \mathrm{H}_2 \mathrm{H}_1}{\mathrm{H}}\right]\mathfrak{x} \\
+&= [1, 0]\mathfrak{x} = \mathfrak{e}\mathfrak{x} = \mathfrak{x}. \qedhere
+\end{align*}
+\end{proof}
+
+\begin{definition}
+定理 229 中的 \(\mathfrak{u}\) 称为 \(\dfrac{\mathfrak{x}}{\mathfrak{y}}\)（读作“\(\mathfrak{x}\) 除以 \(\mathfrak{y}\)”）。\(\dfrac{\mathfrak{x}}{\mathfrak{y}}\) 也称为 \(\mathfrak{x}\) 除以 \(\mathfrak{y}\) 的\textbf{商}，或称将 \(\mathfrak{x}\) 除以 \(\mathfrak{y}\) 所得的数。
+\end{definition}

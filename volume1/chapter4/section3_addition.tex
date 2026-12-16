@@ -1,0 +1,533 @@
+\section{加法}
+
+\begin{definition}
+\[
+\Xi + \mathrm{H} =
+\begin{cases}
+-\bigl(\lvert \Xi \rvert + \lvert \mathrm{H} \rvert\bigr), & \text{若 } \Xi < 0,\ \mathrm{H} < 0; \\
+\left.\begin{array}{@{}l@{}}
+\lvert \Xi \rvert - \lvert \mathrm{H} \rvert \\
+0 \\
+-\bigl(\lvert \mathrm{H} \rvert - \lvert \Xi \rvert\bigr)
+\end{array}\right\}, & \text{若 } \Xi > 0,\ \mathrm{H} < 0,\ \begin{cases}
+\lvert \Xi \rvert > \lvert \mathrm{H} \rvert; \\
+\lvert \Xi \rvert = \lvert \mathrm{H} \rvert; \\
+\lvert \Xi \rvert < \lvert \mathrm{H} \rvert;
+\end{cases} \\
+\mathrm{H} + \Xi, & \text{若 } \Xi < 0,\ \mathrm{H} > 0; \\
+\mathrm{H}, & \text{若 } \Xi = 0; \\
+\Xi, & \text{若 } \mathrm{H} = 0.
+\end{cases}
+\]
+（\(+\) 读作“加”。）\(\Xi + \mathrm{H}\) 称为 \(\Xi\) 与 \(\mathrm{H}\) 的\textbf{和}，或称将 \(\mathrm{H}\) 加于 \(\Xi\) 所得的数。
+\end{definition}
+
+在这一定义中应注意：
+
+(1) 对于 \(\Xi > 0,\ \mathrm{H} > 0\)，我们由定义 34 已经有了 \(\Xi + \mathrm{H}\) 的概念。
+
+(2) 该概念在定义 52 中也已被用到。
+
+(3) 定义的第三种情形用到了第二种情形中和的概念。
+
+(4) 第四种情形与第五种情形在 \(\Xi = \mathrm{H} = 0\) 时重叠；但此时定义为 \(\Xi + \mathrm{H}\) 的数是同一个数（即 \(0\)）。
+
+\begin{proposition}[加法交换律]
+\[
+\Xi + \mathrm{H} = \mathrm{H} + \Xi.
+\]
+\end{proposition}
+
+\begin{proof}
+当 \(\Xi = 0\) 时，两边均为 \(\mathrm{H}\)；当 \(\mathrm{H} = 0\) 时，两边均为 \(\Xi\)。
+
+当 \(\Xi > 0,\ \mathrm{H} > 0\) 时，这就是原有的定理 130。
+
+当 \(\Xi < 0,\ \mathrm{H} < 0\) 时，由定理 130 得
+\[
+\Xi + \mathrm{H} = -\bigl(\lvert \Xi \rvert + \lvert \mathrm{H} \rvert\bigr)
+= -\bigl(\lvert \mathrm{H} \rvert + \lvert \Xi \rvert\bigr) = \mathrm{H} + \Xi.
+\]
+
+当 \(\Xi < 0,\ \mathrm{H} > 0\) 时，命题本身正是定义。
+
+当 \(\Xi > 0,\ \mathrm{H} < 0\) 时，由前一情形有
+\[
+\mathrm{H} + \Xi = \Xi + \mathrm{H},
+\]
+因此
+\[
+\Xi + \mathrm{H} = \mathrm{H} + \Xi.
+\]
+\end{proof}
+
+\begin{definition}
+\[
+-\Xi =
+\begin{cases}
+0, & \text{若 } \Xi = 0,\\
+\lvert \Xi \rvert, & \text{若 } \Xi < 0.
+\end{cases}
+\]
+（\(-\) 读作“负”。）
+\end{definition}
+
+注意，对于 \(\Xi > 0\)，我们由定义 43 已经有了 \(-\Xi\) 的概念。
+
+\begin{proposition}
+若
+\[
+\Xi > 0 \quad \text{或} \quad \Xi = 0 \quad \text{或} \quad \Xi < 0,
+\]
+则分别有
+\[
+-\Xi < 0 \quad \text{或} \quad -\Xi = 0 \quad \text{或} \quad -\Xi > 0,
+\]
+反之亦然。
+\end{proposition}
+
+\begin{proof}
+由定义 43 与定义 53 即得。
+\end{proof}
+
+\begin{proposition}
+\(-(-\Xi) = \Xi\)。
+\end{proposition}
+
+\begin{proof}
+由定义 43、定义 44 与定义 53 即得。
+\end{proof}
+
+\begin{proposition}
+\(\lvert -\Xi \rvert = \lvert \Xi \rvert\)。
+\end{proposition}
+
+\begin{proof}
+由定义 43、定义 44 与定义 53 即得。
+\end{proof}
+
+\begin{proposition}
+\(\Xi + (-\Xi) = 0\)。
+\end{proposition}
+
+\begin{proof}
+由定义 52、定义 53 与定理 178 即得。
+\end{proof}
+
+\begin{proposition}
+\(-(\Xi + \mathrm{H}) = -\Xi + (-\mathrm{H})\)。
+\end{proposition}
+
+\begin{proof}
+由定理 175 得
+\[
+-(\Xi + \mathrm{H}) = -(\mathrm{H} + \Xi)
+\]
+及
+\[
+-\Xi + (-\mathrm{H}) = -\mathrm{H} + (-\Xi);
+\]
+因此不妨设
+\[
+\Xi \ge \mathrm{H},
+\]
+因为在 \(\Xi \ge \mathrm{H}\) 与 \(\mathrm{H} \ge \Xi\) 中至少有一个成立，且由
+\[
+-(\mathrm{H} + \Xi) = -\mathrm{H} + (-\Xi)
+\]
+即推出
+\[
+-(\Xi + \mathrm{H}) = -\Xi + (-\mathrm{H}).
+\]
+
+于是设 \(\Xi \ge \mathrm{H}\)。
+
+(1) 若 \(\Xi > 0,\ \mathrm{H} > 0\)，则
+\[
+-\Xi + (-\mathrm{H}) = -(\Xi + \mathrm{H}).
+\]
+
+(2) 若 \(\Xi > 0,\ \mathrm{H} = 0\)，则
+\[
+-\Xi + (-\mathrm{H}) = -\Xi + 0 = -\Xi = -(\Xi + 0) = -(\Xi + \mathrm{H}).
+\]
+
+(3) 若 \(\Xi > 0,\ \mathrm{H} < 0\)，则：
+
+或者 \(\Xi > \lvert \mathrm{H} \rvert\)，从而
+\[
+\Xi + \mathrm{H} = \Xi - \lvert \mathrm{H} \rvert, \qquad
+-\Xi + (-\mathrm{H}) = -\Xi + \lvert \mathrm{H} \rvert = -(\Xi - \lvert \mathrm{H} \rvert) = -(\Xi + \mathrm{H});
+\]
+
+或者 \(\Xi = \lvert \mathrm{H} \rvert\)，从而
+\[
+\Xi + \mathrm{H} = 0, \qquad
+-\Xi + (-\mathrm{H}) = -\Xi + \lvert \mathrm{H} \rvert = 0 = -(\Xi + \mathrm{H});
+\]
+
+或者 \(\Xi < \lvert \mathrm{H} \rvert\)，从而
+\[
+\Xi + \mathrm{H} = -(\lvert \mathrm{H} \rvert - \Xi), \qquad
+-\Xi + (-\mathrm{H}) = -\Xi + \lvert \mathrm{H} \rvert = \lvert \mathrm{H} \rvert - \Xi = -(\Xi + \mathrm{H}).
+\]
+
+(4) 若 \(\Xi = 0\)，则
+\[
+-\Xi + (-\mathrm{H}) = 0 + (-\mathrm{H}) = -\mathrm{H} = -(0 + \mathrm{H}) = -(\Xi + \mathrm{H}).
+\]
+
+(5) 若 \(\Xi < 0\)，则 \(\mathrm{H} < 0\)，且
+\[
+\Xi + \mathrm{H} = -\bigl(\lvert \Xi \rvert + \lvert \mathrm{H} \rvert\bigr), \qquad
+-\Xi + (-\mathrm{H}) = \lvert \Xi \rvert + \lvert \mathrm{H} \rvert = -(\Xi + \mathrm{H}).
+\]
+\end{proof}
+
+\begin{definition}
+\(\Xi - \mathrm{H} = \Xi + (-\mathrm{H})\)。（\(-\) 读作“减”。）\(\Xi - \mathrm{H}\) 称为\textbf{差} \(\Xi\) 减 \(\mathrm{H}\)，或称从 \(\Xi\) 减去 \(\mathrm{H}\) 所得的数。
+\end{definition}
+
+注意，对于 \(\Xi > \mathrm{H} > 0\)，定义 54（理应如此地）与原有的定义 35 一致；因为此时
+\[
+\Xi > 0, \quad -\mathrm{H} < 0, \quad \lvert \Xi \rvert > \lvert -\mathrm{H} \rvert, \quad
+\Xi + (-\mathrm{H}) = \lvert \Xi \rvert - \lvert -\mathrm{H} \rvert = \Xi - \mathrm{H}.
+\]
+
+\begin{proposition}
+\(-(\Xi - \mathrm{H}) = \mathrm{H} - \Xi\)。
+\end{proposition}
+
+\begin{proof}
+由定理 180 与定理 177 得
+\[
+-(\Xi - \mathrm{H}) = -(\Xi + (-\mathrm{H})) = -\Xi + (-(-\mathrm{H})) = -\Xi + \mathrm{H} = \mathrm{H} + (-\Xi) = \mathrm{H} - \Xi.
+\]
+\end{proof}
+
+\begin{proposition}
+由
+\[
+\Xi - \mathrm{H} > 0 \quad \text{或} \quad \Xi - \mathrm{H} = 0 \quad \text{或} \quad \Xi - \mathrm{H} < 0
+\]
+分别推出
+\[
+\Xi > \mathrm{H} \quad \text{或} \quad \Xi = \mathrm{H} \quad \text{或} \quad \Xi < \mathrm{H},
+\]
+反之亦然。
+\end{proposition}
+
+\begin{proof}
+由于 \(-\mathrm{H}\) 同样是任意实数，故可用 \(-\mathrm{H}\) 代替 \(\mathrm{H}\)，从而只需证明
+\[
+\Xi + \mathrm{H} > 0 \quad \text{或} \quad \Xi + \mathrm{H} = 0 \quad \text{或} \quad \Xi + \mathrm{H} < 0
+\]
+与
+\[
+\Xi > -\mathrm{H} \quad \text{或} \quad \Xi = -\mathrm{H} \quad \text{或} \quad \Xi < -\mathrm{H}
+\]
+的三种情形一一对应。
+
+事实上，当 \(\Xi = 0\) 或 \(\mathrm{H} = 0\) 时，结论显然；其余情形中，在 \(\Xi > 0,\ \mathrm{H} > 0\) 以及定义 52 的前三种情形（其中将第三种情形再细分为
+\[
+\lvert \mathrm{H} \rvert > \lvert \Xi \rvert, \qquad \lvert \mathrm{H} \rvert = \lvert \Xi \rvert, \qquad \lvert \mathrm{H} \rvert < \lvert \Xi \rvert
+\]
+三个子情形）下，上述两组关系中分别依次成立符号
+\[
+>, \quad <, \quad >, \quad =, \quad <, \quad >, \quad =, \quad <.
+\]
+\end{proof}
+
+\begin{proposition}
+由
+\[
+\Xi > \mathrm{H} \quad \text{或} \quad \Xi = \mathrm{H} \quad \text{或} \quad \Xi < \mathrm{H}
+\]
+分别推出
+\[
+-\Xi < -\mathrm{H} \quad \text{或} \quad -\Xi = -\mathrm{H} \quad \text{或} \quad -\Xi > -\mathrm{H},
+\]
+反之亦然。
+\end{proposition}
+
+\begin{proof}
+由定理 182，前者分别对应于情形
+\[
+\Xi - \mathrm{H} > 0 \quad \text{或} \quad \Xi - \mathrm{H} = 0 \quad \text{或} \quad \Xi - \mathrm{H} < 0,
+\]
+后者分别对应于情形
+\[
+-\mathrm{H} - (-\Xi) > 0 \quad \text{或} \quad -\mathrm{H} - (-\Xi) = 0 \quad \text{或} \quad -\mathrm{H} - (-\Xi) < 0;
+\]
+因此等式
+\[
+-\mathrm{H} - (-\Xi) = -\mathrm{H} + (-(-\Xi)) = -\mathrm{H} + \Xi = \Xi + (-\mathrm{H}) = \Xi - \mathrm{H}
+\]
+就证明了一切。
+\end{proof}
+
+\begin{proposition}
+每一个实数都可表示为两个正数之差。
+\end{proposition}
+
+\begin{proof}
+(1) 若 \(\Xi > 0\)，则 \(\Xi = (\Xi + 1) - 1\)。
+
+(2) 若 \(\Xi = 0\)，则 \(\Xi = 1 - 1\)。
+
+(3) 若 \(\Xi < 0\)，则
+\[
+-\Xi = \lvert \Xi \rvert = (\lvert \Xi \rvert + 1) - 1,
+\]
+从而
+\[
+\Xi = -\bigl((\lvert \Xi \rvert + 1) - 1\bigr) = 1 - (\lvert \Xi \rvert + 1).
+\]
+\end{proof}
+
+\begin{proposition}
+由
+\[
+\Xi = \xi_1 - \xi_2, \qquad \mathrm{H} = \eta_1 - \eta_2
+\]
+推出
+\[
+\Xi + \mathrm{H} = (\xi_1 + \eta_1) - (\xi_2 + \eta_2).
+\]
+\end{proposition}
+
+\begin{proof}
+(1) 设 \(\Xi > 0,\ \mathrm{H} > 0\)。由于\footnote{下式首次出现四个小写希腊字母：\(\alpha\) 对应英文字母 a，古希腊语 \grk{ἄλφα}（古典阿提卡音 IPA：\ipa{[ˈalpʰa]}），英文名 alpha \ipa{/ˈælfə/}；\(\beta\) 对应 b，古希腊语 \grk{βῆτα}（\ipa{[bɛ̂ːta]}），英文名 beta（英 \ipa{/ˈbiːtə/}，美 \ipa{/ˈbeɪtə/}）；\(\gamma\) 对应 g，古希腊语 \grk{γάμμα}（\ipa{[ˈɡamma]}），英文名 gamma \ipa{/ˈɡæmə/}；\(\delta\) 对应 d，古希腊语 \grk{δέλτα}（\ipa{[ˈdelta]}），英文名 delta \ipa{/ˈdɛltə/}。}
+\[
+\begin{aligned}
+(\alpha + \beta) + (\gamma + \delta)
+&= (\alpha + \beta) + (\delta + \gamma)
+= ((\alpha + \beta) + \delta) + \gamma \\
+&= \gamma + (\alpha + (\beta + \delta))
+= (\gamma + \alpha) + (\beta + \delta),
+\end{aligned}
+\]
+故有
+\[
+(\Xi + \mathrm{H}) + (\xi_2 + \eta_2) = (\Xi + \xi_2) + (\mathrm{H} + \eta_2) = \xi_1 + \eta_1,
+\]
+从而命题成立。
+
+(2) 设 \(\Xi < 0,\ \mathrm{H} < 0\)。则由定理 181 得
+\[
+\xi_2 - \xi_1 = -\Xi > 0, \qquad \eta_2 - \eta_1 = -\mathrm{H} > 0,
+\]
+于是由 (1) 得
+\[
+-\Xi + (-\mathrm{H}) = (\xi_2 + \eta_2) - (\xi_1 + \eta_1),
+\]
+从而
+\[
+\Xi + \mathrm{H} = -\bigl(-\Xi + (-\mathrm{H})\bigr) = (\xi_1 + \eta_1) - (\xi_2 + \eta_2).
+\]
+
+(3) 设 \(\Xi > 0,\ \mathrm{H} < 0\)，于是 \(\xi_1 - \xi_2 > 0,\ \eta_2 - \eta_1 > 0\)。
+
+\quad (A) 若 \(\Xi > \lvert \mathrm{H} \rvert\)，则 \(\xi_1 - \xi_2 > \eta_2 - \eta_1\)，于是
+\[
+\begin{aligned}
+\xi_1 + \eta_1
+&= ((\xi_1 - \xi_2) + \xi_2) + \eta_1
+= (\xi_1 - \xi_2) + (\xi_2 + \eta_1)
+= (\xi_2 + \eta_1) + (\xi_1 - \xi_2) \\
+&= (\xi_2 + \eta_1) + \bigl((\eta_2 - \eta_1) + ((\xi_1 - \xi_2) - (\eta_2 - \eta_1))\bigr) \\
+&= \bigl((\xi_2 + \eta_1) + (\eta_2 - \eta_1)\bigr) + \bigl((\xi_1 - \xi_2) - (\eta_2 - \eta_1)\bigr) \\
+&= \bigl(\xi_2 + (\eta_1 + (\eta_2 - \eta_1))\bigr) + \bigl((\xi_1 - \xi_2) - (\eta_2 - \eta_1)\bigr) \\
+&= (\xi_2 + \eta_2) + \bigl((\xi_1 - \xi_2) - (\eta_2 - \eta_1)\bigr),
+\end{aligned}
+\]
+故
+\[
+(\xi_1 + \eta_1) - (\xi_2 + \eta_2) = (\xi_1 - \xi_2) - (\eta_2 - \eta_1) = \Xi - \lvert \mathrm{H} \rvert = \Xi + \mathrm{H}.
+\]
+
+\quad (B) 若 \(\Xi < \lvert \mathrm{H} \rvert\)，则由 (A) 得
+\[
+\begin{aligned}
+\Xi + \mathrm{H}
+&= -\bigl(-\mathrm{H} + (-\Xi)\bigr)
+= -\bigl((\eta_2 - \eta_1) + (\xi_2 - \xi_1)\bigr) \\
+&= -\bigl((\eta_2 + \xi_2) - (\eta_1 + \xi_1)\bigr)
+= (\eta_1 + \xi_1) - (\eta_2 + \xi_2) \\
+&= (\xi_1 + \eta_1) - (\xi_2 + \eta_2).
+\end{aligned}
+\]
+
+\quad (C) 若 \(\Xi = \lvert \mathrm{H} \rvert\)，从而 \(\xi_1 - \xi_2 = \eta_2 - \eta_1\)，则
+\[
+\xi_1 = \xi_2 + (\eta_2 - \eta_1), \qquad
+\xi_1 + \eta_1 = \xi_2 + \eta_2,
+\]
+从而
+\[
+\Xi + \mathrm{H} = 0 = (\xi_1 + \eta_1) - (\xi_2 + \eta_2).
+\]
+
+(4) 设 \(\Xi < 0,\ \mathrm{H} > 0\)。则由 (3) 得
+\[
+\Xi + \mathrm{H} = \mathrm{H} + \Xi = (\eta_1 + \xi_1) - (\eta_2 + \xi_2) = (\xi_1 + \eta_1) - (\xi_2 + \eta_2).
+\]
+
+(5) 设 \(\Xi = 0\)。则 \(\xi_1 = \xi_2\)，且 \(\Xi + \mathrm{H} = \mathrm{H}\)。
+
+\quad (a) 当 \(\eta_1 > \eta_2\) 时，有
+\[
+(\eta_1 - \eta_2) + (\xi_1 + \eta_2) = ((\eta_1 - \eta_2) + \eta_2) + \xi_1 = \eta_1 + \xi_1 = \xi_1 + \eta_1,
+\]
+故
+\[
+\mathrm{H} = \eta_1 - \eta_2 = (\xi_1 + \eta_1) - (\xi_1 + \eta_2) = (\xi_1 + \eta_1) - (\xi_2 + \eta_2).
+\]
+
+\quad (b) 当 \(\eta_1 = \eta_2\) 时，有
+\[
+\mathrm{H} = 0 = (\xi_1 + \eta_1) - (\xi_1 + \eta_2) = (\xi_1 + \eta_1) - (\xi_2 + \eta_2).
+\]
+
+\quad (c) 当 \(\eta_1 < \eta_2\) 时，由 (a) 得
+\[
+\mathrm{H} = -(-\mathrm{H}) = -\bigl((\xi_1 + \eta_2) - (\xi_1 + \eta_1)\bigr) = (\xi_1 + \eta_1) - (\xi_1 + \eta_2) = (\xi_1 + \eta_1) - (\xi_2 + \eta_2).
+\]
+
+(6) 设 \(\mathrm{H} = 0\)。则由 (5) 得
+\[
+\Xi + \mathrm{H} = \mathrm{H} + \Xi = (\eta_1 + \xi_1) - (\eta_2 + \xi_2) = (\xi_1 + \eta_1) - (\xi_2 + \eta_2).
+\]
+\end{proof}
+
+\begin{proposition}[加法结合律]
+\[
+(\Xi + \mathrm{H}) + \mathrm{Z} = \Xi + (\mathrm{H} + \mathrm{Z}).
+\]
+\end{proposition}
+
+\begin{proof}
+由定理 184，可设
+\[
+\Xi = \xi_1 - \xi_2, \qquad \mathrm{H} = \eta_1 - \eta_2, \qquad \mathrm{Z} = \zeta_1 - \zeta_2.
+\]
+于是由定理 185 得
+\[
+\begin{aligned}
+(\Xi + \mathrm{H}) + \mathrm{Z}
+&= \bigl((\xi_1 + \eta_1) - (\xi_2 + \eta_2)\bigr) + (\zeta_1 - \zeta_2) \\
+&= \bigl((\xi_1 + \eta_1) + \zeta_1\bigr) - \bigl((\xi_2 + \eta_2) + \zeta_2\bigr) \\
+&= \bigl(\xi_1 + (\eta_1 + \zeta_1)\bigr) - \bigl(\xi_2 + (\eta_2 + \zeta_2)\bigr) \\
+&= (\xi_1 - \xi_2) + \bigl((\eta_1 + \zeta_1) - (\eta_2 + \zeta_2)\bigr)
+= \Xi + (\mathrm{H} + \mathrm{Z}).
+\end{aligned}
+\]
+\end{proof}
+
+\begin{proposition}
+对于给定的 \(\Xi\)、\(\mathrm{H}\)，方程
+\[
+\mathrm{H} + \Upsilon\footnotemark = \Xi
+\]
+\footnotetext{\(\Upsilon\) 为大写希腊字母，对应小写为 \(\upsilon\)（注意与拉丁字母 Y 区分；对应英文字母 U/Y）。古希腊语古典时期字母名 \grk{ὖ}（IPA：\ipa{[ŷː]}），后世称 \grk{ὖ ψιλόν}（IPA：\ipa{[yː psiˈlon]}）；英文字母名 Upsilon，英文读音（IPA）：英 \ipa{/ʌpˈsaɪlən/} 或 \ipa{/ˈjuːpsɪlɒn/}，美 \ipa{/ˈʊpsɪlɑːn/} 或 \ipa{/ˈjuːpsɪlɑːn/}。}%
+恰有一个解 \(\Upsilon\)，即
+\[
+\Upsilon = \Xi - \mathrm{H}.
+\]
+\end{proposition}
+
+\begin{proof}
+(1) \(\Upsilon = \Xi - \mathrm{H}\) 是一个解，因为由定理 186 得
+\[
+\mathrm{H} + (\Xi - \mathrm{H}) = (\Xi - \mathrm{H}) + \mathrm{H} = \bigl(\Xi + (-\mathrm{H})\bigr) + \mathrm{H} = \Xi + (-\mathrm{H} + \mathrm{H}) = \Xi + 0 = \Xi.
+\]
+
+(2) 由 \(\mathrm{H} + \Upsilon = \Xi\) 推出
+\[
+\Xi - \mathrm{H} = \Xi + (-\mathrm{H}) = -\mathrm{H} + \Xi = -\mathrm{H} + (\mathrm{H} + \Upsilon) = (-\mathrm{H} + \mathrm{H}) + \Upsilon = 0 + \Upsilon = \Upsilon.
+\]
+\end{proof}
+
+\begin{proposition}
+\[
+\Xi + \mathrm{Z} > \mathrm{H} + \mathrm{Z} \quad \text{或} \quad \Xi + \mathrm{Z} = \mathrm{H} + \mathrm{Z} \quad \text{或} \quad \Xi + \mathrm{Z} < \mathrm{H} + \mathrm{Z},
+\]
+分别视
+\[
+\Xi > \mathrm{H} \quad \text{或} \quad \Xi = \mathrm{H} \quad \text{或} \quad \Xi < \mathrm{H}
+\]
+而定。
+\end{proposition}
+
+\begin{proof}
+由定理 182，前者分别对应于
+\[
+(\Xi + \mathrm{Z}) - (\mathrm{H} + \mathrm{Z}) > 0 \quad \text{或} \quad (\Xi + \mathrm{Z}) - (\mathrm{H} + \mathrm{Z}) = 0 \quad \text{或} \quad (\Xi + \mathrm{Z}) - (\mathrm{H} + \mathrm{Z}) < 0;
+\]
+后者分别对应于
+\[
+\Xi - \mathrm{H} > 0 \quad \text{或} \quad \Xi - \mathrm{H} = 0 \quad \text{或} \quad \Xi - \mathrm{H} < 0.
+\]
+由
+\[
+(\Xi + \mathrm{Z}) - (\mathrm{H} + \mathrm{Z})
+= (\Xi + \mathrm{Z}) + \bigl(-\mathrm{Z} + (-\mathrm{H})\bigr)
+= \bigl(\Xi + (\mathrm{Z} + (-\mathrm{Z}))\bigr) + (-\mathrm{H})
+= \Xi + (-\mathrm{H})
+= \Xi - \mathrm{H}
+\]
+即得所求命题。
+\end{proof}
+
+\begin{proposition}
+由
+\[
+\Xi > \mathrm{H}, \qquad \mathrm{Z} > \Upsilon
+\]
+推出
+\[
+\Xi + \mathrm{Z} > \mathrm{H} + \Upsilon.
+\]
+\end{proposition}
+
+\begin{proof}
+由定理 188 得
+\[
+\Xi + \mathrm{Z} > \mathrm{H} + \mathrm{Z}
+\]
+以及
+\[
+\mathrm{H} + \mathrm{Z} = \mathrm{Z} + \mathrm{H} > \Upsilon + \mathrm{H} = \mathrm{H} + \Upsilon,
+\]
+故 \(\Xi + \mathrm{Z} > \mathrm{H} + \Upsilon\)。
+\end{proof}
+
+\begin{proposition}
+由
+\[
+\Xi \ge \mathrm{H},\ \mathrm{Z} > \Upsilon \qquad \text{或} \qquad \Xi > \mathrm{H},\ \mathrm{Z} \ge \Upsilon
+\]
+推出
+\[
+\Xi + \mathrm{Z} > \mathrm{H} + \Upsilon.
+\]
+\end{proposition}
+
+\begin{proof}
+条件中含等号的情形由定理 188 解决，其余情形由定理 189 解决。
+\end{proof}
+
+\begin{proposition}
+由
+\[
+\Xi \ge \mathrm{H}, \qquad \mathrm{Z} \ge \Upsilon
+\]
+推出
+\[
+\Xi + \mathrm{Z} \ge \mathrm{H} + \Upsilon.
+\]
+\end{proposition}
+
+\begin{proof}
+条件中两处均取等号的情形是显然的；其余情形由定理 190 解决。
+\end{proof}
