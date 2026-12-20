@@ -1,5 +1,7 @@
 # 兰道《分析基础》（*Grundlagen der Analysis*）中文全译本
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 > **Grundlagen der Analysis (Das Rechnen mit ganzen, rationalen, irrationalen, komplexen Zahlen)** — Edmund Landau, 1930
 
 ## 项目说明
@@ -24,3 +26,7 @@
 xelatex -interaction=nonstopmode analysis.tex
 xelatex -interaction=nonstopmode analysis.tex
 ```
+
+## 许可证
+
+本仓库中的中文译注、LaTeX 源码、TikZ 矢量图及脚本等原创内容采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（`LicenseRef-MITNC-1.0`）许可协议（历史原典底本仍属公有领域）。

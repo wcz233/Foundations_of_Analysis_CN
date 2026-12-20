@@ -16,6 +16,7 @@
 
 # 白名单跟踪文件
 !.gitignore
+!/LICENSE
 !README.md
 !/analysis.tex
 !/analysis.pdf
