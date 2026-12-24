@@ -20,6 +20,14 @@
   - `volume1/chapter4/`：第四章 实数（定义、序、加法、乘法、戴德金基本定理）
   - `volume1/chapter5/`：第五章 复数（定义、四则运算、共轭、绝对值、和与积、幂、实数嵌入）
 
+## 英文字母点标版
+
+[阅读补丁版 PDF](analysis_LatinLabels.pdf)　·　[生成脚本](latin_labels.py)
+
+本书的希腊字母表示数或数类。图中的标记已经使用英文字母。兰道正文及已有增补原样保留，补丁版只在扉页和 PDF 标题上标明版次。
+
+在本书仓库根目录运行 `python latin_labels.py`，使用 XeLaTeX 生成独立的补丁版。原稿和原版 PDF 保持不变。`--check` 可单独检查改写，`--source 新目录` 可导出排版用的 TeX 文件。
+
 ## 本地编译
 
 需要 TeX Live（含 `ctex` 宏包与 `Gentium Plus` 字体），在仓库根目录执行两轮：
