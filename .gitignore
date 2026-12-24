@@ -18,6 +18,7 @@
 !.gitignore
 !/LICENSE
 !README.md
+!/ROADMAP.md
 !/analysis.tex
 !/analysis.pdf
 !/frontmatter/*.tex
