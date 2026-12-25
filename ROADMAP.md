@@ -8,7 +8,7 @@
 
 ## 所据原文
 
-以 [1930 年莱比锡德文初版](<Grundlagen der Analysis (Edmund Landau, 1930, 德文原版).pdf>) 为准。两篇序言与五章依原序翻译。`de_original/vorwort.md` 和 `kapitel-1.md` 至 `kapitel-5.md` 用于检索，所有定义、定理、公式及脚注回查德文原页。英文分拆件与旧讲稿不作为底本。
+以 1930 年莱比锡德文初版为准。本地扫描件名为 `Grundlagen der Analysis (Edmund Landau, 1930, 德文原版).pdf`。两篇序言与五章依原序翻译。`de_original/vorwort.md` 和 `kapitel-1.md` 至 `kapitel-5.md` 用于检索，所有定义、定理、公式及脚注回查德文原页。英文分拆件与旧讲稿不作为底本。
 
 ## 中文和符号怎样对应原著
 
@@ -36,4 +36,4 @@
 
 两篇序言排在 `frontmatter/landau_frontmatter.tex`。正文按 `volume1/chapter1/` 至 `chapter5/` 的结构排入相应小节，保留原著定义、定理、证明与脚注的编号和位置。
 
-[德文原著转录](de_original/) · [排版入口](analysis.tex)
+重排现有译稿可直接使用[排版入口](analysis.tex)。校译用的德文扫描件与转录目录 `de_original/` 由编者在本地保存，未收入公开仓库。

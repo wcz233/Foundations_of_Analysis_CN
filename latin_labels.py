@@ -8,6 +8,7 @@ python latin_labels.py --source 新目录  # 仅导出可编译的 TeX 源码
 from __future__ import annotations
 
 import argparse
+import os
 import re
 import shutil
 import subprocess
@@ -111,9 +112,13 @@ def main() -> None:
     args = parser.parse_args()
     entry, dest, folders = ENTRY, OUTPUT, FOLDERS
 
-    with tempfile.TemporaryDirectory(prefix='latin-labels-', dir=ROOT) as tmp:
+    # 第五章第十节的文件名较长。Windows 下避免因临时目录嵌套而超过 XeTeX 的路径长度限制。
+    parent = ROOT
+    if os.name == 'nt':
+        parent = min((ROOT, Path(tempfile.gettempdir()).resolve()), key=lambda p: len(str(p)))
+    with tempfile.TemporaryDirectory(prefix='latin-labels-', dir=parent) as tmp:
         out = Path(tmp)
-        if out.resolve().parent != ROOT:
+        if out.resolve().parent != parent:
             raise ValueError(out)
         prepare(out, entry, folders)
         if args.source:
